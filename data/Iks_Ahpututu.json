@@ -1,76 +1,76 @@
 {
 	"monsterName": "Iks Ahpututu",
-	"timesKilled": 357,
+	"timesKilled": 358,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 357,
+			"timesDropped": 358,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Giant Shimmering Pearl (Green)",
 			"timesDropped": 25,
-			"dropRate": 0.0700280112044818
+			"dropRate": 0.06983240223463687
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 20,
-			"dropRate": 0.056022408963585436
+			"dropRate": 0.055865921787709494
 		},
 		{
 			"itemName": "Tiger Eye",
 			"timesDropped": 20,
-			"dropRate": 0.056022408963585436
+			"dropRate": 0.055865921787709494
+		},
+		{
+			"itemName": "Strong Mana Potion",
+			"timesDropped": 16,
+			"dropRate": 0.0446927374301676
 		},
 		{
 			"itemName": "Small Sapphire",
 			"timesDropped": 15,
-			"dropRate": 0.04201680672268908
-		},
-		{
-			"itemName": "Strong Mana Potion",
-			"timesDropped": 15,
-			"dropRate": 0.04201680672268908
+			"dropRate": 0.04189944134078212
 		},
 		{
 			"itemName": "Daedal Chisel",
 			"timesDropped": 8,
-			"dropRate": 0.022408963585434174
+			"dropRate": 0.0223463687150838
 		},
 		{
 			"itemName": "Gold-Brocaded Cloth",
 			"timesDropped": 8,
-			"dropRate": 0.022408963585434174
+			"dropRate": 0.0223463687150838
 		},
 		{
 			"itemName": "Opal",
 			"timesDropped": 5,
-			"dropRate": 0.014005602240896359
+			"dropRate": 0.013966480446927373
 		},
 		{
 			"itemName": "Gold Ingot",
 			"timesDropped": 3,
-			"dropRate": 0.008403361344537815
+			"dropRate": 0.008379888268156424
 		},
 		{
 			"itemName": "Rotten Feather",
 			"timesDropped": 3,
-			"dropRate": 0.008403361344537815
+			"dropRate": 0.008379888268156424
 		},
 		{
 			"itemName": "Spellbook of Enlightenment",
 			"timesDropped": 2,
-			"dropRate": 0.0056022408963585435
+			"dropRate": 0.00558659217877095
 		},
 		{
 			"itemName": "Broken Iks Faulds",
 			"timesDropped": 1,
-			"dropRate": 0.0028011204481792717
+			"dropRate": 0.002793296089385475
 		},
 		{
 			"itemName": "Ritual Tooth",
 			"timesDropped": 1,
-			"dropRate": 0.0028011204481792717
+			"dropRate": 0.002793296089385475
 		}
 	]
 }

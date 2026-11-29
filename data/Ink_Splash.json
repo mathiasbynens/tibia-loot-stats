@@ -1,71 +1,71 @@
 {
 	"monsterName": "Ink Splash",
-	"timesKilled": 3315,
+	"timesKilled": 3331,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 2129,
-			"dropRate": 0.6422322775263952
+			"timesDropped": 2140,
+			"dropRate": 0.6424497148003603
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1977,
-			"dropRate": 0.5963800904977375
+			"timesDropped": 1985,
+			"dropRate": 0.5959171419993996
 		},
 		{
 			"itemName": "Star Ink",
-			"timesDropped": 214,
-			"dropRate": 0.06455505279034691
+			"timesDropped": 215,
+			"dropRate": 0.064545181627139
 		},
 		{
 			"itemName": "Poisonous Slime",
 			"timesDropped": 142,
-			"dropRate": 0.04283559577677225
+			"dropRate": 0.04262984088862203
 		},
 		{
 			"itemName": "Inkwell",
-			"timesDropped": 113,
-			"dropRate": 0.03408748114630467
+			"timesDropped": 114,
+			"dropRate": 0.034223956769738814
 		},
 		{
 			"itemName": "Giant Shimmering Pearl",
-			"timesDropped": 87,
-			"dropRate": 0.026244343891402715
+			"timesDropped": 88,
+			"dropRate": 0.026418492945061545
 		},
 		{
 			"itemName": "Black Pearl",
 			"timesDropped": 31,
-			"dropRate": 0.009351432880844645
+			"dropRate": 0.009306514560192134
 		},
 		{
 			"itemName": "Candlestick",
 			"timesDropped": 23,
-			"dropRate": 0.0069381598793363496
+			"dropRate": 0.006904833383368358
+		},
+		{
+			"itemName": "Terra Legs",
+			"timesDropped": 13,
+			"dropRate": 0.003902731912338637
 		},
 		{
 			"itemName": "Terra Hood",
 			"timesDropped": 12,
-			"dropRate": 0.0036199095022624436
-		},
-		{
-			"itemName": "Terra Legs",
-			"timesDropped": 12,
-			"dropRate": 0.0036199095022624436
+			"dropRate": 0.003602521765235665
 		},
 		{
 			"itemName": "Terra Boots",
 			"timesDropped": 10,
-			"dropRate": 0.0030165912518853697
+			"dropRate": 0.003002101471029721
 		},
 		{
 			"itemName": "Terra Mantle",
 			"timesDropped": 9,
-			"dropRate": 0.0027149321266968325
+			"dropRate": 0.002701891323926749
 		},
 		{
 			"itemName": "Terra Amulet",
 			"timesDropped": 7,
-			"dropRate": 0.0021116138763197585
+			"dropRate": 0.0021014710297208045
 		}
 	]
 }

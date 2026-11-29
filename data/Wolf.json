@@ -1,21 +1,21 @@
 {
 	"monsterName": "Wolf",
-	"timesKilled": 139086,
+	"timesKilled": 139091,
 	"items": [
 		{
 			"itemName": "Meat",
-			"timesDropped": 97634,
-			"dropRate": 0.7019685662108336
+			"timesDropped": 97638,
+			"dropRate": 0.7019720902143202
 		},
 		{
 			"itemName": "Wolf Paw",
 			"timesDropped": 1433,
-			"dropRate": 0.010302978013603095
+			"dropRate": 0.01030260764535448
 		},
 		{
 			"itemName": "Soul Prism",
 			"timesDropped": 1,
-			"dropRate": 0.000007189796241174525
+			"dropRate": 0.000007189537784615827
 		}
 	]
 }
