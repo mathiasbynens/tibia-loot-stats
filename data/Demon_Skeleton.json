@@ -1,86 +1,86 @@
 {
 	"monsterName": "Demon Skeleton",
-	"timesKilled": 8336,
+	"timesKilled": 8341,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 8130,
-			"dropRate": 0.9752879078694817
+			"timesDropped": 8135,
+			"dropRate": 0.9753027214962234
 		},
 		{
 			"itemName": "Demonic Skeletal Hand",
 			"timesDropped": 1013,
-			"dropRate": 0.121521113243762
+			"dropRate": 0.12144826759381369
 		},
 		{
 			"itemName": "Throwing Star",
 			"timesDropped": 806,
-			"dropRate": 0.0966890595009597
+			"dropRate": 0.09663109938856253
 		},
 		{
 			"itemName": "Health Potion",
 			"timesDropped": 782,
-			"dropRate": 0.09380998080614203
+			"dropRate": 0.09375374655317108
 		},
 		{
 			"itemName": "Torch",
 			"timesDropped": 429,
-			"dropRate": 0.05146353166986564
+			"dropRate": 0.05143268193262199
 		},
 		{
 			"itemName": "Mana Potion",
 			"timesDropped": 411,
-			"dropRate": 0.0493042226487524
+			"dropRate": 0.04927466730607841
 		},
 		{
 			"itemName": "Battle Shield",
 			"timesDropped": 393,
-			"dropRate": 0.04714491362763915
+			"dropRate": 0.047116652679534826
 		},
 		{
 			"itemName": "Battle Hammer",
 			"timesDropped": 337,
-			"dropRate": 0.040427063339731284
+			"dropRate": 0.040402829396954804
 		},
 		{
 			"itemName": "Iron Helmet",
 			"timesDropped": 307,
-			"dropRate": 0.036828214971209215
+			"dropRate": 0.036806138352715505
 		},
 		{
 			"itemName": "Black Pearl",
 			"timesDropped": 245,
-			"dropRate": 0.02939059500959693
+			"dropRate": 0.029372976861287616
 		},
 		{
 			"itemName": "Small Ruby",
-			"timesDropped": 112,
-			"dropRate": 0.013435700575815739
+			"timesDropped": 113,
+			"dropRate": 0.013547536266634696
 		},
 		{
 			"itemName": "Mysterious Fetish",
 			"timesDropped": 47,
-			"dropRate": 0.005638195777351248
+			"dropRate": 0.005634815969308237
 		},
 		{
 			"itemName": "Mind Stone",
 			"timesDropped": 43,
-			"dropRate": 0.005158349328214971
+			"dropRate": 0.005155257163409663
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 5,
-			"dropRate": 0.0005998080614203454
+			"dropRate": 0.0005994485073732166
 		},
 		{
 			"itemName": "Guardian Shield",
 			"timesDropped": 3,
-			"dropRate": 0.0003598848368522073
+			"dropRate": 0.00035966910442392997
 		},
 		{
 			"itemName": "Lesser Spiritualist Gem",
 			"timesDropped": 1,
-			"dropRate": 0.0001199616122840691
+			"dropRate": 0.00011988970147464332
 		}
 	]
 }

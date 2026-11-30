@@ -1,51 +1,51 @@
 {
 	"monsterName": "Harpy",
-	"timesKilled": 80,
+	"timesKilled": 174,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 57,
-			"dropRate": 0.7125
+			"timesDropped": 131,
+			"dropRate": 0.7528735632183908
 		},
 		{
 			"itemName": "Harpy Feathers",
-			"timesDropped": 7,
-			"dropRate": 0.0875
+			"timesDropped": 11,
+			"dropRate": 0.06321839080459771
 		},
 		{
 			"itemName": "Violet Crystal Shard",
-			"timesDropped": 5,
-			"dropRate": 0.0625
+			"timesDropped": 10,
+			"dropRate": 0.05747126436781609
 		},
 		{
 			"itemName": "Blue Crystal Shard",
-			"timesDropped": 4,
-			"dropRate": 0.05
+			"timesDropped": 7,
+			"dropRate": 0.040229885057471264
 		},
 		{
 			"itemName": "Great Spirit Potion",
+			"timesDropped": 7,
+			"dropRate": 0.040229885057471264
+		},
+		{
+			"itemName": "Gold Ring",
 			"timesDropped": 4,
-			"dropRate": 0.05
+			"dropRate": 0.022988505747126436
+		},
+		{
+			"itemName": "Violet Gem",
+			"timesDropped": 4,
+			"dropRate": 0.022988505747126436
+		},
+		{
+			"itemName": "Wand of Defiance",
+			"timesDropped": 3,
+			"dropRate": 0.017241379310344827
 		},
 		{
 			"itemName": "Ornate Crossbow",
 			"timesDropped": 2,
-			"dropRate": 0.025
-		},
-		{
-			"itemName": "Violet Gem",
-			"timesDropped": 2,
-			"dropRate": 0.025
-		},
-		{
-			"itemName": "Wand of Defiance",
-			"timesDropped": 2,
-			"dropRate": 0.025
-		},
-		{
-			"itemName": "Gold Ring",
-			"timesDropped": 1,
-			"dropRate": 0.0125
+			"dropRate": 0.011494252873563218
 		}
 	]
 }

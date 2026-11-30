@@ -1,56 +1,71 @@
 {
 	"monsterName": "Rhindeer",
-	"timesKilled": 134,
+	"timesKilled": 289,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 98,
-			"dropRate": 0.7313432835820896
+			"timesDropped": 217,
+			"dropRate": 0.7508650519031141
 		},
 		{
 			"itemName": "Brown Crystal Splinter",
-			"timesDropped": 13,
-			"dropRate": 0.09701492537313433
+			"timesDropped": 29,
+			"dropRate": 0.10034602076124567
 		},
 		{
 			"itemName": "Rainbow Quartz",
-			"timesDropped": 9,
-			"dropRate": 0.06716417910447761
+			"timesDropped": 14,
+			"dropRate": 0.04844290657439446
 		},
 		{
 			"itemName": "Violet Gem",
-			"timesDropped": 6,
-			"dropRate": 0.04477611940298507
-		},
-		{
-			"itemName": "Knight Armor",
-			"timesDropped": 5,
-			"dropRate": 0.03731343283582089
+			"timesDropped": 12,
+			"dropRate": 0.04152249134948097
 		},
 		{
 			"itemName": "Rhindeer Antlers",
-			"timesDropped": 5,
-			"dropRate": 0.03731343283582089
-		},
-		{
-			"itemName": "Yellow Gem",
-			"timesDropped": 4,
-			"dropRate": 0.029850746268656716
+			"timesDropped": 10,
+			"dropRate": 0.03460207612456748
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 3,
-			"dropRate": 0.022388059701492536
+			"timesDropped": 8,
+			"dropRate": 0.02768166089965398
 		},
 		{
 			"itemName": "Titan Axe",
-			"timesDropped": 3,
-			"dropRate": 0.022388059701492536
+			"timesDropped": 7,
+			"dropRate": 0.02422145328719723
+		},
+		{
+			"itemName": "Knight Armor",
+			"timesDropped": 6,
+			"dropRate": 0.020761245674740483
+		},
+		{
+			"itemName": "Yellow Gem",
+			"timesDropped": 5,
+			"dropRate": 0.01730103806228374
 		},
 		{
 			"itemName": "Mastermind Shield",
-			"timesDropped": 1,
-			"dropRate": 0.007462686567164179
+			"timesDropped": 3,
+			"dropRate": 0.010380622837370242
+		},
+		{
+			"itemName": "Collar of Green Plasma",
+			"timesDropped": 2,
+			"dropRate": 0.006920415224913495
+		},
+		{
+			"itemName": "Heavy Mace",
+			"timesDropped": 2,
+			"dropRate": 0.006920415224913495
+		},
+		{
+			"itemName": "Time Ring",
+			"timesDropped": 2,
+			"dropRate": 0.006920415224913495
 		}
 	]
 }

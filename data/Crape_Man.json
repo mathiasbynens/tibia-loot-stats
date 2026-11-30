@@ -1,56 +1,61 @@
 {
 	"monsterName": "Crape Man",
-	"timesKilled": 159,
+	"timesKilled": 301,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 79,
-			"dropRate": 0.4968553459119497
+			"timesDropped": 157,
+			"dropRate": 0.521594684385382
 		},
 		{
 			"itemName": "Crab Man Claws",
-			"timesDropped": 13,
-			"dropRate": 0.08176100628930817
+			"timesDropped": 23,
+			"dropRate": 0.07641196013289037
 		},
 		{
 			"itemName": "Guardian Halberd",
+			"timesDropped": 13,
+			"dropRate": 0.04318936877076412
+		},
+		{
+			"itemName": "Green Gem",
 			"timesDropped": 7,
-			"dropRate": 0.0440251572327044
+			"dropRate": 0.023255813953488372
+		},
+		{
+			"itemName": "Lightning Legs",
+			"timesDropped": 7,
+			"dropRate": 0.023255813953488372
+		},
+		{
+			"itemName": "Magma Coat",
+			"timesDropped": 6,
+			"dropRate": 0.019933554817275746
 		},
 		{
 			"itemName": "Great Health Potion",
 			"timesDropped": 5,
-			"dropRate": 0.031446540880503145
+			"dropRate": 0.016611295681063124
 		},
 		{
-			"itemName": "Green Gem",
-			"timesDropped": 3,
-			"dropRate": 0.018867924528301886
+			"itemName": "Warrior's Shield",
+			"timesDropped": 5,
+			"dropRate": 0.016611295681063124
 		},
 		{
-			"itemName": "Lightning Legs",
-			"timesDropped": 3,
-			"dropRate": 0.018867924528301886
+			"itemName": "Giant Shimmering Pearl (Green)",
+			"timesDropped": 2,
+			"dropRate": 0.006644518272425249
 		},
 		{
 			"itemName": "Glacier Kilt",
 			"timesDropped": 2,
-			"dropRate": 0.012578616352201259
+			"dropRate": 0.006644518272425249
 		},
 		{
-			"itemName": "Magma Coat",
-			"timesDropped": 2,
-			"dropRate": 0.012578616352201259
-		},
-		{
-			"itemName": "Warrior's Shield",
-			"timesDropped": 2,
-			"dropRate": 0.012578616352201259
-		},
-		{
-			"itemName": "Giant Shimmering Pearl (Green)",
+			"itemName": "Hammer of Wrath",
 			"timesDropped": 1,
-			"dropRate": 0.006289308176100629
+			"dropRate": 0.0033222591362126247
 		}
 	]
 }
