@@ -1,91 +1,91 @@
 {
 	"monsterName": "Pirate Buccaneer",
-	"timesKilled": 26050,
+	"timesKilled": 26132,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 17630,
-			"dropRate": 0.6767754318618042
+			"timesDropped": 17681,
+			"dropRate": 0.6766033981325578
 		},
 		{
 			"itemName": "Torch",
-			"timesDropped": 2612,
-			"dropRate": 0.10026871401151631
+			"timesDropped": 2622,
+			"dropRate": 0.10033675187509566
 		},
 		{
 			"itemName": "Sabre",
-			"timesDropped": 2605,
-			"dropRate": 0.1
+			"timesDropped": 2617,
+			"dropRate": 0.10014541558242768
 		},
 		{
 			"itemName": "Worn Leather Boots",
-			"timesDropped": 2588,
-			"dropRate": 0.09934740882917466
+			"timesDropped": 2596,
+			"dropRate": 0.09934180315322211
 		},
 		{
 			"itemName": "Compass",
-			"timesDropped": 2566,
-			"dropRate": 0.09850287907869482
+			"timesDropped": 2573,
+			"dropRate": 0.09846165620694933
 		},
 		{
 			"itemName": "Throwing Knife",
-			"timesDropped": 2325,
-			"dropRate": 0.0892514395393474
+			"timesDropped": 2331,
+			"dropRate": 0.08920097964181846
 		},
 		{
 			"itemName": "Battle Shield",
-			"timesDropped": 1061,
-			"dropRate": 0.04072936660268714
+			"timesDropped": 1065,
+			"dropRate": 0.04075463033828257
 		},
 		{
 			"itemName": "Pirate Shirt",
-			"timesDropped": 295,
-			"dropRate": 0.011324376199616123
+			"timesDropped": 296,
+			"dropRate": 0.011327108525945201
+		},
+		{
+			"itemName": "Treasure Map (Pirate)",
+			"timesDropped": 266,
+			"dropRate": 0.010179090769937242
 		},
 		{
 			"itemName": "Plate Armor",
 			"timesDropped": 265,
-			"dropRate": 0.01017274472168906
-		},
-		{
-			"itemName": "Treasure Map (Pirate)",
-			"timesDropped": 265,
-			"dropRate": 0.01017274472168906
+			"dropRate": 0.010140823511403644
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 179,
-			"dropRate": 0.006871401151631478
+			"timesDropped": 180,
+			"dropRate": 0.006888106536047757
 		},
 		{
 			"itemName": "Peg Leg",
-			"timesDropped": 127,
-			"dropRate": 0.004875239923224568
+			"timesDropped": 128,
+			"dropRate": 0.004898209092300628
 		},
 		{
 			"itemName": "Pirate Backpack",
 			"timesDropped": 127,
-			"dropRate": 0.004875239923224568
+			"dropRate": 0.004859941833767029
 		},
 		{
 			"itemName": "Eye Patch",
 			"timesDropped": 119,
-			"dropRate": 0.004568138195777351
+			"dropRate": 0.00455380376549824
 		},
 		{
 			"itemName": "Hook",
 			"timesDropped": 118,
-			"dropRate": 0.004529750479846449
+			"dropRate": 0.004515536506964641
 		},
 		{
 			"itemName": "Rum Flask",
-			"timesDropped": 32,
-			"dropRate": 0.0012284069097888675
+			"timesDropped": 33,
+			"dropRate": 0.0012628195316087556
 		},
 		{
 			"itemName": "Die",
 			"timesDropped": 13,
-			"dropRate": 0.0004990403071017275
+			"dropRate": 0.0004974743609367824
 		}
 	]
 }

@@ -1,111 +1,111 @@
 {
 	"monsterName": "Glooth Golem",
-	"timesKilled": 16855,
+	"timesKilled": 16942,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 16855,
+			"timesDropped": 16942,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 10010,
-			"dropRate": 0.5938890536932661
+			"timesDropped": 10062,
+			"dropRate": 0.5939086294416244
 		},
 		{
 			"itemName": "Glooth Injection Tube",
-			"timesDropped": 2544,
-			"dropRate": 0.15093444081874816
+			"timesDropped": 2557,
+			"dropRate": 0.15092669106362885
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 2043,
-			"dropRate": 0.12121032334618807
+			"timesDropped": 2050,
+			"dropRate": 0.12100106244835321
 		},
 		{
 			"itemName": "Glooth Sandwich",
-			"timesDropped": 1726,
-			"dropRate": 0.10240284781963808
+			"timesDropped": 1734,
+			"dropRate": 0.1023491913587534
 		},
 		{
 			"itemName": "Small Emerald",
-			"timesDropped": 1379,
-			"dropRate": 0.08181548501928211
+			"timesDropped": 1386,
+			"dropRate": 0.08180852319678905
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 1317,
-			"dropRate": 0.07813705132008306
+			"timesDropped": 1332,
+			"dropRate": 0.07862117813717388
 		},
 		{
 			"itemName": "Ultimate Health Potion",
-			"timesDropped": 841,
-			"dropRate": 0.04989617324236132
+			"timesDropped": 844,
+			"dropRate": 0.04981702278361468
 		},
 		{
 			"itemName": "Bronze Gear Wheel",
-			"timesDropped": 520,
-			"dropRate": 0.0308513794126372
+			"timesDropped": 523,
+			"dropRate": 0.030870027151457917
 		},
 		{
 			"itemName": "Iron Ore",
-			"timesDropped": 335,
-			"dropRate": 0.01987540789083358
+			"timesDropped": 336,
+			"dropRate": 0.019832369259827648
 		},
 		{
 			"itemName": "Gear Wheel",
 			"timesDropped": 302,
-			"dropRate": 0.01791753188964699
+			"dropRate": 0.017825522370440324
 		},
 		{
 			"itemName": "Glooth Axe",
-			"timesDropped": 257,
-			"dropRate": 0.015247700978938001
+			"timesDropped": 259,
+			"dropRate": 0.015287451304450477
 		},
 		{
 			"itemName": "Glooth Amulet",
 			"timesDropped": 251,
-			"dropRate": 0.014891723524176802
+			"dropRate": 0.014815252036359344
+		},
+		{
+			"itemName": "Glooth Blade",
+			"timesDropped": 251,
+			"dropRate": 0.014815252036359344
 		},
 		{
 			"itemName": "Glooth Spear",
 			"timesDropped": 251,
-			"dropRate": 0.014891723524176802
-		},
-		{
-			"itemName": "Glooth Blade",
-			"timesDropped": 248,
-			"dropRate": 0.014713734796796203
+			"dropRate": 0.014815252036359344
 		},
 		{
 			"itemName": "Heat Core",
-			"timesDropped": 229,
-			"dropRate": 0.013586472856719075
+			"timesDropped": 232,
+			"dropRate": 0.013693778774642899
 		},
 		{
 			"itemName": "Glooth Club",
 			"timesDropped": 179,
-			"dropRate": 0.010619994067042421
+			"dropRate": 0.010565458623539133
 		},
 		{
 			"itemName": "Rubber Cap",
-			"timesDropped": 172,
-			"dropRate": 0.010204687036487688
+			"timesDropped": 175,
+			"dropRate": 0.010329358989493565
 		},
 		{
 			"itemName": "Gearwheel Chain",
 			"timesDropped": 160,
-			"dropRate": 0.009492732126965293
+			"dropRate": 0.009443985361822688
 		},
 		{
 			"itemName": "Yellow Gem",
-			"timesDropped": 121,
-			"dropRate": 0.0071788786710175025
+			"timesDropped": 122,
+			"dropRate": 0.0072010388383898
 		},
 		{
 			"itemName": "Green Gem",
 			"timesDropped": 12,
-			"dropRate": 0.000711954909522397
+			"dropRate": 0.0007082989021367017
 		}
 	]
 }

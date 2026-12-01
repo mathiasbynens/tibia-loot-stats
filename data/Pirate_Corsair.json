@@ -1,86 +1,86 @@
 {
 	"monsterName": "Pirate Corsair",
-	"timesKilled": 11814,
+	"timesKilled": 11863,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 6554,
-			"dropRate": 0.5547655324191637
+			"timesDropped": 6583,
+			"dropRate": 0.5549186546404788
 		},
 		{
 			"itemName": "Compass",
-			"timesDropped": 1207,
-			"dropRate": 0.1021669206026748
+			"timesDropped": 1209,
+			"dropRate": 0.10191351260220854
 		},
 		{
 			"itemName": "Sabre",
-			"timesDropped": 1174,
-			"dropRate": 0.09937362451328932
+			"timesDropped": 1182,
+			"dropRate": 0.09963752844980191
 		},
 		{
 			"itemName": "Throwing Star",
-			"timesDropped": 926,
-			"dropRate": 0.07838158117487727
+			"timesDropped": 930,
+			"dropRate": 0.07839500969400658
 		},
 		{
 			"itemName": "Dark Armor",
-			"timesDropped": 230,
-			"dropRate": 0.01946842728965634
+			"timesDropped": 232,
+			"dropRate": 0.019556604568827445
 		},
 		{
 			"itemName": "Pirate Hat",
 			"timesDropped": 136,
-			"dropRate": 0.011511765701709836
+			"dropRate": 0.011464216471381607
 		},
 		{
 			"itemName": "Dark Shield",
-			"timesDropped": 125,
-			"dropRate": 0.01058066700524801
+			"timesDropped": 126,
+			"dropRate": 0.010621259377897665
 		},
 		{
 			"itemName": "Pirate Backpack",
 			"timesDropped": 121,
-			"dropRate": 0.010242085661080074
+			"dropRate": 0.010199780831155695
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 95,
-			"dropRate": 0.008041306923988488
+			"timesDropped": 96,
+			"dropRate": 0.00809238809744584
+		},
+		{
+			"itemName": "Hook",
+			"timesDropped": 67,
+			"dropRate": 0.005647812526342409
 		},
 		{
 			"itemName": "Peg Leg",
 			"timesDropped": 67,
-			"dropRate": 0.005671237514812934
-		},
-		{
-			"itemName": "Hook",
-			"timesDropped": 66,
-			"dropRate": 0.00558659217877095
+			"dropRate": 0.005647812526342409
 		},
 		{
 			"itemName": "Eye Patch",
 			"timesDropped": 57,
-			"dropRate": 0.004824784154393093
+			"dropRate": 0.004804855432858467
 		},
 		{
 			"itemName": "Pirate Boots",
 			"timesDropped": 36,
-			"dropRate": 0.0030472320975114273
+			"dropRate": 0.00303464553654219
 		},
 		{
 			"itemName": "Rum Flask",
 			"timesDropped": 15,
-			"dropRate": 0.0012696800406297613
+			"dropRate": 0.0012644356402259126
 		},
 		{
 			"itemName": "Skull Candle",
 			"timesDropped": 13,
-			"dropRate": 0.001100389368545793
+			"dropRate": 0.0010958442215291242
 		},
 		{
 			"itemName": "Piggy Bank",
 			"timesDropped": 10,
-			"dropRate": 0.0008464533604198408
+			"dropRate": 0.0008429570934839417
 		}
 	]
 }

@@ -1,61 +1,61 @@
 {
 	"monsterName": "Smuggler",
-	"timesKilled": 72053,
+	"timesKilled": 72096,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 57552,
-			"dropRate": 0.7987453679930051
+			"timesDropped": 57589,
+			"dropRate": 0.7987821793164669
 		},
 		{
 			"itemName": "Torch",
-			"timesDropped": 21739,
-			"dropRate": 0.30170846460244544
+			"timesDropped": 21752,
+			"dropRate": 0.3017088326675544
 		},
 		{
 			"itemName": "Leather Legs",
-			"timesDropped": 10723,
-			"dropRate": 0.14882100675891358
+			"timesDropped": 10730,
+			"dropRate": 0.14882933865956502
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 7326,
-			"dropRate": 0.10167515578810042
+			"timesDropped": 7328,
+			"dropRate": 0.10164225477141589
 		},
 		{
 			"itemName": "Knife",
-			"timesDropped": 7260,
-			"dropRate": 0.10075916339361303
+			"timesDropped": 7264,
+			"dropRate": 0.10075454948956947
 		},
 		{
 			"itemName": "Leather Helmet",
-			"timesDropped": 7254,
-			"dropRate": 0.10067589135775054
+			"timesDropped": 7258,
+			"dropRate": 0.10067132711939636
 		},
 		{
 			"itemName": "Short Sword",
 			"timesDropped": 7225,
-			"dropRate": 0.10027340985108184
+			"dropRate": 0.10021360408344429
 		},
 		{
 			"itemName": "Sword",
-			"timesDropped": 3634,
-			"dropRate": 0.05043509638738151
+			"timesDropped": 3636,
+			"dropRate": 0.05043275632490013
 		},
 		{
 			"itemName": "Raspberry",
-			"timesDropped": 3540,
-			"dropRate": 0.04913050115886917
+			"timesDropped": 3545,
+			"dropRate": 0.04917055037727475
 		},
 		{
 			"itemName": "Combat Knife",
 			"timesDropped": 2915,
-			"dropRate": 0.040456330756526444
+			"dropRate": 0.04043220150909898
 		},
 		{
 			"itemName": "Deer Trophy",
 			"timesDropped": 78,
-			"dropRate": 0.0010825364662123715
+			"dropRate": 0.0010818908122503328
 		}
 	]
 }

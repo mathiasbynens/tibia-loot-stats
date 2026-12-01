@@ -1,81 +1,81 @@
 {
 	"monsterName": "Pirate Marauder",
-	"timesKilled": 81216,
+	"timesKilled": 81334,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 63017,
-			"dropRate": 0.7759185382190701
+			"timesDropped": 63104,
+			"dropRate": 0.7758624929303858
 		},
 		{
 			"itemName": "Torch",
-			"timesDropped": 7961,
-			"dropRate": 0.09802255713159969
+			"timesDropped": 7971,
+			"dropRate": 0.09800329505495857
 		},
 		{
 			"itemName": "Compass",
-			"timesDropped": 7923,
-			"dropRate": 0.09755466903073286
+			"timesDropped": 7932,
+			"dropRate": 0.09752379078860009
 		},
 		{
 			"itemName": "Spear",
-			"timesDropped": 4107,
-			"dropRate": 0.05056885342789598
+			"timesDropped": 4122,
+			"dropRate": 0.05067991245973394
 		},
 		{
 			"itemName": "Plate Shield",
-			"timesDropped": 4052,
-			"dropRate": 0.049891646966115054
+			"timesDropped": 4055,
+			"dropRate": 0.04985614872009246
 		},
 		{
 			"itemName": "Chain Armor",
-			"timesDropped": 2470,
-			"dropRate": 0.030412726556343576
+			"timesDropped": 2474,
+			"dropRate": 0.030417783460791305
 		},
 		{
 			"itemName": "Treasure Map (Pirate)",
-			"timesDropped": 775,
-			"dropRate": 0.009542454688731284
+			"timesDropped": 776,
+			"dropRate": 0.009540905402414734
 		},
 		{
 			"itemName": "Bandana",
-			"timesDropped": 764,
-			"dropRate": 0.009407013396375098
+			"timesDropped": 765,
+			"dropRate": 0.009405660609339268
 		},
 		{
 			"itemName": "Eye Patch",
 			"timesDropped": 432,
-			"dropRate": 0.005319148936170213
+			"dropRate": 0.005311431873509234
 		},
 		{
 			"itemName": "Hook",
 			"timesDropped": 425,
-			"dropRate": 0.00523295902285264
+			"dropRate": 0.005225367005188482
 		},
 		{
 			"itemName": "Peg Leg",
 			"timesDropped": 402,
-			"dropRate": 0.004949763593380615
+			"dropRate": 0.00494258243784887
 		},
 		{
 			"itemName": "Pirate Bag",
 			"timesDropped": 369,
-			"dropRate": 0.004543439716312056
+			"dropRate": 0.00453684805862247
 		},
 		{
 			"itemName": "Rum Flask",
 			"timesDropped": 78,
-			"dropRate": 0.0009604018912529551
+			"dropRate": 0.0009590085327169449
 		},
 		{
 			"itemName": "Die",
 			"timesDropped": 77,
-			"dropRate": 0.0009480890464933018
+			"dropRate": 0.0009467135515282662
 		},
 		{
 			"itemName": "Empty Goldfish Bowl",
 			"timesDropped": 68,
-			"dropRate": 0.0008372734436564224
+			"dropRate": 0.0008360587208301572
 		}
 	]
 }
