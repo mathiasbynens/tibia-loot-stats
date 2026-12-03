@@ -1,46 +1,46 @@
 {
 	"monsterName": "Poacher",
-	"timesKilled": 15978,
+	"timesKilled": 15981,
 	"items": [
 		{
 			"itemName": "Arrow",
-			"timesDropped": 7516,
-			"dropRate": 0.47039679559394165
+			"timesDropped": 7517,
+			"dropRate": 0.470371065640448
 		},
 		{
 			"itemName": "Leather Helmet",
 			"timesDropped": 4865,
-			"dropRate": 0.3044811615971961
+			"dropRate": 0.3044240035041612
 		},
 		{
 			"itemName": "Leather Legs",
 			"timesDropped": 4482,
-			"dropRate": 0.28051070221554636
+			"dropRate": 0.2804580439271635
 		},
 		{
 			"itemName": "Bow",
-			"timesDropped": 2415,
-			"dropRate": 0.15114532482162973
+			"timesDropped": 2416,
+			"dropRate": 0.15117952568675302
 		},
 		{
 			"itemName": "Roll",
 			"timesDropped": 1770,
-			"dropRate": 0.11077731881336839
+			"dropRate": 0.11075652337150366
 		},
 		{
 			"itemName": "Torch",
 			"timesDropped": 778,
-			"dropRate": 0.04869195143322068
+			"dropRate": 0.04868281083786997
 		},
 		{
 			"itemName": "Poison Arrow",
 			"timesDropped": 411,
-			"dropRate": 0.0257228689447991
+			"dropRate": 0.025718040172705087
 		},
 		{
 			"itemName": "Closed Trap",
 			"timesDropped": 164,
-			"dropRate": 0.010264113155588934
+			"dropRate": 0.010262186346286215
 		}
 	]
 }

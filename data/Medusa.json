@@ -1,76 +1,76 @@
 {
 	"monsterName": "Medusa",
-	"timesKilled": 48777,
+	"timesKilled": 48816,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 48777,
+			"timesDropped": 48816,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 36585,
-			"dropRate": 0.7500461282981733
+			"timesDropped": 36608,
+			"dropRate": 0.749918059652573
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 4841,
-			"dropRate": 0.09924759620312852
+			"timesDropped": 4844,
+			"dropRate": 0.09922976073418552
 		},
 		{
 			"itemName": "Strand of Medusa Hair",
-			"timesDropped": 4781,
-			"dropRate": 0.09801750825184001
+			"timesDropped": 4786,
+			"dropRate": 0.09804162569649295
 		},
 		{
 			"itemName": "Ultimate Health Potion",
-			"timesDropped": 4681,
-			"dropRate": 0.09596736166635915
+			"timesDropped": 4684,
+			"dropRate": 0.09595214683710258
 		},
 		{
 			"itemName": "Terra Amulet",
-			"timesDropped": 2029,
-			"dropRate": 0.04159747421940669
+			"timesDropped": 2032,
+			"dropRate": 0.04162569649295313
 		},
 		{
 			"itemName": "Small Emerald",
-			"timesDropped": 1912,
-			"dropRate": 0.039198802714394076
+			"timesDropped": 1914,
+			"dropRate": 0.039208456243854474
 		},
 		{
 			"itemName": "Medusa Shield",
-			"timesDropped": 1544,
-			"dropRate": 0.031654263279824506
+			"timesDropped": 1545,
+			"dropRate": 0.03164945919370698
 		},
 		{
 			"itemName": "Knight Armor",
-			"timesDropped": 944,
-			"dropRate": 0.019353383766939337
+			"timesDropped": 946,
+			"dropRate": 0.019378892166502786
 		},
 		{
 			"itemName": "Titan Axe",
 			"timesDropped": 611,
-			"dropRate": 0.012526395637288065
+			"dropRate": 0.012516388069485414
 		},
 		{
 			"itemName": "Sacred Tree Amulet",
 			"timesDropped": 426,
-			"dropRate": 0.008733624454148471
+			"dropRate": 0.008726647000983283
 		},
 		{
 			"itemName": "Terra Mantle",
 			"timesDropped": 416,
-			"dropRate": 0.008528609795600385
+			"dropRate": 0.008521796132415601
 		},
 		{
 			"itemName": "Terra Legs",
 			"timesDropped": 195,
-			"dropRate": 0.003997785841687681
+			"dropRate": 0.003994591937069813
 		},
 		{
 			"itemName": "Slightly Rusted Armor",
 			"timesDropped": 153,
-			"dropRate": 0.0031367242757857185
+			"dropRate": 0.0031342182890855457
 		}
 	]
 }

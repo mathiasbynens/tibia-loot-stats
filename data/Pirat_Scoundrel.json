@@ -1,51 +1,51 @@
 {
 	"monsterName": "Pirat Scoundrel",
-	"timesKilled": 9073,
+	"timesKilled": 9145,
 	"items": [
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 973,
-			"dropRate": 0.10724126529262648
+			"timesDropped": 979,
+			"dropRate": 0.10705303444505194
 		},
 		{
 			"itemName": "Grappling Hook",
-			"timesDropped": 694,
-			"dropRate": 0.07649068665270584
+			"timesDropped": 704,
+			"dropRate": 0.07698195735374522
 		},
 		{
 			"itemName": "Wand of Inferno",
-			"timesDropped": 680,
-			"dropRate": 0.07494764686432272
+			"timesDropped": 686,
+			"dropRate": 0.07501366867140515
 		},
 		{
 			"itemName": "Pirate Coin",
 			"timesDropped": 617,
-			"dropRate": 0.0680039678165987
+			"dropRate": 0.06746856205576818
 		},
 		{
 			"itemName": "Pirat's Tail",
-			"timesDropped": 479,
-			"dropRate": 0.05279400418825085
+			"timesDropped": 483,
+			"dropRate": 0.05281574630945872
 		},
 		{
 			"itemName": "Wand of Starstorm",
-			"timesDropped": 431,
-			"dropRate": 0.0475035820566516
+			"timesDropped": 434,
+			"dropRate": 0.04745762711864407
 		},
 		{
 			"itemName": "Springsprout Rod",
-			"timesDropped": 354,
-			"dropRate": 0.03901686322054447
+			"timesDropped": 355,
+			"dropRate": 0.038819026790595956
 		},
 		{
 			"itemName": "Wand of Voodoo",
-			"timesDropped": 272,
-			"dropRate": 0.029979058745729086
+			"timesDropped": 275,
+			"dropRate": 0.030071077091306724
 		},
 		{
 			"itemName": "Soul Prism",
 			"timesDropped": 1,
-			"dropRate": 0.00011021712774165106
+			"dropRate": 0.00010934937124111536
 		}
 	]
 }

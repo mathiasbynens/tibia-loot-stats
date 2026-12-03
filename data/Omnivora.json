@@ -1,81 +1,81 @@
 {
 	"monsterName": "Omnivora",
-	"timesKilled": 6027,
+	"timesKilled": 6126,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 6027,
+			"timesDropped": 6126,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Fish",
-			"timesDropped": 613,
-			"dropRate": 0.1017089762734362
+			"timesDropped": 619,
+			"dropRate": 0.10104472739144629
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 598,
-			"dropRate": 0.09922017587522813
+			"timesDropped": 612,
+			"dropRate": 0.09990205680705191
 		},
 		{
 			"itemName": "White Mushroom",
-			"timesDropped": 587,
-			"dropRate": 0.09739505558320889
+			"timesDropped": 599,
+			"dropRate": 0.09777995429317662
 		},
 		{
 			"itemName": "Life Ring",
-			"timesDropped": 92,
-			"dropRate": 0.015264642442342791
+			"timesDropped": 94,
+			"dropRate": 0.01534443356186745
 		},
 		{
 			"itemName": "Necrotic Rod",
 			"timesDropped": 53,
-			"dropRate": 0.008793761407001825
+			"dropRate": 0.008651648710414626
 		},
 		{
 			"itemName": "Brown Crystal Splinter",
-			"timesDropped": 44,
-			"dropRate": 0.0073004811680769865
+			"timesDropped": 46,
+			"dropRate": 0.0075089781260202415
+		},
+		{
+			"itemName": "Blue Crystal Splinter",
+			"timesDropped": 38,
+			"dropRate": 0.006203068886712374
 		},
 		{
 			"itemName": "Green Crystal Splinter",
 			"timesDropped": 37,
-			"dropRate": 0.006139040982246557
-		},
-		{
-			"itemName": "Blue Crystal Splinter",
-			"timesDropped": 36,
-			"dropRate": 0.005973120955699353
+			"dropRate": 0.00603983023179889
 		},
 		{
 			"itemName": "Spellbook of Enlightenment",
-			"timesDropped": 29,
-			"dropRate": 0.004811680769868923
+			"timesDropped": 30,
+			"dropRate": 0.004897159647404506
 		},
 		{
 			"itemName": "Serpent Sword",
-			"timesDropped": 25,
-			"dropRate": 0.004148000663680106
+			"timesDropped": 26,
+			"dropRate": 0.004244205027750571
 		},
 		{
 			"itemName": "Terra Amulet",
 			"timesDropped": 19,
-			"dropRate": 0.0031524805043968806
+			"dropRate": 0.003101534443356187
 		},
 		{
 			"itemName": "Terra Boots",
 			"timesDropped": 18,
-			"dropRate": 0.0029865604778496766
+			"dropRate": 0.002938295788442703
 		},
 		{
 			"itemName": "Death Ring",
 			"timesDropped": 10,
-			"dropRate": 0.0016592002654720426
+			"dropRate": 0.001632386549134835
 		},
 		{
 			"itemName": "Carrot on a Stick",
 			"timesDropped": 9,
-			"dropRate": 0.0014932802389248383
+			"dropRate": 0.0014691478942213516
 		}
 	]
 }

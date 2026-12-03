@@ -1,86 +1,86 @@
 {
 	"monsterName": "Vicious Squire",
-	"timesKilled": 40271,
+	"timesKilled": 40346,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 40271,
+			"timesDropped": 40346,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Bolt",
-			"timesDropped": 8075,
-			"dropRate": 0.2005165007077053
+			"timesDropped": 8088,
+			"dropRate": 0.2004659693649928
 		},
 		{
 			"itemName": "Crossbow",
-			"timesDropped": 5215,
-			"dropRate": 0.12949765339822703
+			"timesDropped": 5221,
+			"dropRate": 0.12940564120358897
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 4334,
-			"dropRate": 0.10762086861513248
+			"timesDropped": 4340,
+			"dropRate": 0.1075695236206811
 		},
 		{
 			"itemName": "Great Health Potion",
-			"timesDropped": 2359,
-			"dropRate": 0.058578133147922824
+			"timesDropped": 2365,
+			"dropRate": 0.058617954691914935
 		},
 		{
 			"itemName": "Small Amethyst",
-			"timesDropped": 1035,
-			"dropRate": 0.02570087656129721
+			"timesDropped": 1036,
+			"dropRate": 0.025677886283646457
 		},
 		{
 			"itemName": "Halberd",
 			"timesDropped": 996,
-			"dropRate": 0.024732437734349782
+			"dropRate": 0.024686462102810686
 		},
 		{
 			"itemName": "Small Emerald",
-			"timesDropped": 972,
-			"dropRate": 0.024136475379305206
+			"timesDropped": 973,
+			"dropRate": 0.02411639319883012
 		},
 		{
 			"itemName": "Small Diamond",
-			"timesDropped": 961,
-			"dropRate": 0.023863325966576445
+			"timesDropped": 962,
+			"dropRate": 0.023843751549100282
 		},
 		{
 			"itemName": "War Hammer",
 			"timesDropped": 291,
-			"dropRate": 0.0072260435549154475
+			"dropRate": 0.007212610915580231
 		},
 		{
 			"itemName": "Scarf",
 			"timesDropped": 235,
-			"dropRate": 0.005835464726478111
+			"dropRate": 0.005824617062410152
 		},
 		{
 			"itemName": "Might Ring",
-			"timesDropped": 178,
-			"dropRate": 0.00442005413324725
+			"timesDropped": 179,
+			"dropRate": 0.004436623209240073
 		},
 		{
 			"itemName": "Knight Legs",
 			"timesDropped": 134,
-			"dropRate": 0.0033274564823321993
+			"dropRate": 0.0033212710057998313
 		},
 		{
 			"itemName": "Guardian Shield",
 			"timesDropped": 131,
-			"dropRate": 0.0032529611879516277
+			"dropRate": 0.0032469141922371486
 		},
 		{
 			"itemName": "Warrior Helmet",
 			"timesDropped": 92,
-			"dropRate": 0.0022845223610041964
+			"dropRate": 0.0022802756159222724
 		},
 		{
 			"itemName": "Piggy Bank",
 			"timesDropped": 19,
-			"dropRate": 0.00047180353107695365
+			"dropRate": 0.00047092648589699103
 		}
 	]
 }

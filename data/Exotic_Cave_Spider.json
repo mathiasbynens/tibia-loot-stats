@@ -1,41 +1,41 @@
 {
 	"monsterName": "Exotic Cave Spider",
-	"timesKilled": 7263,
+	"timesKilled": 7274,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 7263,
+			"timesDropped": 7274,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Poison Arrow",
-			"timesDropped": 1078,
-			"dropRate": 0.14842351645325624
+			"timesDropped": 1080,
+			"dropRate": 0.14847401704701677
 		},
 		{
 			"itemName": "Great Health Potion",
-			"timesDropped": 729,
-			"dropRate": 0.10037174721189591
+			"timesDropped": 731,
+			"dropRate": 0.10049491339015672
 		},
 		{
 			"itemName": "Terra Boots",
 			"timesDropped": 350,
-			"dropRate": 0.04818945339391436
+			"dropRate": 0.04811657959857025
 		},
 		{
 			"itemName": "Silver Amulet",
 			"timesDropped": 314,
-			"dropRate": 0.043232823901968885
+			"dropRate": 0.043167445697003023
 		},
 		{
 			"itemName": "Spider Silk",
-			"timesDropped": 213,
-			"dropRate": 0.02932672449401074
+			"timesDropped": 214,
+			"dropRate": 0.029419851525982952
 		},
 		{
 			"itemName": "Terra Mantle",
 			"timesDropped": 61,
-			"dropRate": 0.008398733305796503
+			"dropRate": 0.008386032444322244
 		}
 	]
 }
