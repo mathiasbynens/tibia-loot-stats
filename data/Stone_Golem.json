@@ -1,66 +1,66 @@
 {
 	"monsterName": "Stone Golem",
-	"timesKilled": 40550,
+	"timesKilled": 40558,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 38931,
-			"dropRate": 0.9600739827373613
+			"timesDropped": 38939,
+			"dropRate": 0.960081858079787
 		},
 		{
 			"itemName": "Small Stone",
-			"timesDropped": 5239,
-			"dropRate": 0.12919852034525278
+			"timesDropped": 5241,
+			"dropRate": 0.12922234824202378
 		},
 		{
 			"itemName": "Sulphurous Stone",
-			"timesDropped": 4069,
-			"dropRate": 0.10034525277435265
+			"timesDropped": 4070,
+			"dropRate": 0.10035011588342621
 		},
 		{
 			"itemName": "Power Ring",
 			"timesDropped": 2072,
-			"dropRate": 0.05109741060419235
+			"dropRate": 0.05108733172247152
 		},
 		{
 			"itemName": "Carlin Sword",
 			"timesDropped": 1036,
-			"dropRate": 0.025548705302096176
+			"dropRate": 0.02554366586123576
 		},
 		{
 			"itemName": "Iron Ore",
 			"timesDropped": 800,
-			"dropRate": 0.01972872996300863
+			"dropRate": 0.019724838502884756
 		},
 		{
 			"itemName": "Ancient Stone",
 			"timesDropped": 415,
-			"dropRate": 0.010234278668310727
+			"dropRate": 0.010232259973371467
 		},
 		{
 			"itemName": "Shiny Stone",
 			"timesDropped": 315,
-			"dropRate": 0.007768187422934648
+			"dropRate": 0.007766655160510874
 		},
 		{
 			"itemName": "Coal",
 			"timesDropped": 221,
-			"dropRate": 0.0054500616522811345
+			"dropRate": 0.005448986636421915
 		},
 		{
 			"itemName": "Piece of Marble Rock",
 			"timesDropped": 176,
-			"dropRate": 0.004340320591861899
+			"dropRate": 0.004339464470634647
 		},
 		{
 			"itemName": "Crystal Ring",
 			"timesDropped": 73,
-			"dropRate": 0.0018002466091245376
+			"dropRate": 0.0017998915133882341
 		},
 		{
 			"itemName": "Red Gem",
 			"timesDropped": 19,
-			"dropRate": 0.000468557336621455
+			"dropRate": 0.00046846491444351297
 		}
 	]
 }

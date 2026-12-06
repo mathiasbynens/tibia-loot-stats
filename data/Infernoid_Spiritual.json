@@ -1,46 +1,46 @@
 {
 	"monsterName": "Infernoid Spiritual",
-	"timesKilled": 4300,
+	"timesKilled": 4305,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 3254,
-			"dropRate": 0.7567441860465116
+			"timesDropped": 3258,
+			"dropRate": 0.756794425087108
 		},
 		{
 			"itemName": "Burst Arrow",
-			"timesDropped": 1367,
-			"dropRate": 0.31790697674418605
+			"timesDropped": 1368,
+			"dropRate": 0.3177700348432056
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 1118,
-			"dropRate": 0.26
+			"timesDropped": 1119,
+			"dropRate": 0.25993031358885016
 		},
 		{
 			"itemName": "Health Potion",
 			"timesDropped": 637,
-			"dropRate": 0.14813953488372092
+			"dropRate": 0.14796747967479676
 		},
 		{
 			"itemName": "Infernoid Ember",
 			"timesDropped": 353,
-			"dropRate": 0.08209302325581395
+			"dropRate": 0.08199767711962834
 		},
 		{
 			"itemName": "Fire Mushroom",
 			"timesDropped": 137,
-			"dropRate": 0.03186046511627907
+			"dropRate": 0.031823461091753776
 		},
 		{
 			"itemName": "Coal",
 			"timesDropped": 18,
-			"dropRate": 0.004186046511627907
+			"dropRate": 0.004181184668989547
 		},
 		{
 			"itemName": "Might Ring",
 			"timesDropped": 3,
-			"dropRate": 0.0006976744186046512
+			"dropRate": 0.0006968641114982578
 		}
 	]
 }

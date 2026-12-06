@@ -1,61 +1,61 @@
 {
 	"monsterName": "Crusader",
-	"timesKilled": 11122,
+	"timesKilled": 11360,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 9397,
-			"dropRate": 0.844901996043877
+			"timesDropped": 9595,
+			"dropRate": 0.8446302816901409
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 6993,
-			"dropRate": 0.62875382125517
+			"timesDropped": 7147,
+			"dropRate": 0.629137323943662
 		},
 		{
 			"itemName": "Torn Page",
-			"timesDropped": 837,
-			"dropRate": 0.07525624887610143
+			"timesDropped": 859,
+			"dropRate": 0.07561619718309859
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 732,
-			"dropRate": 0.06581550080920698
+			"timesDropped": 751,
+			"dropRate": 0.06610915492957746
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 574,
-			"dropRate": 0.051609422765689625
+			"timesDropped": 579,
+			"dropRate": 0.05096830985915493
 		},
 		{
 			"itemName": "Giant Shimmering Pearl",
-			"timesDropped": 381,
-			"dropRate": 0.03425642869987412
+			"timesDropped": 389,
+			"dropRate": 0.034242957746478876
 		},
 		{
 			"itemName": "Knight Axe",
-			"timesDropped": 372,
-			"dropRate": 0.033447221722711744
+			"timesDropped": 382,
+			"dropRate": 0.03362676056338028
 		},
 		{
 			"itemName": "Cookbook (Creature Product)",
-			"timesDropped": 334,
-			"dropRate": 0.030030570041359467
+			"timesDropped": 341,
+			"dropRate": 0.03001760563380282
 		},
 		{
 			"itemName": "Ancient Shield",
-			"timesDropped": 155,
-			"dropRate": 0.013936342384463226
+			"timesDropped": 162,
+			"dropRate": 0.01426056338028169
 		},
 		{
 			"itemName": "Warrior Helmet",
-			"timesDropped": 33,
-			"dropRate": 0.0029670922495953966
+			"timesDropped": 36,
+			"dropRate": 0.0031690140845070424
 		},
 		{
 			"itemName": "Onyx Chip",
 			"timesDropped": 1,
-			"dropRate": 0.00008991188635137565
+			"dropRate": 0.00008802816901408451
 		}
 	]
 }

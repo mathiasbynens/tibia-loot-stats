@@ -1,66 +1,66 @@
 {
 	"monsterName": "Goblin",
-	"timesKilled": 49213,
+	"timesKilled": 49378,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 24710,
-			"dropRate": 0.5021031028386809
+			"timesDropped": 24798,
+			"dropRate": 0.5022074608125076
 		},
 		{
 			"itemName": "Small Stone",
-			"timesDropped": 7475,
-			"dropRate": 0.15189076057139372
+			"timesDropped": 7492,
+			"dropRate": 0.15172748997529265
 		},
 		{
 			"itemName": "Fish",
-			"timesDropped": 6391,
-			"dropRate": 0.12986406030926786
+			"timesDropped": 6416,
+			"dropRate": 0.12993640892705252
 		},
 		{
 			"itemName": "Small Axe",
-			"timesDropped": 4827,
-			"dropRate": 0.09808383963586857
+			"timesDropped": 4841,
+			"dropRate": 0.09803961278302079
 		},
 		{
 			"itemName": "Short Sword",
-			"timesDropped": 4331,
-			"dropRate": 0.08800520187755267
+			"timesDropped": 4343,
+			"dropRate": 0.08795414962128884
 		},
 		{
 			"itemName": "Bone Club",
-			"timesDropped": 2437,
-			"dropRate": 0.04951943592140288
+			"timesDropped": 2449,
+			"dropRate": 0.049596986512211914
 		},
 		{
 			"itemName": "Leather Armor",
-			"timesDropped": 1256,
-			"dropRate": 0.02552171174283218
+			"timesDropped": 1265,
+			"dropRate": 0.025618696585523917
 		},
 		{
 			"itemName": "Leather Helmet",
-			"timesDropped": 957,
-			"dropRate": 0.019446081319976428
+			"timesDropped": 960,
+			"dropRate": 0.019441856697314592
 		},
 		{
 			"itemName": "Dagger",
-			"timesDropped": 875,
-			"dropRate": 0.017779854916383883
+			"timesDropped": 877,
+			"dropRate": 0.017760946170359268
 		},
 		{
 			"itemName": "Bone",
 			"timesDropped": 529,
-			"dropRate": 0.010749192286590941
+			"dropRate": 0.010713273117582729
 		},
 		{
 			"itemName": "Mouldy Cheese",
-			"timesDropped": 483,
-			"dropRate": 0.009814479913843903
+			"timesDropped": 484,
+			"dropRate": 0.009801936084896108
 		},
 		{
 			"itemName": "Goblin Ear",
-			"timesDropped": 480,
-			"dropRate": 0.009753520411273444
+			"timesDropped": 481,
+			"dropRate": 0.009741180282717
 		}
 	]
 }

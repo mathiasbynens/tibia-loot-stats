@@ -1,51 +1,51 @@
 {
 	"monsterName": "Cult Scholar",
-	"timesKilled": 3891,
+	"timesKilled": 3897,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 3891,
+			"timesDropped": 3897,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 404,
-			"dropRate": 0.10382934978154716
+			"timesDropped": 405,
+			"dropRate": 0.10392609699769054
 		},
 		{
 			"itemName": "Great Health Potion",
-			"timesDropped": 243,
-			"dropRate": 0.06245181187355436
+			"timesDropped": 244,
+			"dropRate": 0.0626122658455222
 		},
 		{
 			"itemName": "Cultish Robe",
 			"timesDropped": 214,
-			"dropRate": 0.05499871498329478
+			"dropRate": 0.05491403643828586
 		},
 		{
 			"itemName": "Small Amethyst",
 			"timesDropped": 99,
-			"dropRate": 0.025443330763299923
+			"dropRate": 0.025404157043879907
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 96,
-			"dropRate": 0.02467232074016962
+			"dropRate": 0.024634334103156273
 		},
 		{
 			"itemName": "Small Diamond",
 			"timesDropped": 88,
-			"dropRate": 0.022616294011822153
+			"dropRate": 0.02258147292789325
 		},
 		{
 			"itemName": "Scarf",
 			"timesDropped": 19,
-			"dropRate": 0.004883063479825238
+			"dropRate": 0.004875545291249679
 		},
 		{
 			"itemName": "Might Ring",
 			"timesDropped": 14,
-			"dropRate": 0.00359804677460807
+			"dropRate": 0.00359250705671029
 		}
 	]
 }

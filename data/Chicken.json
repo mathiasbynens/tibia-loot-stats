@@ -1,26 +1,26 @@
 {
 	"monsterName": "Chicken",
-	"timesKilled": 22297,
+	"timesKilled": 22298,
 	"items": [
 		{
 			"itemName": "Chicken Feather",
 			"timesDropped": 3981,
-			"dropRate": 0.17854419877113514
+			"dropRate": 0.1785361915866894
 		},
 		{
 			"itemName": "Worm",
 			"timesDropped": 1970,
-			"dropRate": 0.08835269318742432
+			"dropRate": 0.08834873082787693
 		},
 		{
 			"itemName": "Meat",
 			"timesDropped": 393,
-			"dropRate": 0.017625689554648608
+			"dropRate": 0.017624899094089156
 		},
 		{
 			"itemName": "Egg",
 			"timesDropped": 190,
-			"dropRate": 0.00852132573888864
+			"dropRate": 0.008520943582384071
 		}
 	]
 }

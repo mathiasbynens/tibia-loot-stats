@@ -1,46 +1,46 @@
 {
 	"monsterName": "Orc Cult Minion",
-	"timesKilled": 9758,
+	"timesKilled": 9774,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 9758,
+			"timesDropped": 9774,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Cultish Robe",
-			"timesDropped": 1970,
-			"dropRate": 0.20188563230170117
+			"timesDropped": 1972,
+			"dropRate": 0.2017597708205443
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 1564,
-			"dropRate": 0.1602787456445993
+			"timesDropped": 1565,
+			"dropRate": 0.16011868221812972
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 1336,
-			"dropRate": 0.1369133019061283
+			"timesDropped": 1339,
+			"dropRate": 0.13699611213423368
 		},
 		{
 			"itemName": "Orcish Axe",
 			"timesDropped": 811,
-			"dropRate": 0.08311129329780692
+			"dropRate": 0.08297524043380397
 		},
 		{
 			"itemName": "Red Mushroom",
-			"timesDropped": 782,
-			"dropRate": 0.08013937282229965
+			"timesDropped": 783,
+			"dropRate": 0.08011049723756906
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 507,
-			"dropRate": 0.05195736831317893
+			"timesDropped": 508,
+			"dropRate": 0.051974626560261916
 		},
 		{
 			"itemName": "Berserk Potion",
 			"timesDropped": 106,
-			"dropRate": 0.010862881738061079
+			"dropRate": 0.010845099242889298
 		}
 	]
 }

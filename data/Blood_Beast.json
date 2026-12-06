@@ -1,71 +1,71 @@
 {
 	"monsterName": "Blood Beast",
-	"timesKilled": 9295,
+	"timesKilled": 9328,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 9295,
+			"timesDropped": 9328,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Slime Heart",
-			"timesDropped": 1867,
-			"dropRate": 0.20086067778375472
+			"timesDropped": 1872,
+			"dropRate": 0.2006861063464837
 		},
 		{
 			"itemName": "Poisoned Fang",
-			"timesDropped": 1463,
-			"dropRate": 0.15739644970414202
+			"timesDropped": 1466,
+			"dropRate": 0.15716123499142368
 		},
 		{
 			"itemName": "Viper Star",
-			"timesDropped": 735,
-			"dropRate": 0.07907477138246369
+			"timesDropped": 739,
+			"dropRate": 0.07922384219554031
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 668,
-			"dropRate": 0.07186659494351802
+			"timesDropped": 673,
+			"dropRate": 0.0721483704974271
 		},
 		{
 			"itemName": "Poisonous Slime",
-			"timesDropped": 434,
-			"dropRate": 0.046691769768692847
+			"timesDropped": 437,
+			"dropRate": 0.04684819897084048
 		},
 		{
 			"itemName": "Glooth Steak",
-			"timesDropped": 326,
-			"dropRate": 0.035072619688004306
+			"timesDropped": 327,
+			"dropRate": 0.0350557461406518
 		},
 		{
 			"itemName": "Glooth Spear",
 			"timesDropped": 94,
-			"dropRate": 0.010112963959117805
+			"dropRate": 0.010077186963979417
 		},
 		{
 			"itemName": "Glooth Blade",
 			"timesDropped": 66,
-			"dropRate": 0.007100591715976331
+			"dropRate": 0.007075471698113208
 		},
 		{
 			"itemName": "Glooth Club",
 			"timesDropped": 66,
-			"dropRate": 0.007100591715976331
+			"dropRate": 0.007075471698113208
 		},
 		{
 			"itemName": "Glooth Amulet",
 			"timesDropped": 63,
-			"dropRate": 0.006777837547068316
+			"dropRate": 0.006753859348198971
 		},
 		{
 			"itemName": "Glooth Axe",
 			"timesDropped": 61,
-			"dropRate": 0.006562668101129639
+			"dropRate": 0.006539451114922813
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 9,
-			"dropRate": 0.0009682625067240452
+			"dropRate": 0.0009648370497427101
 		}
 	]
 }

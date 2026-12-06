@@ -1,26 +1,26 @@
 {
 	"monsterName": "Barkless Devotee",
-	"timesKilled": 12918,
+	"timesKilled": 13060,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 6450,
-			"dropRate": 0.4993032977241059
+			"timesDropped": 6530,
+			"dropRate": 0.5
 		},
 		{
 			"itemName": "Fig Leaf",
-			"timesDropped": 622,
-			"dropRate": 0.04814986840068122
+			"timesDropped": 628,
+			"dropRate": 0.04808575803981623
 		},
 		{
 			"itemName": "Torn Shirt",
-			"timesDropped": 129,
-			"dropRate": 0.009986065954482117
+			"timesDropped": 132,
+			"dropRate": 0.01010719754977029
 		},
 		{
 			"itemName": "Bed of Nails",
-			"timesDropped": 126,
-			"dropRate": 0.009753831862517418
+			"timesDropped": 131,
+			"dropRate": 0.01003062787136294
 		}
 	]
 }
