@@ -1,76 +1,106 @@
 {
 	"monsterName": "Twisted Pooka",
-	"timesKilled": 3758,
+	"timesKilled": 3792,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 3758,
+			"timesDropped": 3792,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Carrot",
-			"timesDropped": 777,
-			"dropRate": 0.20675891431612559
+			"timesDropped": 782,
+			"dropRate": 0.20622362869198313
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 452,
-			"dropRate": 0.1202767429483768
+			"timesDropped": 459,
+			"dropRate": 0.12104430379746836
 		},
 		{
 			"itemName": "Fairy Wings",
-			"timesDropped": 389,
-			"dropRate": 0.10351250665247472
+			"timesDropped": 396,
+			"dropRate": 0.10443037974683544
 		},
 		{
 			"itemName": "Shimmering Beetles",
-			"timesDropped": 359,
-			"dropRate": 0.09552953698775944
+			"timesDropped": 361,
+			"dropRate": 0.09520042194092827
 		},
 		{
 			"itemName": "Stone Herb",
-			"timesDropped": 262,
-			"dropRate": 0.06971793507184673
+			"timesDropped": 265,
+			"dropRate": 0.06988396624472573
 		},
 		{
 			"itemName": "Small Stone",
-			"timesDropped": 174,
-			"dropRate": 0.04630122405534859
+			"timesDropped": 175,
+			"dropRate": 0.04614978902953586
 		},
 		{
 			"itemName": "Cookie",
 			"timesDropped": 145,
-			"dropRate": 0.038584353379457155
+			"dropRate": 0.03823839662447257
 		},
 		{
 			"itemName": "Small Enchanted Ruby",
-			"timesDropped": 129,
-			"dropRate": 0.034326769558275676
+			"timesDropped": 130,
+			"dropRate": 0.034282700421940926
 		},
 		{
 			"itemName": "Orange Mushroom",
-			"timesDropped": 113,
-			"dropRate": 0.0300691857370942
+			"timesDropped": 114,
+			"dropRate": 0.030063291139240507
 		},
 		{
 			"itemName": "Prismatic Quartz",
-			"timesDropped": 106,
-			"dropRate": 0.028206492815327302
+			"timesDropped": 108,
+			"dropRate": 0.028481012658227847
 		},
 		{
 			"itemName": "Stealth Ring",
 			"timesDropped": 27,
-			"dropRate": 0.007184672698243746
+			"dropRate": 0.007120253164556962
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 8,
+			"dropRate": 0.002109704641350211
 		},
 		{
 			"itemName": "Carrot on a Stick",
 			"timesDropped": 4,
-			"dropRate": 0.0010643959552953698
+			"dropRate": 0.0010548523206751054
+		},
+		{
+			"itemName": "Strong Health Potion (Anniversary Calendar Bonus)",
+			"timesDropped": 3,
+			"dropRate": 0.0007911392405063291
 		},
 		{
 			"itemName": "Crystal of Focus",
 			"timesDropped": 2,
-			"dropRate": 0.0005321979776476849
+			"dropRate": 0.0005274261603375527
+		},
+		{
+			"itemName": "Shimmering Beetles (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00026371308016877635
+		},
+		{
+			"itemName": "Small Enchanted Ruby (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00026371308016877635
+		},
+		{
+			"itemName": "Small Stone (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00026371308016877635
+		},
+		{
+			"itemName": "Small Stones (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00026371308016877635
 		}
 	]
 }

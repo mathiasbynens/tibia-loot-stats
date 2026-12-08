@@ -1,61 +1,91 @@
 {
 	"monsterName": "Haunted Treeling",
-	"timesKilled": 33907,
+	"timesKilled": 33971,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 31228,
-			"dropRate": 0.920989766124989
+			"timesDropped": 31282,
+			"dropRate": 0.9208442495069323
 		},
 		{
 			"itemName": "Wooden Trash",
-			"timesDropped": 10008,
-			"dropRate": 0.2951602913852597
+			"timesDropped": 10019,
+			"dropRate": 0.2949280268464278
 		},
 		{
 			"itemName": "Red Mushroom",
-			"timesDropped": 2634,
-			"dropRate": 0.07768307429144425
+			"timesDropped": 2638,
+			"dropRate": 0.07765446998910835
 		},
 		{
 			"itemName": "Health Potion",
-			"timesDropped": 1761,
-			"dropRate": 0.05193617837024803
+			"timesDropped": 1768,
+			"dropRate": 0.05204439080392099
 		},
 		{
 			"itemName": "White Mushroom",
-			"timesDropped": 1689,
-			"dropRate": 0.04981272303654113
+			"timesDropped": 1690,
+			"dropRate": 0.04974831473904212
 		},
 		{
 			"itemName": "Haunted Piece of Wood",
-			"timesDropped": 1684,
-			"dropRate": 0.04966526086058926
+			"timesDropped": 1687,
+			"dropRate": 0.049660004121162164
 		},
 		{
 			"itemName": "Orange Mushroom",
-			"timesDropped": 647,
-			"dropRate": 0.019081605568171765
+			"timesDropped": 651,
+			"dropRate": 0.019163404079950545
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 364,
-			"dropRate": 0.010735246409296016
+			"dropRate": 0.01071502163610138
 		},
 		{
 			"itemName": "Small Emerald",
-			"timesDropped": 230,
-			"dropRate": 0.006783260093785944
+			"timesDropped": 231,
+			"dropRate": 0.006799917576756645
 		},
 		{
 			"itemName": "Dwarven Ring",
 			"timesDropped": 204,
-			"dropRate": 0.006016456778836229
+			"dropRate": 0.006005122015837037
 		},
 		{
 			"itemName": "Bullseye Potion",
 			"timesDropped": 38,
-			"dropRate": 0.0011207125372341995
+			"dropRate": 0.0011186011598127816
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 15,
+			"dropRate": 0.0004415530893997822
+		},
+		{
+			"itemName": "Wooden Trash (Anniversary Calendar Bonus)",
+			"timesDropped": 11,
+			"dropRate": 0.0003238055988931736
+		},
+		{
+			"itemName": "Haunted Piece of Wood (Anniversary Calendar Bonus)",
+			"timesDropped": 3,
+			"dropRate": 0.00008831061787995643
+		},
+		{
+			"itemName": "Red Mushroom (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00005887374525330429
+		},
+		{
+			"itemName": "Health Potion (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.000029436872626652145
+		},
+		{
+			"itemName": "White Mushroom (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.000029436872626652145
 		}
 	]
 }

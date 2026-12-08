@@ -1,61 +1,61 @@
 {
 	"monsterName": "Dwarf",
-	"timesKilled": 46662,
+	"timesKilled": 46664,
 	"items": [
 		{
 			"itemName": "White Mushroom",
-			"timesDropped": 23383,
-			"dropRate": 0.5011143971540011
+			"timesDropped": 23384,
+			"dropRate": 0.5011143493913938
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 16405,
-			"dropRate": 0.3515708713728516
+			"timesDropped": 16406,
+			"dropRate": 0.35157723298474197
 		},
 		{
 			"itemName": "Hatchet",
 			"timesDropped": 11485,
-			"dropRate": 0.24613175603274612
+			"dropRate": 0.24612120692611006
 		},
 		{
 			"itemName": "Axe",
 			"timesDropped": 6818,
-			"dropRate": 0.14611461146114613
+			"dropRate": 0.14610834904851705
 		},
 		{
 			"itemName": "Copper Shield",
 			"timesDropped": 4732,
-			"dropRate": 0.10141014101410141
+			"dropRate": 0.10140579461683524
 		},
 		{
 			"itemName": "Pick",
-			"timesDropped": 4718,
-			"dropRate": 0.10111011101110111
+			"timesDropped": 4719,
+			"dropRate": 0.1011272072689868
 		},
 		{
 			"itemName": "Leather Legs",
 			"timesDropped": 4538,
-			"dropRate": 0.09725258240109726
+			"dropRate": 0.09724841419509686
 		},
 		{
 			"itemName": "Studded Armor",
 			"timesDropped": 3749,
-			"dropRate": 0.08034374866058035
+			"dropRate": 0.08034030516029488
 		},
 		{
 			"itemName": "Letter",
 			"timesDropped": 3713,
-			"dropRate": 0.07957224293857958
+			"dropRate": 0.07956883250471455
 		},
 		{
 			"itemName": "Dwarven Ring",
 			"timesDropped": 50,
-			"dropRate": 0.0010715357250010715
+			"dropRate": 0.0010714897994171095
 		},
 		{
 			"itemName": "Iron Ore",
 			"timesDropped": 40,
-			"dropRate": 0.0008572285800008573
+			"dropRate": 0.0008571918395336877
 		}
 	]
 }

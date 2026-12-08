@@ -1,56 +1,56 @@
 {
 	"monsterName": "Norcferatu Nightweaver",
-	"timesKilled": 1728,
+	"timesKilled": 1968,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1384,
-			"dropRate": 0.8009259259259259
+			"timesDropped": 1573,
+			"dropRate": 0.7992886178861789
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 108,
-			"dropRate": 0.0625
+			"timesDropped": 125,
+			"dropRate": 0.06351626016260163
 		},
 		{
 			"itemName": "Blood Hood",
-			"timesDropped": 102,
-			"dropRate": 0.059027777777777776
+			"timesDropped": 113,
+			"dropRate": 0.05741869918699187
 		},
 		{
 			"itemName": "Rainbow Quartz",
-			"timesDropped": 85,
-			"dropRate": 0.04918981481481482
+			"timesDropped": 97,
+			"dropRate": 0.04928861788617886
 		},
 		{
 			"itemName": "Spiked Bracers",
-			"timesDropped": 72,
-			"dropRate": 0.041666666666666664
+			"timesDropped": 83,
+			"dropRate": 0.04217479674796748
 		},
 		{
 			"itemName": "Magma Amulet",
-			"timesDropped": 31,
-			"dropRate": 0.017939814814814815
+			"timesDropped": 34,
+			"dropRate": 0.017276422764227643
 		},
 		{
 			"itemName": "Death Ring",
-			"timesDropped": 20,
-			"dropRate": 0.011574074074074073
+			"timesDropped": 21,
+			"dropRate": 0.010670731707317074
 		},
 		{
 			"itemName": "Norcferatu Talisman",
-			"timesDropped": 18,
-			"dropRate": 0.010416666666666666
-		},
-		{
-			"itemName": "Greater Garlic Necklace",
-			"timesDropped": 11,
-			"dropRate": 0.00636574074074074
+			"timesDropped": 21,
+			"dropRate": 0.010670731707317074
 		},
 		{
 			"itemName": "Wand of Defiance",
-			"timesDropped": 11,
-			"dropRate": 0.00636574074074074
+			"timesDropped": 15,
+			"dropRate": 0.007621951219512195
+		},
+		{
+			"itemName": "Greater Garlic Necklace",
+			"timesDropped": 13,
+			"dropRate": 0.0066056910569105695
 		}
 	]
 }

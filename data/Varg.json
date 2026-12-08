@@ -1,51 +1,51 @@
 {
 	"monsterName": "Varg",
-	"timesKilled": 1529,
+	"timesKilled": 1710,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1057,
-			"dropRate": 0.6913015042511446
+			"timesDropped": 1184,
+			"dropRate": 0.6923976608187135
 		},
 		{
 			"itemName": "Onyx Arrow",
-			"timesDropped": 118,
-			"dropRate": 0.07717462393721386
+			"timesDropped": 134,
+			"dropRate": 0.0783625730994152
 		},
 		{
 			"itemName": "Ritual Bone Knife",
-			"timesDropped": 96,
-			"dropRate": 0.06278613472858077
+			"timesDropped": 105,
+			"dropRate": 0.06140350877192982
 		},
 		{
 			"itemName": "Giant Shimmering Pearl",
-			"timesDropped": 69,
-			"dropRate": 0.04512753433616743
-		},
-		{
-			"itemName": "Vampire Teeth",
-			"timesDropped": 33,
-			"dropRate": 0.02158273381294964
+			"timesDropped": 78,
+			"dropRate": 0.0456140350877193
 		},
 		{
 			"itemName": "Bat Wing",
-			"timesDropped": 32,
-			"dropRate": 0.020928711576193592
+			"timesDropped": 38,
+			"dropRate": 0.022222222222222223
+		},
+		{
+			"itemName": "Vampire Teeth",
+			"timesDropped": 36,
+			"dropRate": 0.021052631578947368
 		},
 		{
 			"itemName": "Onyx Chip",
-			"timesDropped": 31,
-			"dropRate": 0.020274689339437543
+			"timesDropped": 34,
+			"dropRate": 0.019883040935672516
 		},
 		{
 			"itemName": "Norcferatu Talisman",
-			"timesDropped": 12,
-			"dropRate": 0.007848266841072597
+			"timesDropped": 14,
+			"dropRate": 0.008187134502923977
 		},
 		{
 			"itemName": "Batwing Hat",
 			"timesDropped": 3,
-			"dropRate": 0.001962066710268149
+			"dropRate": 0.0017543859649122807
 		}
 	]
 }

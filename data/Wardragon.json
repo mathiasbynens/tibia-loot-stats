@@ -1,66 +1,66 @@
 {
 	"monsterName": "Wardragon",
-	"timesKilled": 2416,
+	"timesKilled": 2831,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1289,
-			"dropRate": 0.5335264900662252
+			"timesDropped": 1519,
+			"dropRate": 0.5365595196043801
 		},
 		{
 			"itemName": "Wardragon Claw",
-			"timesDropped": 323,
-			"dropRate": 0.13369205298013245
+			"timesDropped": 376,
+			"dropRate": 0.132815259625574
 		},
 		{
 			"itemName": "Nimmersatt's Seal",
-			"timesDropped": 287,
-			"dropRate": 0.11879139072847682
+			"timesDropped": 334,
+			"dropRate": 0.11797951253973861
 		},
 		{
 			"itemName": "Dragon Tongue",
-			"timesDropped": 175,
-			"dropRate": 0.07243377483443708
-		},
-		{
-			"itemName": "Gold Ingot",
-			"timesDropped": 147,
-			"dropRate": 0.06084437086092715
+			"timesDropped": 212,
+			"dropRate": 0.07488519957612151
 		},
 		{
 			"itemName": "Wardragon Tooth",
-			"timesDropped": 141,
-			"dropRate": 0.05836092715231788
+			"timesDropped": 168,
+			"dropRate": 0.05934298834334158
+		},
+		{
+			"itemName": "Gold Ingot",
+			"timesDropped": 165,
+			"dropRate": 0.05828329212292476
 		},
 		{
 			"itemName": "Black Pearl",
-			"timesDropped": 119,
-			"dropRate": 0.04925496688741722
+			"timesDropped": 146,
+			"dropRate": 0.05157188272695161
 		},
 		{
 			"itemName": "Ultimate Health Potion",
-			"timesDropped": 119,
-			"dropRate": 0.04925496688741722
+			"timesDropped": 140,
+			"dropRate": 0.04945249028611798
 		},
 		{
 			"itemName": "Onyx Chip",
-			"timesDropped": 90,
-			"dropRate": 0.037251655629139076
+			"timesDropped": 109,
+			"dropRate": 0.03850229600847757
 		},
 		{
 			"itemName": "Ultimate Mana Potion",
-			"timesDropped": 45,
-			"dropRate": 0.018625827814569538
+			"timesDropped": 52,
+			"dropRate": 0.018368067820558106
 		},
 		{
 			"itemName": "White Gem",
-			"timesDropped": 19,
-			"dropRate": 0.007864238410596027
+			"timesDropped": 25,
+			"dropRate": 0.008830801836806783
 		},
 		{
 			"itemName": "Dragonbone Staff",
-			"timesDropped": 18,
-			"dropRate": 0.0074503311258278145
+			"timesDropped": 20,
+			"dropRate": 0.007064641469445425
 		}
 	]
 }

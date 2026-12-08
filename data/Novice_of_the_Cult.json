@@ -1,61 +1,61 @@
 {
 	"monsterName": "Novice of the Cult",
-	"timesKilled": 23216,
+	"timesKilled": 23254,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 10064,
-			"dropRate": 0.43349414197105446
+			"timesDropped": 10075,
+			"dropRate": 0.4332587941859465
 		},
 		{
 			"itemName": "Rope Belt",
 			"timesDropped": 1379,
-			"dropRate": 0.0593986905582357
+			"dropRate": 0.05930162552679109
 		},
 		{
 			"itemName": "Scarf",
-			"timesDropped": 678,
-			"dropRate": 0.029203997243280495
+			"timesDropped": 679,
+			"dropRate": 0.029199277543648403
 		},
 		{
 			"itemName": "Music Sheet (First Verse)",
-			"timesDropped": 248,
-			"dropRate": 0.010682288077188146
+			"timesDropped": 249,
+			"dropRate": 0.010707835211146469
 		},
 		{
 			"itemName": "Cultish Robe",
 			"timesDropped": 225,
-			"dropRate": 0.00969159200551344
+			"dropRate": 0.009675754708867291
 		},
 		{
 			"itemName": "Book (Orange)",
-			"timesDropped": 175,
-			"dropRate": 0.007537904893177119
+			"timesDropped": 176,
+			"dropRate": 0.007568590350047304
 		},
 		{
 			"itemName": "Pirate Voodoo Doll",
 			"timesDropped": 123,
-			"dropRate": 0.005298070296347347
+			"dropRate": 0.0052894125741807865
 		},
 		{
 			"itemName": "Dwarven Ring",
-			"timesDropped": 121,
-			"dropRate": 0.005211922811853894
+			"timesDropped": 122,
+			"dropRate": 0.005246409219919154
 		},
 		{
 			"itemName": "Wand of Vortex",
-			"timesDropped": 108,
-			"dropRate": 0.004651964162646451
+			"timesDropped": 109,
+			"dropRate": 0.004687365614517933
 		},
 		{
 			"itemName": "Garlic Necklace",
-			"timesDropped": 97,
-			"dropRate": 0.004178152997932461
+			"timesDropped": 98,
+			"dropRate": 0.004214328717639976
 		},
 		{
 			"itemName": "Small Diamond",
 			"timesDropped": 49,
-			"dropRate": 0.0021106133700895934
+			"dropRate": 0.002107164358819988
 		}
 	]
 }

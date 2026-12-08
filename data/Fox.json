@@ -1,16 +1,21 @@
 {
 	"monsterName": "Fox",
-	"timesKilled": 5459,
+	"timesKilled": 5461,
 	"items": [
 		{
 			"itemName": "Meat",
-			"timesDropped": 2697,
-			"dropRate": 0.49404652866825427
+			"timesDropped": 2698,
+			"dropRate": 0.49404870902765063
 		},
 		{
 			"itemName": "Fox Paw",
 			"timesDropped": 93,
-			"dropRate": 0.017036087195457045
+			"dropRate": 0.017029848013184398
+		},
+		{
+			"itemName": "Meat (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00018311664530305805
 		}
 	]
 }

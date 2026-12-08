@@ -1,91 +1,91 @@
 {
 	"monsterName": "Nightmare",
-	"timesKilled": 9724,
+	"timesKilled": 9978,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 9457,
-			"dropRate": 0.9725421637186343
+			"timesDropped": 9699,
+			"dropRate": 0.9720384846662657
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 2853,
-			"dropRate": 0.2933977786918963
+			"timesDropped": 2943,
+			"dropRate": 0.2949488875526158
 		},
 		{
 			"itemName": "Soul Orb",
-			"timesDropped": 2018,
-			"dropRate": 0.20752776635129577
+			"timesDropped": 2065,
+			"dropRate": 0.20695530166366005
 		},
 		{
 			"itemName": "Flask of Demonic Blood",
-			"timesDropped": 1973,
-			"dropRate": 0.20290004113533525
+			"timesDropped": 2021,
+			"dropRate": 0.20254560032070557
 		},
 		{
 			"itemName": "Essence of a Bad Dream",
-			"timesDropped": 1521,
-			"dropRate": 0.15641711229946523
+			"timesDropped": 1565,
+			"dropRate": 0.1568450591300862
 		},
 		{
 			"itemName": "Demonic Essence",
-			"timesDropped": 1001,
-			"dropRate": 0.10294117647058823
+			"timesDropped": 1022,
+			"dropRate": 0.10242533573862497
 		},
 		{
 			"itemName": "Scythe Leg",
-			"timesDropped": 990,
-			"dropRate": 0.10180995475113122
+			"timesDropped": 1020,
+			"dropRate": 0.10222489476849068
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 248,
-			"dropRate": 0.025503907856849032
-		},
-		{
-			"itemName": "Death Ring",
-			"timesDropped": 116,
-			"dropRate": 0.01192924722336487
+			"timesDropped": 257,
+			"dropRate": 0.025756664662256967
 		},
 		{
 			"itemName": "Power Bolt",
-			"timesDropped": 116,
-			"dropRate": 0.01192924722336487
+			"timesDropped": 119,
+			"dropRate": 0.01192623772299058
+		},
+		{
+			"itemName": "Death Ring",
+			"timesDropped": 118,
+			"dropRate": 0.011826017237923432
 		},
 		{
 			"itemName": "Ancient Shield",
-			"timesDropped": 99,
-			"dropRate": 0.010180995475113122
+			"timesDropped": 105,
+			"dropRate": 0.010523150932050512
 		},
 		{
 			"itemName": "Knight Legs",
-			"timesDropped": 95,
-			"dropRate": 0.0097696421225833
+			"timesDropped": 98,
+			"dropRate": 0.009821607536580478
 		},
 		{
 			"itemName": "Skeleton Decoration",
 			"timesDropped": 38,
-			"dropRate": 0.00390785684903332
+			"dropRate": 0.0038083784325516137
 		},
 		{
 			"itemName": "Boots of Haste",
 			"timesDropped": 24,
-			"dropRate": 0.0024681201151789387
+			"dropRate": 0.0024052916416115455
 		},
 		{
 			"itemName": "Mysterious Voodoo Skull",
 			"timesDropped": 14,
-			"dropRate": 0.001439736733854381
+			"dropRate": 0.0014030867909400682
 		},
 		{
 			"itemName": "War Axe",
 			"timesDropped": 13,
-			"dropRate": 0.001336898395721925
+			"dropRate": 0.0013028663058729205
 		},
 		{
 			"itemName": "Soul Prism",
 			"timesDropped": 2,
-			"dropRate": 0.00020567667626491157
+			"dropRate": 0.00020044097013429546
 		}
 	]
 }

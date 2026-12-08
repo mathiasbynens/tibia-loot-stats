@@ -1,91 +1,161 @@
 {
 	"monsterName": "Nymph",
-	"timesKilled": 18406,
+	"timesKilled": 18538,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 11962,
-			"dropRate": 0.6498967727914811
+			"timesDropped": 12058,
+			"dropRate": 0.6504477289891034
 		},
 		{
 			"itemName": "Wild Flowers",
-			"timesDropped": 3981,
-			"dropRate": 0.21628816690209715
+			"timesDropped": 4009,
+			"dropRate": 0.21625849606214262
 		},
 		{
 			"itemName": "Fresh Fruit",
-			"timesDropped": 2752,
-			"dropRate": 0.14951646202325328
+			"timesDropped": 2777,
+			"dropRate": 0.1498004099687129
 		},
 		{
 			"itemName": "Colourful Snail Shell",
-			"timesDropped": 2249,
-			"dropRate": 0.12218841682060198
+			"timesDropped": 2269,
+			"dropRate": 0.122397238105513
 		},
 		{
 			"itemName": "Dandelion Seeds",
-			"timesDropped": 2238,
-			"dropRate": 0.12159078561338695
+			"timesDropped": 2254,
+			"dropRate": 0.12158808933002481
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 629,
-			"dropRate": 0.034173639030750845
+			"timesDropped": 633,
+			"dropRate": 0.034146078325601466
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 451,
-			"dropRate": 0.02450287949581658
+			"timesDropped": 453,
+			"dropRate": 0.02443629301974323
 		},
 		{
 			"itemName": "Small Enchanted Amethyst",
-			"timesDropped": 352,
-			"dropRate": 0.019124198630881235
+			"timesDropped": 353,
+			"dropRate": 0.019041967849821987
 		},
 		{
 			"itemName": "Emerald Bangle",
-			"timesDropped": 316,
-			"dropRate": 0.017168314679995654
+			"timesDropped": 318,
+			"dropRate": 0.017153954040349553
 		},
 		{
 			"itemName": "Sacred Tree Amulet",
-			"timesDropped": 200,
-			"dropRate": 0.010866021949364337
+			"timesDropped": 201,
+			"dropRate": 0.010842593591541699
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 161,
-			"dropRate": 0.008747147669238292
+			"timesDropped": 162,
+			"dropRate": 0.008738806775272414
 		},
 		{
 			"itemName": "Butterfly Ring",
-			"timesDropped": 144,
-			"dropRate": 0.007823535803542322
+			"timesDropped": 145,
+			"dropRate": 0.007821771496385802
 		},
 		{
 			"itemName": "Dream Blossom Staff",
-			"timesDropped": 119,
-			"dropRate": 0.006465283059871781
+			"timesDropped": 120,
+			"dropRate": 0.006473190203905492
 		},
 		{
 			"itemName": "Blue Rose",
-			"timesDropped": 104,
-			"dropRate": 0.005650331413669455
+			"timesDropped": 107,
+			"dropRate": 0.00577192793181573
 		},
 		{
 			"itemName": "Hibiscus Dress",
-			"timesDropped": 104,
-			"dropRate": 0.005650331413669455
+			"timesDropped": 105,
+			"dropRate": 0.005664041428417305
 		},
 		{
 			"itemName": "Flower Wreath",
-			"timesDropped": 95,
-			"dropRate": 0.00516136042594806
+			"timesDropped": 96,
+			"dropRate": 0.005178552163124393
 		},
 		{
 			"itemName": "Boots of Haste",
-			"timesDropped": 66,
-			"dropRate": 0.0035857872432902313
+			"timesDropped": 68,
+			"dropRate": 0.003668141115546445
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 26,
+			"dropRate": 0.001402524544179523
+		},
+		{
+			"itemName": "Wild Flowers (Anniversary Calendar Bonus)",
+			"timesDropped": 12,
+			"dropRate": 0.0006473190203905491
+		},
+		{
+			"itemName": "Colourful Snail Shell (Anniversary Calendar Bonus)",
+			"timesDropped": 4,
+			"dropRate": 0.00021577300679684973
+		},
+		{
+			"itemName": "Fresh Fruit (Anniversary Calendar Bonus)",
+			"timesDropped": 3,
+			"dropRate": 0.00016182975509763727
+		},
+		{
+			"itemName": "Great Mana Potion (Anniversary Calendar Bonus)",
+			"timesDropped": 3,
+			"dropRate": 0.00016182975509763727
+		},
+		{
+			"itemName": "Dandelion Seeds (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00010788650339842486
+		},
+		{
+			"itemName": "Small Topaz (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00010788650339842486
+		},
+		{
+			"itemName": "Wild Flower",
+			"timesDropped": 2,
+			"dropRate": 0.00010788650339842486
+		},
+		{
+			"itemName": "Dandelion Seed",
+			"timesDropped": 1,
+			"dropRate": 0.00005394325169921243
+		},
+		{
+			"itemName": "Dream Blossom Staff (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005394325169921243
+		},
+		{
+			"itemName": "Emerald Bangle (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005394325169921243
+		},
+		{
+			"itemName": "Small Enchanted Amethyst (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005394325169921243
+		},
+		{
+			"itemName": "Small Enchanted Amethysts (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005394325169921243
+		},
+		{
+			"itemName": "Strong Mana Potion (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005394325169921243
 		}
 	]
 }

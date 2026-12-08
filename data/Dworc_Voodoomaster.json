@@ -1,61 +1,61 @@
 {
 	"monsterName": "Dworc Voodoomaster",
-	"timesKilled": 42538,
+	"timesKilled": 42581,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 31841,
-			"dropRate": 0.7485307254689925
+			"timesDropped": 31875,
+			"dropRate": 0.7485733073436509
 		},
 		{
 			"itemName": "Leather Armor",
-			"timesDropped": 4267,
-			"dropRate": 0.1003103107809488
+			"timesDropped": 4271,
+			"dropRate": 0.10030295202085437
 		},
 		{
 			"itemName": "Bone",
-			"timesDropped": 2471,
-			"dropRate": 0.058089237857915275
+			"timesDropped": 2477,
+			"dropRate": 0.058171484934595244
 		},
 		{
 			"itemName": "Torch",
-			"timesDropped": 2347,
-			"dropRate": 0.05517419718839626
+			"timesDropped": 2349,
+			"dropRate": 0.05516544937883094
 		},
 		{
 			"itemName": "Big Bone",
-			"timesDropped": 1301,
-			"dropRate": 0.03058441863745357
+			"timesDropped": 1302,
+			"dropRate": 0.03057701791879007
 		},
 		{
 			"itemName": "Skull",
 			"timesDropped": 844,
-			"dropRate": 0.01984108326672622
+			"dropRate": 0.019821046945820906
 		},
 		{
 			"itemName": "Poison Dagger",
 			"timesDropped": 428,
-			"dropRate": 0.010061591988339837
+			"dropRate": 0.010051431389586906
 		},
 		{
 			"itemName": "Health Potion",
 			"timesDropped": 249,
-			"dropRate": 0.005853589731534158
+			"dropRate": 0.005847678542072756
 		},
 		{
 			"itemName": "Strange Symbol",
 			"timesDropped": 217,
-			"dropRate": 0.005101321171658282
+			"dropRate": 0.005096169653131678
 		},
 		{
 			"itemName": "Tribal Mask",
 			"timesDropped": 211,
-			"dropRate": 0.004960270816681555
+			"dropRate": 0.0049552617364552265
 		},
 		{
 			"itemName": "Voodoo Doll",
 			"timesDropped": 49,
-			"dropRate": 0.0011519112323099346
+			"dropRate": 0.0011507479861910242
 		}
 	]
 }

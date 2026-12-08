@@ -1,66 +1,71 @@
 {
 	"monsterName": "Crypt Shambler",
-	"timesKilled": 3224,
+	"timesKilled": 3230,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1865,
-			"dropRate": 0.5784739454094293
+			"timesDropped": 1867,
+			"dropRate": 0.5780185758513932
 		},
 		{
 			"itemName": "Worm",
 			"timesDropped": 322,
-			"dropRate": 0.09987593052109181
+			"dropRate": 0.09969040247678018
 		},
 		{
 			"itemName": "Half-Digested Piece of Meat",
 			"timesDropped": 164,
-			"dropRate": 0.05086848635235732
+			"dropRate": 0.05077399380804953
 		},
 		{
 			"itemName": "Bone",
 			"timesDropped": 146,
-			"dropRate": 0.04528535980148883
+			"dropRate": 0.04520123839009288
 		},
 		{
 			"itemName": "Rotten Meat",
 			"timesDropped": 63,
-			"dropRate": 0.019540942928039703
+			"dropRate": 0.019504643962848296
 		},
 		{
 			"itemName": "Iron Helmet",
 			"timesDropped": 58,
-			"dropRate": 0.017990074441687345
+			"dropRate": 0.017956656346749224
 		},
 		{
 			"itemName": "Two Handed Sword",
 			"timesDropped": 53,
-			"dropRate": 0.016439205955334987
+			"dropRate": 0.016408668730650156
 		},
 		{
 			"itemName": "Throwing Star",
 			"timesDropped": 36,
-			"dropRate": 0.011166253101736972
+			"dropRate": 0.011145510835913313
 		},
 		{
 			"itemName": "Bone Shield",
 			"timesDropped": 30,
-			"dropRate": 0.009305210918114143
+			"dropRate": 0.009287925696594427
 		},
 		{
 			"itemName": "Bone Sword",
 			"timesDropped": 29,
-			"dropRate": 0.008995037220843672
+			"dropRate": 0.008978328173374612
 		},
 		{
 			"itemName": "Small Diamond",
 			"timesDropped": 21,
-			"dropRate": 0.006513647642679901
+			"dropRate": 0.006501547987616099
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 3,
+			"dropRate": 0.0009287925696594427
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 2,
-			"dropRate": 0.0006203473945409429
+			"dropRate": 0.0006191950464396285
 		}
 	]
 }

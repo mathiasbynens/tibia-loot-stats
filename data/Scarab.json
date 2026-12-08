@@ -1,41 +1,51 @@
 {
 	"monsterName": "Scarab",
-	"timesKilled": 101979,
+	"timesKilled": 101983,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 89021,
-			"dropRate": 0.8729346237950951
+			"timesDropped": 89023,
+			"dropRate": 0.8729199964699998
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 40720,
-			"dropRate": 0.3992978946645878
+			"timesDropped": 40721,
+			"dropRate": 0.3992920388692233
 		},
 		{
 			"itemName": "Piece of Scarab Shell",
 			"timesDropped": 5137,
-			"dropRate": 0.05037311603369321
+			"dropRate": 0.05037114028808723
 		},
 		{
 			"itemName": "Scarab Coin",
 			"timesDropped": 1124,
-			"dropRate": 0.01102187705311878
+			"dropRate": 0.011021444750595688
 		},
 		{
 			"itemName": "Small Amethyst",
 			"timesDropped": 518,
-			"dropRate": 0.005079477147255807
+			"dropRate": 0.005079277918868831
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 351,
-			"dropRate": 0.003441885093989939
+			"dropRate": 0.0034417500956041695
 		},
 		{
 			"itemName": "Daramian Mace",
 			"timesDropped": 306,
-			"dropRate": 0.0030006177742476392
+			"dropRate": 0.0030005000833472247
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.000019611111655864214
+		},
+		{
+			"itemName": "Meat (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.000019611111655864214
 		}
 	]
 }

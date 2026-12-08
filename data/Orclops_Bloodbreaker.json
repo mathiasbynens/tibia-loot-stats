@@ -1,71 +1,71 @@
 {
 	"monsterName": "Orclops Bloodbreaker",
-	"timesKilled": 2026,
+	"timesKilled": 259,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1638,
-			"dropRate": 0.8084896347482725
-		},
-		{
-			"itemName": "Orcish Axe",
-			"timesDropped": 173,
-			"dropRate": 0.08538993089832182
+			"timesDropped": 201,
+			"dropRate": 0.7760617760617761
 		},
 		{
 			"itemName": "Orcish Toothbrush",
-			"timesDropped": 167,
-			"dropRate": 0.0824284304047384
+			"timesDropped": 24,
+			"dropRate": 0.09266409266409266
 		},
 		{
 			"itemName": "Bone Fibula",
-			"timesDropped": 116,
-			"dropRate": 0.05725567620927937
+			"timesDropped": 23,
+			"dropRate": 0.0888030888030888
 		},
 		{
 			"itemName": "Bone Toothpick",
-			"timesDropped": 96,
-			"dropRate": 0.04738400789733465
+			"timesDropped": 16,
+			"dropRate": 0.06177606177606178
+		},
+		{
+			"itemName": "Orcish Axe",
+			"timesDropped": 15,
+			"dropRate": 0.05791505791505792
 		},
 		{
 			"itemName": "Bloodshot Giant Eye",
-			"timesDropped": 93,
-			"dropRate": 0.04590325765054294
-		},
-		{
-			"itemName": "Green Crystal Shard",
-			"timesDropped": 81,
-			"dropRate": 0.03998025666337611
+			"timesDropped": 10,
+			"dropRate": 0.03861003861003861
 		},
 		{
 			"itemName": "Green Gem",
-			"timesDropped": 69,
-			"dropRate": 0.03405725567620928
+			"timesDropped": 7,
+			"dropRate": 0.02702702702702703
 		},
 		{
-			"itemName": "Vampire Teeth",
-			"timesDropped": 26,
-			"dropRate": 0.012833168805528134
+			"itemName": "Green Crystal Shard",
+			"timesDropped": 6,
+			"dropRate": 0.023166023166023165
 		},
 		{
 			"itemName": "Berserk Potion",
-			"timesDropped": 25,
-			"dropRate": 0.012339585389930898
+			"timesDropped": 4,
+			"dropRate": 0.015444015444015444
 		},
 		{
-			"itemName": "Norcferatu Talisman",
-			"timesDropped": 15,
-			"dropRate": 0.007403751233958539
+			"itemName": "Vampire Teeth",
+			"timesDropped": 4,
+			"dropRate": 0.015444015444015444
 		},
 		{
 			"itemName": "Stone Skin Amulet",
-			"timesDropped": 9,
-			"dropRate": 0.004442250740375123
+			"timesDropped": 3,
+			"dropRate": 0.011583011583011582
+		},
+		{
+			"itemName": "Norcferatu Talisman",
+			"timesDropped": 1,
+			"dropRate": 0.003861003861003861
 		},
 		{
 			"itemName": "War Drum",
-			"timesDropped": 8,
-			"dropRate": 0.003948667324777887
+			"timesDropped": 1,
+			"dropRate": 0.003861003861003861
 		}
 	]
 }

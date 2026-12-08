@@ -1,11 +1,16 @@
 {
 	"monsterName": "Dromedary",
-	"timesKilled": 4673,
+	"timesKilled": 4676,
 	"items": [
 		{
 			"itemName": "Meat",
 			"timesDropped": 1636,
-			"dropRate": 0.3500962978814466
+			"dropRate": 0.3498716852010265
+		},
+		{
+			"itemName": "Meat (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.000213857998289136
 		}
 	]
 }

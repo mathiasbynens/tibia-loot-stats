@@ -1,11 +1,16 @@
 {
 	"monsterName": "Scorpion",
-	"timesKilled": 84840,
+	"timesKilled": 84865,
 	"items": [
 		{
 			"itemName": "Scorpion Tail",
-			"timesDropped": 4333,
-			"dropRate": 0.05107260726072607
+			"timesDropped": 4336,
+			"dropRate": 0.051092912272432685
+		},
+		{
+			"itemName": "Scorpion Tail (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.000011783420727037059
 		}
 	]
 }

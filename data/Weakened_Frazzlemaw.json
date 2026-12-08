@@ -1,101 +1,191 @@
 {
 	"monsterName": "Weakened Frazzlemaw",
-	"timesKilled": 26847,
+	"timesKilled": 27095,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 26847,
+			"timesDropped": 27095,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 16191,
-			"dropRate": 0.6030841434797184
+			"timesDropped": 16342,
+			"dropRate": 0.6031371101679277
 		},
 		{
 			"itemName": "Fairy Wings",
-			"timesDropped": 4165,
-			"dropRate": 0.1551383767273811
+			"timesDropped": 4205,
+			"dropRate": 0.15519468536630374
 		},
 		{
 			"itemName": "Skull",
-			"timesDropped": 3263,
-			"dropRate": 0.12154058181547286
+			"timesDropped": 3292,
+			"dropRate": 0.12149843144491604
 		},
 		{
 			"itemName": "Frazzle Tongue",
-			"timesDropped": 3142,
-			"dropRate": 0.11703356054680225
+			"timesDropped": 3192,
+			"dropRate": 0.11780771360029525
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 2798,
-			"dropRate": 0.10422021082430066
-		},
-		{
-			"itemName": "Great Health Potion",
-			"timesDropped": 2749,
-			"dropRate": 0.10239505345103736
+			"timesDropped": 2823,
+			"dropRate": 0.10418896475364459
 		},
 		{
 			"itemName": "Bone",
-			"timesDropped": 2748,
-			"dropRate": 0.10235780534137892
+			"timesDropped": 2778,
+			"dropRate": 0.10252814172356524
+		},
+		{
+			"itemName": "Great Health Potion",
+			"timesDropped": 2769,
+			"dropRate": 0.10219597711754937
 		},
 		{
 			"itemName": "Frazzle Skin",
-			"timesDropped": 2657,
-			"dropRate": 0.09896822736246136
+			"timesDropped": 2690,
+			"dropRate": 0.09928031002029895
 		},
 		{
 			"itemName": "Remains of a Fish",
-			"timesDropped": 2606,
-			"dropRate": 0.09706857376988118
+			"timesDropped": 2627,
+			"dropRate": 0.09695515777818786
 		},
 		{
 			"itemName": "Fish",
-			"timesDropped": 1740,
-			"dropRate": 0.06481171080567662
+			"timesDropped": 1769,
+			"dropRate": 0.06528879867134157
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 1656,
-			"dropRate": 0.061682869594368084
-		},
-		{
-			"itemName": "Fish Fin",
-			"timesDropped": 1384,
-			"dropRate": 0.05155138376727381
+			"timesDropped": 1678,
+			"dropRate": 0.06193024543273667
 		},
 		{
 			"itemName": "Big Bone",
-			"timesDropped": 1380,
-			"dropRate": 0.05140239132864007
+			"timesDropped": 1396,
+			"dropRate": 0.05152242111090607
+		},
+		{
+			"itemName": "Fish Fin",
+			"timesDropped": 1394,
+			"dropRate": 0.05144860675401366
 		},
 		{
 			"itemName": "Piece of Iron",
-			"timesDropped": 1349,
-			"dropRate": 0.05024769992922859
+			"timesDropped": 1358,
+			"dropRate": 0.050119948329950176
 		},
 		{
 			"itemName": "Iron Ore",
-			"timesDropped": 835,
-			"dropRate": 0.031102171564793085
+			"timesDropped": 842,
+			"dropRate": 0.031075844251706956
 		},
 		{
 			"itemName": "Traditional Sai",
-			"timesDropped": 80,
-			"dropRate": 0.002979848772674787
+			"timesDropped": 81,
+			"dropRate": 0.002989481454142831
 		},
 		{
 			"itemName": "Nightmare Blade",
 			"timesDropped": 78,
-			"dropRate": 0.002905352553357917
+			"dropRate": 0.0028787599188042075
 		},
 		{
 			"itemName": "Cluster of Solace",
 			"timesDropped": 41,
-			"dropRate": 0.0015271724959958282
+			"dropRate": 0.0015131943162945193
+		},
+		{
+			"itemName": "Bone (Anniversary Calendar Bonus)",
+			"timesDropped": 17,
+			"dropRate": 0.0006274220335855323
+		},
+		{
+			"itemName": "Platinum Coin (Anniversary Calendar Bonus)",
+			"timesDropped": 10,
+			"dropRate": 0.0003690717844620779
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 9,
+			"dropRate": 0.0003321646060158701
+		},
+		{
+			"itemName": "Iron Ore (Anniversary Calendar Bonus)",
+			"timesDropped": 8,
+			"dropRate": 0.0002952574275696623
+		},
+		{
+			"itemName": "Skull (Anniversary Calendar Bonus)",
+			"timesDropped": 8,
+			"dropRate": 0.0002952574275696623
+		},
+		{
+			"itemName": "Remains of a Fish (Anniversary Calendar Bonus)",
+			"timesDropped": 7,
+			"dropRate": 0.0002583502491234545
+		},
+		{
+			"itemName": "Frazzle Tongue (Anniversary Calendar Bonus)",
+			"timesDropped": 6,
+			"dropRate": 0.00022144307067724673
+		},
+		{
+			"itemName": "Piece of Iron (Anniversary Calendar Bonus)",
+			"timesDropped": 6,
+			"dropRate": 0.00022144307067724673
+		},
+		{
+			"itemName": "Great Mana Potions (Anniversary Calendar Bonus)",
+			"timesDropped": 4,
+			"dropRate": 0.00014762871378483114
+		},
+		{
+			"itemName": "Big Bone (Anniversary Calendar Bonus)",
+			"timesDropped": 3,
+			"dropRate": 0.00011072153533862336
+		},
+		{
+			"itemName": "Frazzle Skin (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00007381435689241557
+		},
+		{
+			"itemName": "Great Mana Potion (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00007381435689241557
+		},
+		{
+			"itemName": "Platinum Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00007381435689241557
+		},
+		{
+			"itemName": "Bones (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.000036907178446207786
+		},
+		{
+			"itemName": "Fairy Wings (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.000036907178446207786
+		},
+		{
+			"itemName": "Great Health Potion (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.000036907178446207786
+		},
+		{
+			"itemName": "Great Health Potions (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.000036907178446207786
+		},
+		{
+			"itemName": "Ham (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.000036907178446207786
 		}
 	]
 }

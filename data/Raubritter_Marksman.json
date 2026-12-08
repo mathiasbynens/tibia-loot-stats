@@ -1,71 +1,71 @@
 {
 	"monsterName": "Raubritter Marksman",
-	"timesKilled": 78998,
+	"timesKilled": 80593,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 78998,
+			"timesDropped": 80593,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Cuirass Plate",
-			"timesDropped": 3918,
-			"dropRate": 0.04959619230866604
+			"timesDropped": 4002,
+			"dropRate": 0.0496569180946236
 		},
 		{
 			"itemName": "Stag Parchment",
-			"timesDropped": 1928,
-			"dropRate": 0.024405681156484973
+			"timesDropped": 1973,
+			"dropRate": 0.02448103433300659
 		},
 		{
 			"itemName": "Blue Crystal Shard",
-			"timesDropped": 1526,
-			"dropRate": 0.019316944732778046
-		},
-		{
-			"itemName": "Green Crystal Shard",
-			"timesDropped": 1511,
-			"dropRate": 0.019127066508012863
+			"timesDropped": 1555,
+			"dropRate": 0.0192944796694502
 		},
 		{
 			"itemName": "Violet Crystal Shard",
-			"timesDropped": 1509,
-			"dropRate": 0.019101749411377503
+			"timesDropped": 1551,
+			"dropRate": 0.0192448475674066
+		},
+		{
+			"itemName": "Green Crystal Shard",
+			"timesDropped": 1546,
+			"dropRate": 0.019182807439852095
 		},
 		{
 			"itemName": "Green Gem",
-			"timesDropped": 647,
-			"dropRate": 0.008190080761538267
+			"timesDropped": 651,
+			"dropRate": 0.008077624607596192
 		},
 		{
 			"itemName": "Blue Gem",
-			"timesDropped": 610,
-			"dropRate": 0.007721714473784147
+			"timesDropped": 624,
+			"dropRate": 0.007742607918801881
 		},
 		{
 			"itemName": "Terra Mantle",
-			"timesDropped": 558,
-			"dropRate": 0.007063469961264842
+			"timesDropped": 570,
+			"dropRate": 0.007072574541213256
 		},
 		{
 			"itemName": "Crystalline Arrow",
-			"timesDropped": 408,
-			"dropRate": 0.005164687713613003
+			"timesDropped": 416,
+			"dropRate": 0.005161738612534587
 		},
 		{
 			"itemName": "Ring of Blue Plasma",
-			"timesDropped": 381,
-			"dropRate": 0.0048229069090356715
+			"timesDropped": 391,
+			"dropRate": 0.004851537974762076
 		},
 		{
 			"itemName": "Composite Hornbow",
-			"timesDropped": 359,
-			"dropRate": 0.004544418846046735
+			"timesDropped": 367,
+			"dropRate": 0.004553745362500465
 		},
 		{
 			"itemName": "Violet Gem",
-			"timesDropped": 213,
-			"dropRate": 0.0026962707916656117
+			"timesDropped": 215,
+			"dropRate": 0.002667725484843597
 		}
 	]
 }

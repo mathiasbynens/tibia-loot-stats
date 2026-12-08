@@ -1,66 +1,61 @@
 {
 	"monsterName": "Gloom Maw",
-	"timesKilled": 2042,
+	"timesKilled": 255,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1513,
-			"dropRate": 0.7409402546523016
-		},
-		{
-			"itemName": "Piece of Frozen Night",
-			"timesDropped": 158,
-			"dropRate": 0.07737512242899118
-		},
-		{
-			"itemName": "Onyx Chip",
-			"timesDropped": 110,
-			"dropRate": 0.05386875612144956
+			"timesDropped": 178,
+			"dropRate": 0.6980392156862745
 		},
 		{
 			"itemName": "Black Pearl",
-			"timesDropped": 98,
-			"dropRate": 0.047992164544564155
+			"timesDropped": 18,
+			"dropRate": 0.07058823529411765
 		},
 		{
 			"itemName": "Chain Leash",
-			"timesDropped": 98,
-			"dropRate": 0.047992164544564155
+			"timesDropped": 18,
+			"dropRate": 0.07058823529411765
 		},
 		{
-			"itemName": "Bat Wing",
-			"timesDropped": 52,
-			"dropRate": 0.025465230166503428
+			"itemName": "Piece of Frozen Night",
+			"timesDropped": 17,
+			"dropRate": 0.06666666666666667
+		},
+		{
+			"itemName": "Onyx Chip",
+			"timesDropped": 16,
+			"dropRate": 0.06274509803921569
 		},
 		{
 			"itemName": "Black Shield",
-			"timesDropped": 51,
-			"dropRate": 0.02497551420176298
+			"timesDropped": 7,
+			"dropRate": 0.027450980392156862
+		},
+		{
+			"itemName": "Bat Wing",
+			"timesDropped": 6,
+			"dropRate": 0.023529411764705882
 		},
 		{
 			"itemName": "Red Gem",
-			"timesDropped": 49,
-			"dropRate": 0.023996082272282077
-		},
-		{
-			"itemName": "Norcferatu Talisman",
-			"timesDropped": 23,
-			"dropRate": 0.011263467189030362
-		},
-		{
-			"itemName": "Batwing Hat",
-			"timesDropped": 12,
-			"dropRate": 0.005876591576885406
+			"timesDropped": 4,
+			"dropRate": 0.01568627450980392
 		},
 		{
 			"itemName": "Stone Skin Amulet",
-			"timesDropped": 11,
-			"dropRate": 0.0053868756121449556
+			"timesDropped": 3,
+			"dropRate": 0.011764705882352941
 		},
 		{
-			"itemName": "Tiny Bat Coffin",
-			"timesDropped": 7,
-			"dropRate": 0.0034280117531831538
+			"itemName": "Batwing Hat",
+			"timesDropped": 1,
+			"dropRate": 0.00392156862745098
+		},
+		{
+			"itemName": "Norcferatu Talisman",
+			"timesDropped": 1,
+			"dropRate": 0.00392156862745098
 		}
 	]
 }

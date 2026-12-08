@@ -1,71 +1,66 @@
 {
 	"monsterName": "Dworc Shadowstalker",
-	"timesKilled": 1707,
+	"timesKilled": 206,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1468,
-			"dropRate": 0.8599882835383714
+			"timesDropped": 172,
+			"dropRate": 0.8349514563106796
 		},
 		{
 			"itemName": "Blood Amulet",
-			"timesDropped": 125,
-			"dropRate": 0.07322788517867604
-		},
-		{
-			"itemName": "Small Sapphire",
-			"timesDropped": 89,
-			"dropRate": 0.05213825424721734
+			"timesDropped": 12,
+			"dropRate": 0.05825242718446602
 		},
 		{
 			"itemName": "Bone Rattle",
-			"timesDropped": 86,
-			"dropRate": 0.05038078500292911
-		},
-		{
-			"itemName": "Small Emerald",
-			"timesDropped": 71,
-			"dropRate": 0.04159343878148799
+			"timesDropped": 11,
+			"dropRate": 0.05339805825242718
 		},
 		{
 			"itemName": "Vampire Teeth",
-			"timesDropped": 67,
-			"dropRate": 0.03925014645577036
+			"timesDropped": 10,
+			"dropRate": 0.04854368932038835
 		},
 		{
 			"itemName": "Small Ruby",
-			"timesDropped": 61,
-			"dropRate": 0.035735207967193906
+			"timesDropped": 8,
+			"dropRate": 0.038834951456310676
 		},
 		{
 			"itemName": "Green Crystal Shard",
-			"timesDropped": 48,
-			"dropRate": 0.028119507908611598
+			"timesDropped": 7,
+			"dropRate": 0.03398058252427184
+		},
+		{
+			"itemName": "Small Emerald",
+			"timesDropped": 7,
+			"dropRate": 0.03398058252427184
+		},
+		{
+			"itemName": "Small Sapphire",
+			"timesDropped": 7,
+			"dropRate": 0.03398058252427184
 		},
 		{
 			"itemName": "Poison Dagger",
-			"timesDropped": 26,
-			"dropRate": 0.015231400117164616
+			"timesDropped": 3,
+			"dropRate": 0.014563106796116505
 		},
 		{
 			"itemName": "Norcferatu Talisman",
-			"timesDropped": 17,
-			"dropRate": 0.00995899238429994
-		},
-		{
-			"itemName": "Stone Skin Amulet",
-			"timesDropped": 11,
-			"dropRate": 0.006444053895723492
+			"timesDropped": 2,
+			"dropRate": 0.009708737864077669
 		},
 		{
 			"itemName": "Ripper Lance",
-			"timesDropped": 6,
-			"dropRate": 0.0035149384885764497
+			"timesDropped": 1,
+			"dropRate": 0.0048543689320388345
 		},
 		{
 			"itemName": "Tribal Mask",
-			"timesDropped": 6,
-			"dropRate": 0.0035149384885764497
+			"timesDropped": 1,
+			"dropRate": 0.0048543689320388345
 		}
 	]
 }

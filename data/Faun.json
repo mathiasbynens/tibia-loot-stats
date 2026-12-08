@@ -1,101 +1,141 @@
 {
 	"monsterName": "Faun",
-	"timesKilled": 14159,
+	"timesKilled": 14211,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 14159,
-			"dropRate": 1
+			"timesDropped": 14210,
+			"dropRate": 0.9999296319752304
 		},
 		{
 			"itemName": "Dandelion Seeds",
-			"timesDropped": 2147,
-			"dropRate": 0.151635002471926
+			"timesDropped": 2156,
+			"dropRate": 0.1517134614031384
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 1728,
-			"dropRate": 0.12204251712691574
+			"timesDropped": 1733,
+			"dropRate": 0.121947786925621
 		},
 		{
 			"itemName": "Shimmering Beetles",
-			"timesDropped": 1405,
-			"dropRate": 0.09923017162228971
+			"timesDropped": 1409,
+			"dropRate": 0.09914854690028851
 		},
 		{
 			"itemName": "Fresh Fruit",
-			"timesDropped": 1390,
-			"dropRate": 0.09817077477222967
+			"timesDropped": 1397,
+			"dropRate": 0.09830413060305397
 		},
 		{
 			"itemName": "Leaf Star",
-			"timesDropped": 1149,
-			"dropRate": 0.08114979871459849
+			"timesDropped": 1158,
+			"dropRate": 0.08148617268313278
 		},
 		{
 			"itemName": "Goat Grass",
-			"timesDropped": 1129,
-			"dropRate": 0.07973726958118511
+			"timesDropped": 1134,
+			"dropRate": 0.07979734008866371
 		},
 		{
 			"itemName": "Cookie",
-			"timesDropped": 870,
-			"dropRate": 0.06144501730348188
+			"timesDropped": 872,
+			"dropRate": 0.061360917599043
 		},
 		{
 			"itemName": "Rainbow Quartz",
-			"timesDropped": 784,
-			"dropRate": 0.055371142029804366
+			"timesDropped": 785,
+			"dropRate": 0.055238899444092604
 		},
 		{
 			"itemName": "Panpipes",
-			"timesDropped": 752,
-			"dropRate": 0.053111095416342964
+			"timesDropped": 758,
+			"dropRate": 0.0533389627753149
 		},
 		{
 			"itemName": "Small Stone",
 			"timesDropped": 734,
-			"dropRate": 0.051839819196270925
+			"dropRate": 0.05165013018084583
 		},
 		{
 			"itemName": "Grapes",
-			"timesDropped": 718,
-			"dropRate": 0.05070979588954022
+			"timesDropped": 723,
+			"dropRate": 0.05087608190838083
 		},
 		{
 			"itemName": "Great Health Potion",
-			"timesDropped": 464,
-			"dropRate": 0.03277067589519034
+			"timesDropped": 465,
+			"dropRate": 0.032721131517838294
 		},
 		{
 			"itemName": "Small Enchanted Sapphire",
-			"timesDropped": 364,
-			"dropRate": 0.025708030228123454
+			"timesDropped": 366,
+			"dropRate": 0.025754697065653368
 		},
 		{
 			"itemName": "Wood Cape",
-			"timesDropped": 323,
-			"dropRate": 0.022812345504626033
+			"timesDropped": 324,
+			"dropRate": 0.022799240025332488
 		},
 		{
 			"itemName": "Leaf Legs",
 			"timesDropped": 79,
-			"dropRate": 0.005579490076982838
+			"dropRate": 0.005559073956794033
 		},
 		{
 			"itemName": "Wooden Spellbook",
 			"timesDropped": 52,
-			"dropRate": 0.0036725757468747794
+			"dropRate": 0.0036591372880163254
 		},
 		{
 			"itemName": "Die",
 			"timesDropped": 13,
-			"dropRate": 0.0009181439367186949
+			"dropRate": 0.0009147843220040814
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 8,
+			"dropRate": 0.0005629441981563578
 		},
 		{
 			"itemName": "Mandrake",
 			"timesDropped": 6,
-			"dropRate": 0.000423758740024013
+			"dropRate": 0.0004222081486172683
+		},
+		{
+			"itemName": "Panpipes (Anniversary Calendar Bonus)",
+			"timesDropped": 3,
+			"dropRate": 0.00021110407430863416
+		},
+		{
+			"itemName": "Grapes (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00014073604953908944
+		},
+		{
+			"itemName": "Small Stones (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00014073604953908944
+		},
+		{
+			"itemName": "Strong Health Potions (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00014073604953908944
+		},
+		{
+			"itemName": "Leaf Legs (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00007036802476954472
+		},
+		{
+			"itemName": "Shimmering Beetles (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00007036802476954472
+		},
+		{
+			"itemName": "Small Enchanted Sapphires (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00007036802476954472
 		}
 	]
 }

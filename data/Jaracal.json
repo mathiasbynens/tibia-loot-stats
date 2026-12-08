@@ -1,31 +1,31 @@
 {
 	"monsterName": "Jaracal",
-	"timesKilled": 1293,
+	"timesKilled": 1300,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1157,
-			"dropRate": 0.8948182521268369
+			"timesDropped": 1163,
+			"dropRate": 0.8946153846153846
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 178,
-			"dropRate": 0.13766434648105183
+			"timesDropped": 179,
+			"dropRate": 0.1376923076923077
 		},
 		{
 			"itemName": "Furry Club",
 			"timesDropped": 50,
-			"dropRate": 0.038669760247486466
+			"dropRate": 0.038461538461538464
 		},
 		{
 			"itemName": "Beastslayer Axe",
 			"timesDropped": 39,
-			"dropRate": 0.030162412993039442
+			"dropRate": 0.03
 		},
 		{
 			"itemName": "Ham",
 			"timesDropped": 27,
-			"dropRate": 0.02088167053364269
+			"dropRate": 0.02076923076923077
 		}
 	]
 }

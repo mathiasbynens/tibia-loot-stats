@@ -1,41 +1,41 @@
 {
 	"monsterName": "Biting Book",
-	"timesKilled": 167,
+	"timesKilled": 176,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 125,
-			"dropRate": 0.7485029940119761
+			"timesDropped": 131,
+			"dropRate": 0.7443181818181818
 		},
 		{
 			"itemName": "Book Page",
-			"timesDropped": 112,
-			"dropRate": 0.6706586826347305
+			"timesDropped": 118,
+			"dropRate": 0.6704545454545454
 		},
 		{
 			"itemName": "Glowing Rune",
-			"timesDropped": 66,
-			"dropRate": 0.39520958083832336
+			"timesDropped": 69,
+			"dropRate": 0.39204545454545453
 		},
 		{
 			"itemName": "Silken Bookmark",
-			"timesDropped": 39,
-			"dropRate": 0.23353293413173654
+			"timesDropped": 40,
+			"dropRate": 0.22727272727272727
 		},
 		{
 			"itemName": "Big Bone",
-			"timesDropped": 11,
-			"dropRate": 0.0658682634730539
+			"timesDropped": 12,
+			"dropRate": 0.06818181818181818
 		},
 		{
 			"itemName": "Meat",
 			"timesDropped": 5,
-			"dropRate": 0.029940119760479042
+			"dropRate": 0.028409090909090908
 		},
 		{
 			"itemName": "Ruby Necklace",
 			"timesDropped": 2,
-			"dropRate": 0.011976047904191617
+			"dropRate": 0.011363636363636364
 		}
 	]
 }

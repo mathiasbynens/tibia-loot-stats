@@ -1,46 +1,46 @@
 {
 	"monsterName": "Dark Apprentice",
-	"timesKilled": 109707,
+	"timesKilled": 109712,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 82342,
-			"dropRate": 0.7505628628984476
+			"timesDropped": 82346,
+			"dropRate": 0.7505651159399154
 		},
 		{
 			"itemName": "Dead Frog",
 			"timesDropped": 13198,
-			"dropRate": 0.12030225965526356
+			"dropRate": 0.12029677701618784
 		},
 		{
 			"itemName": "Blank Rune",
 			"timesDropped": 8807,
-			"dropRate": 0.08027746634216595
+			"dropRate": 0.08027380778766224
 		},
 		{
 			"itemName": "Mana Potion",
 			"timesDropped": 3304,
-			"dropRate": 0.03011658326269062
+			"dropRate": 0.030115210733556948
 		},
 		{
 			"itemName": "Health Potion",
-			"timesDropped": 3191,
-			"dropRate": 0.029086566946502957
+			"timesDropped": 3192,
+			"dropRate": 0.029094356132419424
 		},
 		{
 			"itemName": "Wand of Dragonbreath",
 			"timesDropped": 2184,
-			"dropRate": 0.019907571987202274
+			"dropRate": 0.01990666472218171
 		},
 		{
 			"itemName": "Wand of Decay",
 			"timesDropped": 116,
-			"dropRate": 0.00105736188210415
+			"dropRate": 0.0010573136940352924
 		},
 		{
 			"itemName": "Reins",
 			"timesDropped": 8,
-			"dropRate": 0.00007292150911063104
+			"dropRate": 0.00007291818579553741
 		}
 	]
 }

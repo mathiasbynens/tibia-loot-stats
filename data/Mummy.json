@@ -1,81 +1,86 @@
 {
 	"monsterName": "Mummy",
-	"timesKilled": 6760,
+	"timesKilled": 6765,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 2662,
-			"dropRate": 0.3937869822485207
+			"timesDropped": 2663,
+			"dropRate": 0.39364375461936435
 		},
 		{
 			"itemName": "Worm",
 			"timesDropped": 1364,
-			"dropRate": 0.2017751479289941
+			"dropRate": 0.2016260162601626
 		},
 		{
 			"itemName": "Flask of Embalming Fluid",
 			"timesDropped": 795,
-			"dropRate": 0.11760355029585799
+			"dropRate": 0.11751662971175167
 		},
 		{
 			"itemName": "Gauze Bandage",
-			"timesDropped": 672,
-			"dropRate": 0.09940828402366864
+			"timesDropped": 673,
+			"dropRate": 0.09948263118994827
 		},
 		{
 			"itemName": "Magic Light Wand",
 			"timesDropped": 412,
-			"dropRate": 0.06094674556213018
+			"dropRate": 0.06090169992609017
 		},
 		{
 			"itemName": "Strange Talisman",
 			"timesDropped": 319,
-			"dropRate": 0.04718934911242603
+			"dropRate": 0.04715447154471545
 		},
 		{
 			"itemName": "Silver Brooch",
 			"timesDropped": 268,
-			"dropRate": 0.03964497041420118
+			"dropRate": 0.03961566888396157
 		},
 		{
 			"itemName": "Crystal Ring",
 			"timesDropped": 98,
-			"dropRate": 0.014497041420118343
+			"dropRate": 0.014486326681448633
 		},
 		{
 			"itemName": "Yellow Piece of Cloth",
 			"timesDropped": 71,
-			"dropRate": 0.010502958579881656
+			"dropRate": 0.01049519586104952
 		},
 		{
 			"itemName": "Black Pearl",
 			"timesDropped": 62,
-			"dropRate": 0.009171597633136094
+			"dropRate": 0.009164818920916482
 		},
 		{
 			"itemName": "Poison Dagger",
 			"timesDropped": 39,
-			"dropRate": 0.0057692307692307696
+			"dropRate": 0.005764966740576497
 		},
 		{
 			"itemName": "Black Shield",
 			"timesDropped": 11,
-			"dropRate": 0.0016272189349112425
+			"dropRate": 0.0016260162601626016
 		},
 		{
 			"itemName": "Silver Amulet",
 			"timesDropped": 8,
-			"dropRate": 0.001183431952662722
+			"dropRate": 0.0011825572801182557
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 6,
-			"dropRate": 0.0008875739644970414
+			"dropRate": 0.0008869179600886918
+		},
+		{
+			"itemName": "Worms (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00029563932002956393
 		},
 		{
 			"itemName": "Mini Mummy",
 			"timesDropped": 1,
-			"dropRate": 0.00014792899408284024
+			"dropRate": 0.00014781966001478197
 		}
 	]
 }

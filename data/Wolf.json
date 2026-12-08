@@ -1,21 +1,26 @@
 {
 	"monsterName": "Wolf",
-	"timesKilled": 139205,
+	"timesKilled": 139220,
 	"items": [
 		{
 			"itemName": "Meat",
-			"timesDropped": 97713,
-			"dropRate": 0.701935993678388
+			"timesDropped": 97716,
+			"dropRate": 0.7018819135181726
 		},
 		{
 			"itemName": "Wolf Paw",
 			"timesDropped": 1436,
-			"dropRate": 0.010315721418052513
+			"dropRate": 0.01031460996983192
+		},
+		{
+			"itemName": "Meat (Anniversary Calendar Bonus)",
+			"timesDropped": 8,
+			"dropRate": 0.000057463008188478665
 		},
 		{
 			"itemName": "Soul Prism",
 			"timesDropped": 1,
-			"dropRate": 0.000007183650012571387
+			"dropRate": 0.000007182876023559833
 		}
 	]
 }

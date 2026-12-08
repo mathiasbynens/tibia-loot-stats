@@ -1,71 +1,121 @@
 {
 	"monsterName": "Enfeebled Silencer",
-	"timesKilled": 16592,
+	"timesKilled": 16745,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 16592,
-			"dropRate": 1
+			"timesDropped": 16737,
+			"dropRate": 0.9995222454464019
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 6588,
-			"dropRate": 0.39705882352941174
+			"timesDropped": 6648,
+			"dropRate": 0.39701403404001195
 		},
 		{
 			"itemName": "Fairy Wings",
-			"timesDropped": 2041,
-			"dropRate": 0.12301108968177435
+			"timesDropped": 2068,
+			"dropRate": 0.123499552105106
 		},
 		{
 			"itemName": "Assassin Star",
-			"timesDropped": 1211,
-			"dropRate": 0.07298698167791706
+			"timesDropped": 1220,
+			"dropRate": 0.07285756942370857
 		},
 		{
 			"itemName": "Silencer Claws",
-			"timesDropped": 665,
-			"dropRate": 0.04007955641272903
+			"timesDropped": 671,
+			"dropRate": 0.040071663183039716
 		},
 		{
 			"itemName": "Haunted Blade",
-			"timesDropped": 249,
-			"dropRate": 0.015007232401157184
+			"timesDropped": 250,
+			"dropRate": 0.014929829799940281
 		},
 		{
 			"itemName": "Stealth Ring",
 			"timesDropped": 218,
-			"dropRate": 0.013138862102217937
+			"dropRate": 0.013018811585547924
 		},
 		{
 			"itemName": "Terra Boots",
-			"timesDropped": 155,
-			"dropRate": 0.009341851494696239
+			"timesDropped": 156,
+			"dropRate": 0.009316213795162735
 		},
 		{
 			"itemName": "Glorious Axe",
-			"timesDropped": 150,
-			"dropRate": 0.00904050144648023
+			"timesDropped": 151,
+			"dropRate": 0.009017617199163929
 		},
 		{
 			"itemName": "Terra Legs",
-			"timesDropped": 139,
-			"dropRate": 0.008377531340405014
+			"timesDropped": 140,
+			"dropRate": 0.008360704687966557
 		},
 		{
 			"itemName": "Shadow Sceptre",
-			"timesDropped": 136,
-			"dropRate": 0.00819672131147541
+			"timesDropped": 139,
+			"dropRate": 0.008300985368766797
 		},
 		{
 			"itemName": "Diamond Sceptre",
-			"timesDropped": 126,
-			"dropRate": 0.007594021215043395
+			"timesDropped": 127,
+			"dropRate": 0.0075843535383696625
 		},
 		{
 			"itemName": "Boots of Haste",
-			"timesDropped": 82,
-			"dropRate": 0.004942140790742526
+			"timesDropped": 85,
+			"dropRate": 0.005076142131979695
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 21,
+			"dropRate": 0.0012541057031949835
+		},
+		{
+			"itemName": "Platinum Coin (Anniversary Calendar Bonus)",
+			"timesDropped": 20,
+			"dropRate": 0.0011943863839952225
+		},
+		{
+			"itemName": "Platinum Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 4,
+			"dropRate": 0.00023887727679904448
+		},
+		{
+			"itemName": "Assassin Stars (Anniversary Calendar Bonus)",
+			"timesDropped": 3,
+			"dropRate": 0.00017915795759928336
+		},
+		{
+			"itemName": "Diamond Sceptre (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005971931919976112
+		},
+		{
+			"itemName": "Haunted Blade (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005971931919976112
+		},
+		{
+			"itemName": "Silencer Claws (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005971931919976112
+		},
+		{
+			"itemName": "Stealth Ring (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005971931919976112
+		},
+		{
+			"itemName": "Terra Boots (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005971931919976112
+		},
+		{
+			"itemName": "Terra Legs (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005971931919976112
 		}
 	]
 }

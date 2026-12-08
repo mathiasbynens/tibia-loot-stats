@@ -1,91 +1,121 @@
 {
 	"monsterName": "Boogy",
-	"timesKilled": 6432,
+	"timesKilled": 6469,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 6432,
+			"timesDropped": 6469,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Shimmering Beetles",
-			"timesDropped": 1178,
-			"dropRate": 0.18314676616915423
+			"timesDropped": 1189,
+			"dropRate": 0.18379965991652497
 		},
 		{
 			"itemName": "Fairy Wings",
-			"timesDropped": 952,
-			"dropRate": 0.1480099502487562
+			"timesDropped": 961,
+			"dropRate": 0.14855464523110218
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 943,
-			"dropRate": 0.14661069651741293
+			"timesDropped": 950,
+			"dropRate": 0.14685422785592828
 		},
 		{
 			"itemName": "Leaf Star",
-			"timesDropped": 514,
-			"dropRate": 0.07991293532338309
+			"timesDropped": 518,
+			"dropRate": 0.08007420003091668
 		},
 		{
 			"itemName": "Wood Mushroom",
-			"timesDropped": 346,
-			"dropRate": 0.053793532338308456
+			"timesDropped": 347,
+			"dropRate": 0.05364043901684959
 		},
 		{
 			"itemName": "Red Crystal Fragment",
 			"timesDropped": 231,
-			"dropRate": 0.03591417910447761
+			"dropRate": 0.03570876487865203
 		},
 		{
 			"itemName": "Ancient Coin",
 			"timesDropped": 205,
-			"dropRate": 0.03187189054726368
+			"dropRate": 0.03168959653733189
 		},
 		{
 			"itemName": "Prismatic Quartz",
-			"timesDropped": 202,
-			"dropRate": 0.03140547263681592
+			"timesDropped": 203,
+			"dropRate": 0.031380429741845725
 		},
 		{
 			"itemName": "Sling Herb",
-			"timesDropped": 195,
-			"dropRate": 0.03031716417910448
+			"timesDropped": 196,
+			"dropRate": 0.03029834595764415
 		},
 		{
 			"itemName": "Terra Amulet",
 			"timesDropped": 191,
-			"dropRate": 0.029695273631840796
+			"dropRate": 0.02952542896892874
 		},
 		{
 			"itemName": "Small Enchanted Emerald",
-			"timesDropped": 134,
-			"dropRate": 0.020833333333333332
+			"timesDropped": 135,
+			"dropRate": 0.020868758695316122
 		},
 		{
 			"itemName": "Berserk Potion",
 			"timesDropped": 72,
-			"dropRate": 0.011194029850746268
+			"dropRate": 0.011130004637501932
 		},
 		{
 			"itemName": "Golden Sickle",
 			"timesDropped": 66,
-			"dropRate": 0.010261194029850746
+			"dropRate": 0.010202504251043437
 		},
 		{
 			"itemName": "Wooden Spellbook",
 			"timesDropped": 38,
-			"dropRate": 0.005907960199004975
+			"dropRate": 0.005874169114237131
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 8,
+			"dropRate": 0.001236667181944659
 		},
 		{
 			"itemName": "Crystal of Power",
 			"timesDropped": 2,
-			"dropRate": 0.0003109452736318408
+			"dropRate": 0.0003091667954861648
+		},
+		{
+			"itemName": "Leaf Stars (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.0003091667954861648
 		},
 		{
 			"itemName": "Mandrake",
 			"timesDropped": 2,
-			"dropRate": 0.0003109452736318408
+			"dropRate": 0.0003091667954861648
+		},
+		{
+			"itemName": "Shimmering Beetles (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.0003091667954861648
+		},
+		{
+			"itemName": "Prismatic Quartzes (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.0001545833977430824
+		},
+		{
+			"itemName": "Sling Herb (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.0001545833977430824
+		},
+		{
+			"itemName": "Strong Health Potions (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.0001545833977430824
 		}
 	]
 }

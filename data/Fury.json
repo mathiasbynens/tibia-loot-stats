@@ -1,101 +1,101 @@
 {
 	"monsterName": "Fury",
-	"timesKilled": 24390,
+	"timesKilled": 24805,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 24110,
-			"dropRate": 0.988519885198852
+			"timesDropped": 24521,
+			"dropRate": 0.9885506954243096
 		},
 		{
 			"itemName": "Flask of Demonic Blood",
-			"timesDropped": 8610,
-			"dropRate": 0.35301353013530135
+			"timesDropped": 8750,
+			"dropRate": 0.3527514613989115
 		},
 		{
 			"itemName": "Jalapeno Pepper",
-			"timesDropped": 7329,
-			"dropRate": 0.3004920049200492
+			"timesDropped": 7456,
+			"dropRate": 0.3005845595646039
 		},
 		{
 			"itemName": "Demonic Essence",
-			"timesDropped": 5319,
-			"dropRate": 0.2180811808118081
+			"timesDropped": 5412,
+			"dropRate": 0.21818181818181817
 		},
 		{
 			"itemName": "Terra Rod",
-			"timesDropped": 4999,
-			"dropRate": 0.2049610496104961
+			"timesDropped": 5086,
+			"dropRate": 0.20503930659141303
 		},
 		{
 			"itemName": "Soul Orb",
-			"timesDropped": 4885,
-			"dropRate": 0.2002870028700287
+			"timesDropped": 4950,
+			"dropRate": 0.19955654101995565
 		},
 		{
 			"itemName": "Great Health Potion",
-			"timesDropped": 2544,
-			"dropRate": 0.10430504305043051
+			"timesDropped": 2590,
+			"dropRate": 0.1044144325740778
 		},
 		{
 			"itemName": "Slightly Rusted Legs",
-			"timesDropped": 2439,
-			"dropRate": 0.1
+			"timesDropped": 2480,
+			"dropRate": 0.09997984277363435
 		},
 		{
 			"itemName": "Small Amethyst",
-			"timesDropped": 1958,
-			"dropRate": 0.08027880278802788
+			"timesDropped": 2004,
+			"dropRate": 0.08079016327353356
 		},
 		{
 			"itemName": "Red Piece of Cloth",
-			"timesDropped": 981,
-			"dropRate": 0.040221402214022144
+			"timesDropped": 995,
+			"dropRate": 0.04011288046764765
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 614,
-			"dropRate": 0.025174251742517424
+			"timesDropped": 622,
+			"dropRate": 0.025075589598871195
 		},
 		{
 			"itemName": "Noble Axe",
-			"timesDropped": 478,
-			"dropRate": 0.01959819598195982
+			"timesDropped": 490,
+			"dropRate": 0.019754081838339044
 		},
 		{
 			"itemName": "Orichalcum Pearl",
-			"timesDropped": 325,
-			"dropRate": 0.013325133251332513
+			"timesDropped": 332,
+			"dropRate": 0.013384398306792986
 		},
 		{
 			"itemName": "Assassin Dagger",
-			"timesDropped": 217,
-			"dropRate": 0.008897088970889708
+			"timesDropped": 221,
+			"dropRate": 0.008909494053618221
 		},
 		{
 			"itemName": "Steel Boots",
-			"timesDropped": 169,
-			"dropRate": 0.006929069290692907
+			"timesDropped": 175,
+			"dropRate": 0.00705502922797823
 		},
 		{
 			"itemName": "Crystal Ring",
-			"timesDropped": 127,
-			"dropRate": 0.005207052070520705
+			"timesDropped": 129,
+			"dropRate": 0.005200564402338239
 		},
 		{
 			"itemName": "Death Ring",
 			"timesDropped": 28,
-			"dropRate": 0.0011480114801148012
+			"dropRate": 0.001128804676476517
 		},
 		{
 			"itemName": "Golden Legs",
 			"timesDropped": 27,
-			"dropRate": 0.001107011070110701
+			"dropRate": 0.0010884902237452126
 		},
 		{
 			"itemName": "Assassin Star",
-			"timesDropped": 24,
-			"dropRate": 0.0009840098400984009
+			"timesDropped": 25,
+			"dropRate": 0.0010078613182826044
 		}
 	]
 }

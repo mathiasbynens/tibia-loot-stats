@@ -1,46 +1,56 @@
 {
 	"monsterName": "Tarantula",
-	"timesKilled": 15448,
+	"timesKilled": 15458,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 12272,
-			"dropRate": 0.7944070429829104
+			"timesDropped": 12278,
+			"dropRate": 0.7942812783024971
 		},
 		{
 			"itemName": "Tarantula Egg",
 			"timesDropped": 1524,
-			"dropRate": 0.09865354738477473
+			"dropRate": 0.0985897270021995
 		},
 		{
 			"itemName": "Spider Fangs",
-			"timesDropped": 760,
-			"dropRate": 0.04919730709476955
+			"timesDropped": 762,
+			"dropRate": 0.04929486350109975
 		},
 		{
 			"itemName": "Brass Legs",
 			"timesDropped": 463,
-			"dropRate": 0.02997151734852408
+			"dropRate": 0.029952128347781083
 		},
 		{
 			"itemName": "Plate Shield",
-			"timesDropped": 271,
-			"dropRate": 0.01754272397721388
+			"timesDropped": 272,
+			"dropRate": 0.01759606676154742
 		},
 		{
 			"itemName": "Steel Helmet",
 			"timesDropped": 156,
-			"dropRate": 0.01009839461418954
+			"dropRate": 0.010091861819122784
 		},
 		{
 			"itemName": "Monk Robe",
 			"timesDropped": 51,
-			"dropRate": 0.0033013982392542723
+			"dropRate": 0.003299262517790141
 		},
 		{
 			"itemName": "Time Ring",
 			"timesDropped": 23,
-			"dropRate": 0.001488865872604868
+			"dropRate": 0.0014879027041014362
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00012938284383490748
+		},
+		{
+			"itemName": "Tarantula Egg (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00006469142191745374
 		}
 	]
 }

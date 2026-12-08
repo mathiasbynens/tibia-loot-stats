@@ -1,36 +1,41 @@
 {
 	"monsterName": "Gang Member",
-	"timesKilled": 5862,
+	"timesKilled": 5870,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 2864,
-			"dropRate": 0.4885704537700444
+			"timesDropped": 2868,
+			"dropRate": 0.4885860306643952
 		},
 		{
 			"itemName": "Leather Legs",
 			"timesDropped": 872,
-			"dropRate": 0.14875469123166155
+			"dropRate": 0.14855195911413968
 		},
 		{
 			"itemName": "Mace",
 			"timesDropped": 568,
-			"dropRate": 0.09689525759126578
+			"dropRate": 0.09676320272572402
 		},
 		{
 			"itemName": "Brown Bread",
-			"timesDropped": 319,
-			"dropRate": 0.05441828727396793
+			"timesDropped": 321,
+			"dropRate": 0.054684838160136286
 		},
 		{
 			"itemName": "Studded Legs",
 			"timesDropped": 295,
-			"dropRate": 0.050324121460252474
+			"dropRate": 0.05025553662691652
 		},
 		{
 			"itemName": "Club Ring",
 			"timesDropped": 57,
-			"dropRate": 0.009723643807574206
+			"dropRate": 0.009710391822827938
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00017035775127768313
 		}
 	]
 }

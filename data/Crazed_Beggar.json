@@ -1,81 +1,86 @@
 {
 	"monsterName": "Crazed Beggar",
-	"timesKilled": 4767,
+	"timesKilled": 4770,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 4736,
-			"dropRate": 0.9934969582546676
+			"timesDropped": 4739,
+			"dropRate": 0.9935010482180293
 		},
 		{
 			"itemName": "Dirty Cape",
-			"timesDropped": 2881,
-			"dropRate": 0.604363331235578
+			"timesDropped": 2883,
+			"dropRate": 0.6044025157232704
 		},
 		{
 			"itemName": "Roll",
-			"timesDropped": 936,
-			"dropRate": 0.19634990560100693
+			"timesDropped": 937,
+			"dropRate": 0.19643605870020964
 		},
 		{
 			"itemName": "Meat",
 			"timesDropped": 470,
-			"dropRate": 0.09859450388084749
+			"dropRate": 0.09853249475890985
 		},
 		{
 			"itemName": "Wooden Spoon",
 			"timesDropped": 457,
-			"dropRate": 0.09586742185861129
+			"dropRate": 0.09580712788259958
 		},
 		{
 			"itemName": "Wooden Hammer",
 			"timesDropped": 337,
-			"dropRate": 0.07069435703796938
+			"dropRate": 0.07064989517819706
 		},
 		{
 			"itemName": "Red Rose",
 			"timesDropped": 253,
-			"dropRate": 0.05307321166352003
+			"dropRate": 0.0530398322851153
 		},
 		{
 			"itemName": "Rolling Pin",
 			"timesDropped": 204,
-			"dropRate": 0.042794210195091255
+			"dropRate": 0.042767295597484274
 		},
 		{
 			"itemName": "Small Blue Pillow",
 			"timesDropped": 31,
-			"dropRate": 0.006503041745332494
+			"dropRate": 0.00649895178197065
 		},
 		{
 			"itemName": "Rum Flask",
 			"timesDropped": 26,
-			"dropRate": 0.0054541640444724145
+			"dropRate": 0.005450733752620545
 		},
 		{
 			"itemName": "Sling Herb",
 			"timesDropped": 25,
-			"dropRate": 0.005244388504300398
+			"dropRate": 0.005241090146750524
 		},
 		{
 			"itemName": "Lute",
 			"timesDropped": 16,
-			"dropRate": 0.003356408642752255
+			"dropRate": 0.0033542976939203353
 		},
 		{
 			"itemName": "Heavily Rusted Armor",
 			"timesDropped": 14,
-			"dropRate": 0.002936857562408223
+			"dropRate": 0.0029350104821802936
 		},
 		{
 			"itemName": "Very Noble-Looking Watch",
 			"timesDropped": 13,
-			"dropRate": 0.0027270820222362073
+			"dropRate": 0.0027253668763102725
 		},
 		{
 			"itemName": "Dwarven Ring",
 			"timesDropped": 5,
-			"dropRate": 0.0010488777008600798
+			"dropRate": 0.0010482180293501049
+		},
+		{
+			"itemName": "Roll (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00020964360587002095
 		}
 	]
 }

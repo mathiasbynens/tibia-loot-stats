@@ -1,91 +1,161 @@
 {
 	"monsterName": "Pixie",
-	"timesKilled": 17616,
+	"timesKilled": 17742,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 10587,
-			"dropRate": 0.6009877384196185
+			"timesDropped": 10666,
+			"dropRate": 0.6011723593732387
 		},
 		{
 			"itemName": "Wild Flowers",
-			"timesDropped": 3173,
-			"dropRate": 0.1801203451407811
+			"timesDropped": 3192,
+			"dropRate": 0.1799120730470071
 		},
 		{
 			"itemName": "Dandelion Seeds",
-			"timesDropped": 2592,
-			"dropRate": 0.14713896457765668
+			"timesDropped": 2609,
+			"dropRate": 0.14705219253748167
 		},
 		{
 			"itemName": "Fresh Fruit",
-			"timesDropped": 1775,
-			"dropRate": 0.10076067211625794
+			"timesDropped": 1798,
+			"dropRate": 0.10134144966745576
 		},
 		{
 			"itemName": "Colourful Snail Shell",
-			"timesDropped": 1719,
-			"dropRate": 0.09758174386920981
+			"timesDropped": 1738,
+			"dropRate": 0.09795964378311352
 		},
 		{
 			"itemName": "Leaf Star",
-			"timesDropped": 1549,
-			"dropRate": 0.0879314259763851
+			"timesDropped": 1564,
+			"dropRate": 0.08815240671852102
 		},
 		{
 			"itemName": "Star Herb",
-			"timesDropped": 866,
-			"dropRate": 0.04915985467756585
+			"timesDropped": 874,
+			"dropRate": 0.04926163904858528
 		},
 		{
 			"itemName": "Magic Light Wand",
-			"timesDropped": 782,
-			"dropRate": 0.044391462306993645
+			"timesDropped": 785,
+			"dropRate": 0.044245293653477624
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 574,
-			"dropRate": 0.03258401453224342
+			"timesDropped": 579,
+			"dropRate": 0.032634426783902604
 		},
 		{
 			"itemName": "Red Rose",
-			"timesDropped": 553,
-			"dropRate": 0.03139191643960036
+			"timesDropped": 555,
+			"dropRate": 0.03128170443016571
 		},
 		{
 			"itemName": "Rainbow Quartz",
-			"timesDropped": 531,
-			"dropRate": 0.030143051771117167
+			"timesDropped": 532,
+			"dropRate": 0.029985345507834518
 		},
 		{
 			"itemName": "Small Enchanted Amethyst",
-			"timesDropped": 366,
-			"dropRate": 0.02077656675749319
+			"timesDropped": 371,
+			"dropRate": 0.020910833051516177
 		},
 		{
 			"itemName": "Green Mushroom",
-			"timesDropped": 299,
-			"dropRate": 0.016973206176203452
+			"timesDropped": 300,
+			"dropRate": 0.016909029421711193
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 159,
-			"dropRate": 0.009025885558583106
+			"timesDropped": 160,
+			"dropRate": 0.009018149024912638
 		},
 		{
 			"itemName": "Butterfly Ring",
-			"timesDropped": 108,
-			"dropRate": 0.006130790190735695
+			"timesDropped": 109,
+			"dropRate": 0.006143614023221734
 		},
 		{
 			"itemName": "Dream Blossom Staff",
-			"timesDropped": 98,
-			"dropRate": 0.005563124432334241
+			"timesDropped": 100,
+			"dropRate": 0.005636343140570398
 		},
 		{
 			"itemName": "Wooden Spellbook",
 			"timesDropped": 59,
-			"dropRate": 0.003349227974568574
+			"dropRate": 0.0033254424529365347
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 15,
+			"dropRate": 0.0008454514710855597
+		},
+		{
+			"itemName": "Wild Flowers (Anniversary Calendar Bonus)",
+			"timesDropped": 11,
+			"dropRate": 0.0006199977454627438
+		},
+		{
+			"itemName": "Leaf Stars (Anniversary Calendar Bonus)",
+			"timesDropped": 6,
+			"dropRate": 0.00033818058843422386
+		},
+		{
+			"itemName": "Dandelion Seed",
+			"timesDropped": 4,
+			"dropRate": 0.00022545372562281593
+		},
+		{
+			"itemName": "Dandelion Seeds (Anniversary Calendar Bonus)",
+			"timesDropped": 4,
+			"dropRate": 0.00022545372562281593
+		},
+		{
+			"itemName": "Fresh Fruit (Anniversary Calendar Bonus)",
+			"timesDropped": 3,
+			"dropRate": 0.00016909029421711193
+		},
+		{
+			"itemName": "Great Mana Potion (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00011272686281140796
+		},
+		{
+			"itemName": "Rainbow Quartzes (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.00011272686281140796
+		},
+		{
+			"itemName": "Leaf Star (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005636343140570398
+		},
+		{
+			"itemName": "Magic Light Wand (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005636343140570398
+		},
+		{
+			"itemName": "Red Rose (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005636343140570398
+		},
+		{
+			"itemName": "Star Herb (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005636343140570398
+		},
+		{
+			"itemName": "Star Herbs (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00005636343140570398
+		},
+		{
+			"itemName": "Wild Flower",
+			"timesDropped": 1,
+			"dropRate": 0.00005636343140570398
 		}
 	]
 }

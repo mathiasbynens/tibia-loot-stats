@@ -1,51 +1,51 @@
 {
 	"monsterName": "Orc Spearman",
-	"timesKilled": 23798,
+	"timesKilled": 23852,
 	"items": [
 		{
 			"itemName": "Meat",
-			"timesDropped": 7238,
-			"dropRate": 0.3041432053113707
+			"timesDropped": 7253,
+			"dropRate": 0.30408351500922354
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 5831,
-			"dropRate": 0.24502058996554332
+			"timesDropped": 5844,
+			"dropRate": 0.2450109005534127
 		},
 		{
 			"itemName": "Spear",
-			"timesDropped": 4270,
-			"dropRate": 0.17942684259181443
+			"timesDropped": 4275,
+			"dropRate": 0.17923025322824082
 		},
 		{
 			"itemName": "Studded Legs",
-			"timesDropped": 2255,
-			"dropRate": 0.09475586183712917
+			"timesDropped": 2260,
+			"dropRate": 0.09475096427972497
 		},
 		{
 			"itemName": "Studded Helmet",
-			"timesDropped": 2092,
-			"dropRate": 0.08790654676863602
+			"timesDropped": 2096,
+			"dropRate": 0.08787523058862988
 		},
 		{
 			"itemName": "Machete",
-			"timesDropped": 684,
-			"dropRate": 0.028741911084965124
+			"timesDropped": 685,
+			"dropRate": 0.028718765721952037
 		},
 		{
 			"itemName": "Heavy Old Tome",
-			"timesDropped": 492,
-			"dropRate": 0.02067400621901
+			"timesDropped": 493,
+			"dropRate": 0.020669126278718766
 		},
 		{
 			"itemName": "Orc Leather",
-			"timesDropped": 467,
-			"dropRate": 0.019623497772922095
+			"timesDropped": 468,
+			"dropRate": 0.0196209961428811
 		},
 		{
 			"itemName": "Orc Tooth",
 			"timesDropped": 32,
-			"dropRate": 0.0013446508109925203
+			"dropRate": 0.001341606573872212
 		}
 	]
 }

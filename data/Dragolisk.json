@@ -1,61 +1,61 @@
 {
 	"monsterName": "Dragolisk",
-	"timesKilled": 2600,
+	"timesKilled": 2989,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1408,
-			"dropRate": 0.5415384615384615
+			"timesDropped": 1609,
+			"dropRate": 0.5383071261291402
 		},
 		{
 			"itemName": "Dragolisk Poison Gland",
-			"timesDropped": 354,
-			"dropRate": 0.13615384615384615
+			"timesDropped": 401,
+			"dropRate": 0.13415858146537304
 		},
 		{
 			"itemName": "Nimmersatt's Seal",
-			"timesDropped": 241,
-			"dropRate": 0.0926923076923077
-		},
-		{
-			"itemName": "Red Gem",
-			"timesDropped": 205,
-			"dropRate": 0.07884615384615384
+			"timesDropped": 278,
+			"dropRate": 0.09300769488123119
 		},
 		{
 			"itemName": "Giant Shimmering Pearl",
-			"timesDropped": 191,
-			"dropRate": 0.07346153846153847
+			"timesDropped": 240,
+			"dropRate": 0.08029441284710606
+		},
+		{
+			"itemName": "Red Gem",
+			"timesDropped": 226,
+			"dropRate": 0.07561057209769154
 		},
 		{
 			"itemName": "Dragolisk Eye",
-			"timesDropped": 128,
-			"dropRate": 0.04923076923076923
+			"timesDropped": 146,
+			"dropRate": 0.04884576781532285
 		},
 		{
 			"itemName": "Green Gem",
-			"timesDropped": 109,
-			"dropRate": 0.041923076923076924
+			"timesDropped": 131,
+			"dropRate": 0.04382736701237872
 		},
 		{
 			"itemName": "Ultimate Health Potion",
-			"timesDropped": 55,
-			"dropRate": 0.021153846153846155
+			"timesDropped": 66,
+			"dropRate": 0.022080963532954166
 		},
 		{
 			"itemName": "Dragon's Tail",
-			"timesDropped": 37,
-			"dropRate": 0.01423076923076923
+			"timesDropped": 44,
+			"dropRate": 0.014720642355302778
 		},
 		{
 			"itemName": "Ultimate Mana Potion",
-			"timesDropped": 24,
-			"dropRate": 0.009230769230769232
+			"timesDropped": 26,
+			"dropRate": 0.008698561391769822
 		},
 		{
 			"itemName": "Dragon Shield",
-			"timesDropped": 15,
-			"dropRate": 0.0057692307692307696
+			"timesDropped": 16,
+			"dropRate": 0.005352960856473737
 		}
 	]
 }

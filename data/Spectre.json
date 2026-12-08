@@ -1,91 +1,91 @@
 {
 	"monsterName": "Spectre",
-	"timesKilled": 1747,
+	"timesKilled": 2010,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1745,
-			"dropRate": 0.9988551803091014
+			"timesDropped": 2008,
+			"dropRate": 0.9990049751243781
 		},
 		{
 			"itemName": "Blank Rune",
-			"timesDropped": 570,
-			"dropRate": 0.3262736119061248
+			"timesDropped": 666,
+			"dropRate": 0.33134328358208953
 		},
 		{
 			"itemName": "Wand of Cosmic Energy",
-			"timesDropped": 193,
-			"dropRate": 0.11047510017172295
+			"timesDropped": 215,
+			"dropRate": 0.10696517412935323
 		},
 		{
 			"itemName": "Lyre",
-			"timesDropped": 162,
-			"dropRate": 0.09273039496279337
+			"timesDropped": 181,
+			"dropRate": 0.09004975124378109
 		},
 		{
 			"itemName": "Soul Orb",
-			"timesDropped": 116,
-			"dropRate": 0.06639954207212365
+			"timesDropped": 127,
+			"dropRate": 0.06318407960199005
 		},
 		{
 			"itemName": "Demonic Essence",
-			"timesDropped": 100,
-			"dropRate": 0.057240984544934176
-		},
-		{
-			"itemName": "Platinum Coin",
-			"timesDropped": 65,
-			"dropRate": 0.03720663995420721
+			"timesDropped": 114,
+			"dropRate": 0.056716417910447764
 		},
 		{
 			"itemName": "White Piece of Cloth",
-			"timesDropped": 62,
-			"dropRate": 0.035489410417859184
+			"timesDropped": 75,
+			"dropRate": 0.03731343283582089
+		},
+		{
+			"itemName": "Platinum Coin",
+			"timesDropped": 70,
+			"dropRate": 0.03482587064676617
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 26,
-			"dropRate": 0.014882655981682884
+			"timesDropped": 27,
+			"dropRate": 0.013432835820895522
 		},
 		{
 			"itemName": "Shiny Stone",
-			"timesDropped": 19,
-			"dropRate": 0.010875787063537493
+			"timesDropped": 24,
+			"dropRate": 0.011940298507462687
 		},
 		{
 			"itemName": "Silver Brooch",
-			"timesDropped": 16,
-			"dropRate": 0.009158557527189467
+			"timesDropped": 17,
+			"dropRate": 0.00845771144278607
 		},
 		{
 			"itemName": "Relic Sword",
-			"timesDropped": 10,
-			"dropRate": 0.005724098454493417
+			"timesDropped": 12,
+			"dropRate": 0.005970149253731343
 		},
 		{
 			"itemName": "Death Ring",
 			"timesDropped": 6,
-			"dropRate": 0.0034344590726960505
+			"dropRate": 0.0029850746268656717
 		},
 		{
 			"itemName": "Stealth Ring",
-			"timesDropped": 4,
-			"dropRate": 0.0022896393817973667
+			"timesDropped": 6,
+			"dropRate": 0.0029850746268656717
 		},
 		{
 			"itemName": "Shadow Sceptre",
 			"timesDropped": 3,
-			"dropRate": 0.0017172295363480253
+			"dropRate": 0.0014925373134328358
 		},
 		{
 			"itemName": "Stone Skin Amulet",
-			"timesDropped": 2,
-			"dropRate": 0.0011448196908986834
+			"timesDropped": 3,
+			"dropRate": 0.0014925373134328358
 		},
 		{
 			"itemName": "Demonbone Amulet",
 			"timesDropped": 1,
-			"dropRate": 0.0005724098454493417
+			"dropRate": 0.0004975124378109452
 		}
 	]
 }

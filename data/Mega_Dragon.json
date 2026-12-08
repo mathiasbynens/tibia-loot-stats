@@ -1,66 +1,66 @@
 {
 	"monsterName": "Mega Dragon",
-	"timesKilled": 3866,
+	"timesKilled": 4095,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1956,
-			"dropRate": 0.5059493016037248
+			"timesDropped": 2062,
+			"dropRate": 0.5035409035409035
 		},
 		{
 			"itemName": "Nimmersatt's Seal",
-			"timesDropped": 324,
-			"dropRate": 0.08380755302638386
+			"timesDropped": 341,
+			"dropRate": 0.08327228327228327
 		},
 		{
 			"itemName": "Ultimate Health Potion",
-			"timesDropped": 232,
-			"dropRate": 0.06001034661148474
+			"timesDropped": 245,
+			"dropRate": 0.05982905982905983
 		},
 		{
 			"itemName": "Red Gem",
-			"timesDropped": 204,
-			"dropRate": 0.05276771857216762
+			"timesDropped": 217,
+			"dropRate": 0.05299145299145299
 		},
 		{
 			"itemName": "Molten Dragon Essence",
-			"timesDropped": 185,
-			"dropRate": 0.04785307811691671
+			"timesDropped": 195,
+			"dropRate": 0.047619047619047616
 		},
 		{
 			"itemName": "Prismatic Quartz",
-			"timesDropped": 177,
-			"dropRate": 0.04578375581996896
+			"timesDropped": 192,
+			"dropRate": 0.046886446886446886
 		},
 		{
 			"itemName": "Ultimate Mana Potion",
-			"timesDropped": 165,
-			"dropRate": 0.042679772374547335
+			"timesDropped": 173,
+			"dropRate": 0.04224664224664225
 		},
 		{
 			"itemName": "Blue Gem",
-			"timesDropped": 152,
-			"dropRate": 0.03931712364200724
+			"timesDropped": 165,
+			"dropRate": 0.040293040293040296
 		},
 		{
 			"itemName": "Rainbow Quartz",
-			"timesDropped": 140,
-			"dropRate": 0.03621314019658562
+			"timesDropped": 147,
+			"dropRate": 0.035897435897435895
 		},
 		{
 			"itemName": "Mega Dragon Heart",
-			"timesDropped": 75,
-			"dropRate": 0.01939989653388515
+			"timesDropped": 80,
+			"dropRate": 0.019536019536019536
 		},
 		{
 			"itemName": "Violet Gem",
-			"timesDropped": 56,
-			"dropRate": 0.014485256078634247
+			"timesDropped": 60,
+			"dropRate": 0.014652014652014652
 		},
 		{
 			"itemName": "Dragon Slayer",
-			"timesDropped": 4,
-			"dropRate": 0.0010346611484738748
+			"timesDropped": 5,
+			"dropRate": 0.001221001221001221
 		}
 	]
 }

@@ -1,61 +1,61 @@
 {
 	"monsterName": "Mad Scientist",
-	"timesKilled": 34411,
+	"timesKilled": 34432,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 20681,
-			"dropRate": 0.6009996803347767
+			"timesDropped": 20694,
+			"dropRate": 0.601010687732342
 		},
 		{
 			"itemName": "Health Potion",
-			"timesDropped": 6888,
-			"dropRate": 0.20016855075411932
+			"timesDropped": 6892,
+			"dropRate": 0.20016263940520446
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 6735,
-			"dropRate": 0.195722298102351
+			"timesDropped": 6736,
+			"dropRate": 0.19563197026022305
 		},
 		{
 			"itemName": "White Mushroom",
 			"timesDropped": 2771,
-			"dropRate": 0.08052657580424864
+			"dropRate": 0.08047746282527882
 		},
 		{
 			"itemName": "Powder Herb",
-			"timesDropped": 2073,
-			"dropRate": 0.06024236436023365
+			"timesDropped": 2074,
+			"dropRate": 0.06023466542750929
 		},
 		{
 			"itemName": "Magic Light Wand",
-			"timesDropped": 708,
-			"dropRate": 0.020574816192496584
+			"timesDropped": 709,
+			"dropRate": 0.020591310408921933
 		},
 		{
 			"itemName": "Life Crystal",
 			"timesDropped": 685,
-			"dropRate": 0.019906425270988928
+			"dropRate": 0.0198942843866171
 		},
 		{
 			"itemName": "Cookie",
 			"timesDropped": 403,
-			"dropRate": 0.011711371363808084
+			"dropRate": 0.011704228624535316
 		},
 		{
 			"itemName": "Cream Cake",
 			"timesDropped": 278,
-			"dropRate": 0.008078812007788207
+			"dropRate": 0.008073884758364312
 		},
 		{
 			"itemName": "Small Enchanted Amethyst",
-			"timesDropped": 165,
-			"dropRate": 0.004794978349946238
+			"timesDropped": 166,
+			"dropRate": 0.004821096654275093
 		},
 		{
 			"itemName": "Mastermind Potion",
 			"timesDropped": 42,
-			"dropRate": 0.0012205399436226788
+			"dropRate": 0.0012197955390334573
 		}
 	]
 }

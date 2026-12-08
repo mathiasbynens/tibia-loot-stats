@@ -1,81 +1,81 @@
 {
 	"monsterName": "Cobra Scout",
-	"timesKilled": 8206,
+	"timesKilled": 8460,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 5906,
-			"dropRate": 0.7197172800389958
+			"timesDropped": 6102,
+			"dropRate": 0.7212765957446808
 		},
 		{
 			"itemName": "Opal",
-			"timesDropped": 1979,
-			"dropRate": 0.24116500121862053
+			"timesDropped": 2034,
+			"dropRate": 0.2404255319148936
 		},
 		{
 			"itemName": "Earth Arrow",
-			"timesDropped": 1575,
-			"dropRate": 0.19193273214720935
+			"timesDropped": 1623,
+			"dropRate": 0.19184397163120567
 		},
 		{
 			"itemName": "Cobra Crest",
-			"timesDropped": 1251,
-			"dropRate": 0.15244942724835486
+			"timesDropped": 1287,
+			"dropRate": 0.15212765957446808
 		},
 		{
 			"itemName": "Cheesy Figurine",
-			"timesDropped": 948,
-			"dropRate": 0.11552522544479649
+			"timesDropped": 980,
+			"dropRate": 0.11583924349881797
 		},
 		{
 			"itemName": "Gold Ingot",
-			"timesDropped": 461,
-			"dropRate": 0.05617840604435779
+			"timesDropped": 469,
+			"dropRate": 0.05543735224586288
 		},
 		{
 			"itemName": "Sacred Tree Amulet",
-			"timesDropped": 364,
-			"dropRate": 0.04435778698513283
+			"timesDropped": 373,
+			"dropRate": 0.04408983451536643
 		},
 		{
 			"itemName": "Red Gem",
-			"timesDropped": 351,
-			"dropRate": 0.04277358030709237
+			"timesDropped": 358,
+			"dropRate": 0.04231678486997636
 		},
 		{
 			"itemName": "Yellow Gem",
-			"timesDropped": 232,
-			"dropRate": 0.02827199610041433
+			"timesDropped": 236,
+			"dropRate": 0.027895981087470448
 		},
 		{
 			"itemName": "Small Emerald",
-			"timesDropped": 207,
-			"dropRate": 0.025225444796490373
+			"timesDropped": 212,
+			"dropRate": 0.025059101654846337
 		},
 		{
 			"itemName": "Green Crystal Shard",
-			"timesDropped": 183,
-			"dropRate": 0.022300755544723373
-		},
-		{
-			"itemName": "Green Gem",
-			"timesDropped": 122,
-			"dropRate": 0.014867170363148916
+			"timesDropped": 186,
+			"dropRate": 0.02198581560283688
 		},
 		{
 			"itemName": "Violet Gem",
-			"timesDropped": 122,
-			"dropRate": 0.014867170363148916
+			"timesDropped": 125,
+			"dropRate": 0.014775413711583925
+		},
+		{
+			"itemName": "Green Gem",
+			"timesDropped": 124,
+			"dropRate": 0.014657210401891253
+		},
+		{
+			"itemName": "Stone Skin Amulet",
+			"timesDropped": 58,
+			"dropRate": 0.006855791962174941
 		},
 		{
 			"itemName": "Ring of Red Plasma",
 			"timesDropped": 56,
-			"dropRate": 0.006824274920789666
-		},
-		{
-			"itemName": "Stone Skin Amulet",
-			"timesDropped": 56,
-			"dropRate": 0.006824274920789666
+			"dropRate": 0.006619385342789598
 		}
 	]
 }

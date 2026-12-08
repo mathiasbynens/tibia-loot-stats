@@ -1,96 +1,156 @@
 {
 	"monsterName": "Swan Maiden",
-	"timesKilled": 12576,
+	"timesKilled": 12637,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 7550,
-			"dropRate": 0.6003498727735369
+			"timesDropped": 7587,
+			"dropRate": 0.6003798369866266
 		},
 		{
 			"itemName": "Wild Flowers",
-			"timesDropped": 2523,
-			"dropRate": 0.2006202290076336
+			"timesDropped": 2534,
+			"dropRate": 0.20052227585661153
 		},
 		{
 			"itemName": "Colourful Snail Shell",
-			"timesDropped": 1850,
-			"dropRate": 0.14710559796437658
+			"timesDropped": 1858,
+			"dropRate": 0.14702856690670255
 		},
 		{
 			"itemName": "Powder Herb",
-			"timesDropped": 667,
-			"dropRate": 0.05303753180661577
+			"timesDropped": 675,
+			"dropRate": 0.05341457624436179
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 399,
-			"dropRate": 0.03172709923664122
+			"timesDropped": 401,
+			"dropRate": 0.031732214924428265
 		},
 		{
 			"itemName": "Silver Brooch",
 			"timesDropped": 375,
-			"dropRate": 0.029818702290076337
+			"dropRate": 0.029674764580200998
 		},
 		{
 			"itemName": "Small Enchanted Emerald",
-			"timesDropped": 330,
-			"dropRate": 0.026240458015267174
+			"timesDropped": 332,
+			"dropRate": 0.02627205824167128
 		},
 		{
 			"itemName": "White Pearl",
 			"timesDropped": 254,
-			"dropRate": 0.020197201017811705
+			"dropRate": 0.020099707208989476
 		},
 		{
 			"itemName": "Coral Brooch",
-			"timesDropped": 239,
-			"dropRate": 0.019004452926208653
+			"timesDropped": 242,
+			"dropRate": 0.019150114742423043
 		},
 		{
 			"itemName": "Opal",
-			"timesDropped": 235,
-			"dropRate": 0.018686386768447836
+			"timesDropped": 238,
+			"dropRate": 0.018833583920234234
 		},
 		{
 			"itemName": "Green Mushroom",
-			"timesDropped": 171,
-			"dropRate": 0.01359732824427481
+			"timesDropped": 172,
+			"dropRate": 0.013610825354118858
 		},
 		{
 			"itemName": "Clerical Mace",
-			"timesDropped": 122,
-			"dropRate": 0.009701017811704835
+			"timesDropped": 123,
+			"dropRate": 0.009733322782305927
 		},
 		{
 			"itemName": "Boots of Haste",
 			"timesDropped": 106,
-			"dropRate": 0.008428753180661578
+			"dropRate": 0.008388066788003481
 		},
 		{
 			"itemName": "Strong Mana Potion",
 			"timesDropped": 104,
-			"dropRate": 0.00826972010178117
+			"dropRate": 0.008229801376909077
 		},
 		{
 			"itemName": "Butterfly Ring",
-			"timesDropped": 92,
-			"dropRate": 0.007315521628498728
+			"timesDropped": 94,
+			"dropRate": 0.00743847432143705
 		},
 		{
 			"itemName": "Summer Dress",
 			"timesDropped": 58,
-			"dropRate": 0.004611959287531806
+			"dropRate": 0.004589696921737755
 		},
 		{
 			"itemName": "Flower Wreath",
 			"timesDropped": 52,
-			"dropRate": 0.004134860050890585
+			"dropRate": 0.0041149006884545385
 		},
 		{
 			"itemName": "Diamond Sceptre",
 			"timesDropped": 47,
-			"dropRate": 0.0037372773536895674
+			"dropRate": 0.003719237160718525
+		},
+		{
+			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
+			"timesDropped": 8,
+			"dropRate": 0.0006330616443776212
+		},
+		{
+			"itemName": "Coral Brooch (Anniversary Calendar Bonus)",
+			"timesDropped": 3,
+			"dropRate": 0.00023739811664160799
+		},
+		{
+			"itemName": "Wild Flowers (Anniversary Calendar Bonus)",
+			"timesDropped": 3,
+			"dropRate": 0.00023739811664160799
+		},
+		{
+			"itemName": "Great Mana Potion (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.0001582654110944053
+		},
+		{
+			"itemName": "Green Mushroom (Anniversary Calendar Bonus)",
+			"timesDropped": 2,
+			"dropRate": 0.0001582654110944053
+		},
+		{
+			"itemName": "Butterfly Ring (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00007913270554720265
+		},
+		{
+			"itemName": "Colourful Snail Shell (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00007913270554720265
+		},
+		{
+			"itemName": "Opals (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00007913270554720265
+		},
+		{
+			"itemName": "Strong Mana Potion (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00007913270554720265
+		},
+		{
+			"itemName": "White Pearl (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00007913270554720265
+		},
+		{
+			"itemName": "White Pearls (Anniversary Calendar Bonus)",
+			"timesDropped": 1,
+			"dropRate": 0.00007913270554720265
+		},
+		{
+			"itemName": "Wild Flower",
+			"timesDropped": 1,
+			"dropRate": 0.00007913270554720265
 		}
 	]
 }
