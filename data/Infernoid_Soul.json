@@ -1,46 +1,46 @@
 {
 	"monsterName": "Infernoid Soul",
-	"timesKilled": 5567,
+	"timesKilled": 5638,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 3599,
-			"dropRate": 0.6464882342374708
+			"timesDropped": 3643,
+			"dropRate": 0.646151117417524
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 1137,
-			"dropRate": 0.2042392671097539
+			"timesDropped": 1152,
+			"dropRate": 0.20432777580702377
 		},
 		{
 			"itemName": "Burst Arrow",
-			"timesDropped": 1090,
-			"dropRate": 0.19579665888270165
+			"timesDropped": 1105,
+			"dropRate": 0.19599148634267471
 		},
 		{
 			"itemName": "Infernoid Ember",
-			"timesDropped": 446,
-			"dropRate": 0.08011496317585773
+			"timesDropped": 449,
+			"dropRate": 0.07963816956367506
 		},
 		{
 			"itemName": "Fire Mushroom",
-			"timesDropped": 165,
-			"dropRate": 0.029638943775821807
+			"timesDropped": 168,
+			"dropRate": 0.0297978006385243
 		},
 		{
 			"itemName": "Torch",
 			"timesDropped": 110,
-			"dropRate": 0.01975929585054787
+			"dropRate": 0.019510464703795673
 		},
 		{
 			"itemName": "Coal",
 			"timesDropped": 28,
-			"dropRate": 0.005029638943775822
+			"dropRate": 0.004966300106420717
 		},
 		{
 			"itemName": "Might Ring",
 			"timesDropped": 8,
-			"dropRate": 0.0014370396982216634
+			"dropRate": 0.001418942887548776
 		}
 	]
 }

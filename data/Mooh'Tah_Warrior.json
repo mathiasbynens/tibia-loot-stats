@@ -1,101 +1,101 @@
 {
 	"monsterName": "Mooh'tah Warrior",
-	"timesKilled": 15297,
+	"timesKilled": 15417,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 15297,
+			"timesDropped": 15417,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 6222,
-			"dropRate": 0.40674642086683666
+			"timesDropped": 6268,
+			"dropRate": 0.4065641823960563
 		},
 		{
 			"itemName": "Mooh'tah Shell",
-			"timesDropped": 2275,
-			"dropRate": 0.14872197162842388
+			"timesDropped": 2291,
+			"dropRate": 0.1486021923850295
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 1123,
-			"dropRate": 0.0734130875335033
+			"timesDropped": 1131,
+			"dropRate": 0.07336057598754621
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 1100,
-			"dropRate": 0.07190952474341374
+			"timesDropped": 1108,
+			"dropRate": 0.07186871635207888
 		},
 		{
 			"itemName": "Small Amethyst",
-			"timesDropped": 777,
-			"dropRate": 0.050794273386938614
+			"timesDropped": 782,
+			"dropRate": 0.050723227605889605
 		},
 		{
 			"itemName": "Minotaur Horn",
-			"timesDropped": 774,
-			"dropRate": 0.05059815650127476
+			"timesDropped": 776,
+			"dropRate": 0.050334046831419864
 		},
 		{
 			"itemName": "Minotaur Leather",
-			"timesDropped": 759,
-			"dropRate": 0.04961757207295548
-		},
-		{
-			"itemName": "Small Ruby",
-			"timesDropped": 754,
-			"dropRate": 0.04929071059684906
+			"timesDropped": 763,
+			"dropRate": 0.04949082182006875
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 751,
-			"dropRate": 0.0490945937111852
+			"timesDropped": 757,
+			"dropRate": 0.04910164104559901
+		},
+		{
+			"itemName": "Small Ruby",
+			"timesDropped": 756,
+			"dropRate": 0.04903677758318739
 		},
 		{
 			"itemName": "Small Emerald",
-			"timesDropped": 732,
-			"dropRate": 0.04785252010198078
+			"timesDropped": 739,
+			"dropRate": 0.04793409872218979
 		},
 		{
 			"itemName": "Cowtana",
-			"timesDropped": 216,
-			"dropRate": 0.014120415767797607
+			"timesDropped": 220,
+			"dropRate": 0.014269961730557177
 		},
 		{
 			"itemName": "Sword Ring",
-			"timesDropped": 150,
-			"dropRate": 0.009805844283192783
-		},
-		{
-			"itemName": "Guardian Shield",
-			"timesDropped": 134,
-			"dropRate": 0.00875988755965222
+			"timesDropped": 152,
+			"dropRate": 0.009859246286566778
 		},
 		{
 			"itemName": "Mooh'tah Plate",
-			"timesDropped": 134,
-			"dropRate": 0.00875988755965222
+			"timesDropped": 138,
+			"dropRate": 0.008951157812804048
+		},
+		{
+			"itemName": "Guardian Shield",
+			"timesDropped": 135,
+			"dropRate": 0.008756567425569177
 		},
 		{
 			"itemName": "Knight Legs",
-			"timesDropped": 130,
-			"dropRate": 0.00849839837876708
+			"timesDropped": 132,
+			"dropRate": 0.008561977038334306
 		},
 		{
 			"itemName": "Red Piece of Cloth",
 			"timesDropped": 122,
-			"dropRate": 0.007975420016996797
+			"dropRate": 0.007913342414218072
 		},
 		{
 			"itemName": "Knight Armor",
 			"timesDropped": 96,
-			"dropRate": 0.006275740341243381
+			"dropRate": 0.006226892391515859
 		},
 		{
 			"itemName": "Minotaur Trophy",
-			"timesDropped": 20,
-			"dropRate": 0.0013074459044257044
+			"timesDropped": 21,
+			"dropRate": 0.0013621327106440942
 		}
 	]
 }

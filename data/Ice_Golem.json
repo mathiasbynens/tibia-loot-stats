@@ -1,71 +1,71 @@
 {
 	"monsterName": "Ice Golem",
-	"timesKilled": 66598,
+	"timesKilled": 66634,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 66598,
+			"timesDropped": 66634,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Frosty Heart",
-			"timesDropped": 9524,
-			"dropRate": 0.14300729751644192
+			"timesDropped": 9530,
+			"dropRate": 0.14302007983912116
 		},
 		{
 			"itemName": "Ice Cube",
-			"timesDropped": 3383,
-			"dropRate": 0.0507973212408781
+			"timesDropped": 3384,
+			"dropRate": 0.05078488459345079
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 1998,
-			"dropRate": 0.030000900927955796
+			"timesDropped": 1999,
+			"dropRate": 0.029999699852927934
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 1644,
-			"dropRate": 0.024685425988768432
+			"dropRate": 0.024672089323768645
 		},
 		{
 			"itemName": "Black Pearl",
 			"timesDropped": 988,
-			"dropRate": 0.014835280338748912
+			"dropRate": 0.014827265360026412
 		},
 		{
 			"itemName": "Small Diamond",
 			"timesDropped": 491,
-			"dropRate": 0.007372593771584732
+			"dropRate": 0.007368610619203409
 		},
 		{
 			"itemName": "Crystal Sword",
 			"timesDropped": 379,
-			"dropRate": 0.005690861587435058
+			"dropRate": 0.005687787015637663
 		},
 		{
 			"itemName": "Small Sapphire",
-			"timesDropped": 377,
-			"dropRate": 0.005660830655575243
+			"timesDropped": 378,
+			"dropRate": 0.005672779662034397
 		},
 		{
 			"itemName": "Strange Helmet",
 			"timesDropped": 238,
-			"dropRate": 0.0035736808913180576
+			"dropRate": 0.003571750157577213
 		},
 		{
 			"itemName": "Ice Rapier",
 			"timesDropped": 219,
-			"dropRate": 0.0032883870386498093
+			"dropRate": 0.0032866104391151662
 		},
 		{
 			"itemName": "Shard",
 			"timesDropped": 123,
-			"dropRate": 0.00184690230937866
+			"dropRate": 0.0018459044932016687
 		},
 		{
 			"itemName": "Glacier Mask",
 			"timesDropped": 121,
-			"dropRate": 0.0018168713775188444
+			"dropRate": 0.0018158897859951377
 		}
 	]
 }

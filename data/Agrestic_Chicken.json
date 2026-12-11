@@ -1,26 +1,26 @@
 {
 	"monsterName": "Agrestic Chicken",
-	"timesKilled": 4116,
+	"timesKilled": 4134,
 	"items": [
 		{
 			"itemName": "Chicken Feather",
-			"timesDropped": 714,
-			"dropRate": 0.17346938775510204
+			"timesDropped": 715,
+			"dropRate": 0.17295597484276728
 		},
 		{
 			"itemName": "Worm",
-			"timesDropped": 387,
-			"dropRate": 0.09402332361516035
+			"timesDropped": 391,
+			"dropRate": 0.094581519109821
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 99,
-			"dropRate": 0.024052478134110787
+			"timesDropped": 100,
+			"dropRate": 0.024189646831156264
 		},
 		{
 			"itemName": "Egg",
 			"timesDropped": 38,
-			"dropRate": 0.00923226433430515
+			"dropRate": 0.009192065795839382
 		}
 	]
 }

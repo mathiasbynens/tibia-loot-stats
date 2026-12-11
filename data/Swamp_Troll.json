@@ -1,61 +1,61 @@
 {
 	"monsterName": "Swamp Troll",
-	"timesKilled": 61226,
+	"timesKilled": 61243,
 	"items": [
 		{
 			"itemName": "Fish",
-			"timesDropped": 36685,
-			"dropRate": 0.5991735537190083
+			"timesDropped": 36695,
+			"dropRate": 0.5991705174468919
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 30653,
-			"dropRate": 0.5006533172181753
+			"timesDropped": 30661,
+			"dropRate": 0.5006449716702317
 		},
 		{
 			"itemName": "Torch",
-			"timesDropped": 9369,
-			"dropRate": 0.15302322542710614
+			"timesDropped": 9371,
+			"dropRate": 0.1530134056137028
 		},
 		{
 			"itemName": "Spear",
-			"timesDropped": 7974,
-			"dropRate": 0.13023878744324308
+			"timesDropped": 7976,
+			"dropRate": 0.13023529219665922
 		},
 		{
 			"itemName": "Mouldy Cheese",
 			"timesDropped": 6173,
-			"dropRate": 0.10082317969490086
+			"dropRate": 0.10079519292000719
 		},
 		{
 			"itemName": "Leather Boots",
-			"timesDropped": 6107,
-			"dropRate": 0.09974520628491164
+			"timesDropped": 6108,
+			"dropRate": 0.09973384713354996
 		},
 		{
 			"itemName": "Swamp Grass",
-			"timesDropped": 1887,
-			"dropRate": 0.030820239767419072
+			"timesDropped": 1888,
+			"dropRate": 0.030828012997403786
 		},
 		{
 			"itemName": "Medicine Pouch",
 			"timesDropped": 1468,
-			"dropRate": 0.02397674190703296
+			"dropRate": 0.023970086377218622
 		},
 		{
 			"itemName": "Wood",
 			"timesDropped": 1241,
-			"dropRate": 0.020269166693888216
+			"dropRate": 0.020263540322975688
 		},
 		{
 			"itemName": "Troll Green",
 			"timesDropped": 647,
-			"dropRate": 0.010567406003985235
+			"dropRate": 0.010564472674428099
 		},
 		{
 			"itemName": "Fishing Rod",
 			"timesDropped": 48,
-			"dropRate": 0.000783980661810342
+			"dropRate": 0.0007837630423068759
 		}
 	]
 }

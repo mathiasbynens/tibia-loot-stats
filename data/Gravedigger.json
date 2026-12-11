@@ -1,71 +1,71 @@
 {
 	"monsterName": "Gravedigger",
-	"timesKilled": 327,
+	"timesKilled": 330,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 327,
+			"timesDropped": 330,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 81,
-			"dropRate": 0.24770642201834864
+			"timesDropped": 82,
+			"dropRate": 0.24848484848484848
 		},
 		{
 			"itemName": "Unholy Bone",
 			"timesDropped": 35,
-			"dropRate": 0.10703363914373089
+			"dropRate": 0.10606060606060606
 		},
 		{
 			"itemName": "Pile of Grave Earth",
 			"timesDropped": 31,
-			"dropRate": 0.09480122324159021
+			"dropRate": 0.09393939393939393
 		},
 		{
 			"itemName": "Safety Pin",
 			"timesDropped": 22,
-			"dropRate": 0.0672782874617737
+			"dropRate": 0.06666666666666667
 		},
 		{
 			"itemName": "Wand of Inferno",
 			"timesDropped": 18,
-			"dropRate": 0.05504587155963303
+			"dropRate": 0.05454545454545454
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 16,
-			"dropRate": 0.04892966360856269
+			"dropRate": 0.048484848484848485
 		},
 		{
 			"itemName": "Strong Mana Potion",
 			"timesDropped": 14,
-			"dropRate": 0.04281345565749235
+			"dropRate": 0.04242424242424243
 		},
 		{
 			"itemName": "Sudden Death Rune",
 			"timesDropped": 11,
-			"dropRate": 0.03363914373088685
+			"dropRate": 0.03333333333333333
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 5,
-			"dropRate": 0.01529051987767584
+			"dropRate": 0.015151515151515152
 		},
 		{
 			"itemName": "Yellow Gem",
 			"timesDropped": 5,
-			"dropRate": 0.01529051987767584
+			"dropRate": 0.015151515151515152
 		},
 		{
 			"itemName": "Death Ring",
 			"timesDropped": 2,
-			"dropRate": 0.0061162079510703364
+			"dropRate": 0.006060606060606061
 		},
 		{
 			"itemName": "Mysterious Voodoo Skull",
 			"timesDropped": 1,
-			"dropRate": 0.0030581039755351682
+			"dropRate": 0.0030303030303030303
 		}
 	]
 }

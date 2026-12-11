@@ -1,91 +1,91 @@
 {
 	"monsterName": "High Voltage Elemental",
-	"timesKilled": 2200,
+	"timesKilled": 2253,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 2200,
+			"timesDropped": 2253,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Flash Arrow",
-			"timesDropped": 369,
-			"dropRate": 0.16772727272727272
+			"timesDropped": 384,
+			"dropRate": 0.170439414114514
 		},
 		{
 			"itemName": "Crystal Sword",
-			"timesDropped": 188,
-			"dropRate": 0.08545454545454545
-		},
-		{
-			"itemName": "Small Amethyst",
-			"timesDropped": 114,
-			"dropRate": 0.05181818181818182
+			"timesDropped": 191,
+			"dropRate": 0.08477585441633377
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 113,
-			"dropRate": 0.05136363636363636
+			"timesDropped": 117,
+			"dropRate": 0.05193075898801598
+		},
+		{
+			"itemName": "Small Amethyst",
+			"timesDropped": 116,
+			"dropRate": 0.05148690634709276
 		},
 		{
 			"itemName": "Obsidian Lance",
-			"timesDropped": 106,
-			"dropRate": 0.04818181818181818
+			"timesDropped": 108,
+			"dropRate": 0.047936085219707054
 		},
 		{
 			"itemName": "Crystal Ring",
-			"timesDropped": 84,
-			"dropRate": 0.038181818181818185
+			"timesDropped": 86,
+			"dropRate": 0.03817132711939636
 		},
 		{
 			"itemName": "Strong Mana Potion",
 			"timesDropped": 79,
-			"dropRate": 0.03590909090909091
+			"dropRate": 0.03506435863293387
 		},
 		{
 			"itemName": "Energy Ring",
 			"timesDropped": 53,
-			"dropRate": 0.02409090909090909
+			"dropRate": 0.023524189968930315
 		},
 		{
 			"itemName": "Might Ring",
-			"timesDropped": 19,
-			"dropRate": 0.008636363636363636
+			"timesDropped": 20,
+			"dropRate": 0.00887705281846427
 		},
 		{
 			"itemName": "Spellbook of Warding",
-			"timesDropped": 11,
-			"dropRate": 0.005
+			"timesDropped": 12,
+			"dropRate": 0.005326231691078562
 		},
 		{
 			"itemName": "Wand of Cosmic Energy",
 			"timesDropped": 11,
-			"dropRate": 0.005
+			"dropRate": 0.004882379050155349
 		},
 		{
 			"itemName": "Lightning Pendant",
 			"timesDropped": 9,
-			"dropRate": 0.004090909090909091
+			"dropRate": 0.0039946737683089215
 		},
 		{
 			"itemName": "Lightning Robe",
 			"timesDropped": 5,
-			"dropRate": 0.0022727272727272726
+			"dropRate": 0.0022192632046160675
 		},
 		{
 			"itemName": "Shockwave Amulet",
 			"timesDropped": 3,
-			"dropRate": 0.0013636363636363637
+			"dropRate": 0.0013315579227696406
 		},
 		{
 			"itemName": "Lightning Headband",
 			"timesDropped": 2,
-			"dropRate": 0.0009090909090909091
+			"dropRate": 0.000887705281846427
 		},
 		{
 			"itemName": "Lightning Legs",
 			"timesDropped": 2,
-			"dropRate": 0.0009090909090909091
+			"dropRate": 0.000887705281846427
 		}
 	]
 }

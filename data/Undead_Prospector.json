@@ -1,41 +1,46 @@
 {
 	"monsterName": "Undead Prospector",
-	"timesKilled": 68,
+	"timesKilled": 70,
 	"items": [
 		{
 			"itemName": "Worm",
-			"timesDropped": 55,
-			"dropRate": 0.8088235294117647
+			"timesDropped": 57,
+			"dropRate": 0.8142857142857143
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 40,
-			"dropRate": 0.5882352941176471
+			"timesDropped": 42,
+			"dropRate": 0.6
 		},
 		{
 			"itemName": "Torch",
-			"timesDropped": 38,
-			"dropRate": 0.5588235294117647
+			"timesDropped": 40,
+			"dropRate": 0.5714285714285714
 		},
 		{
 			"itemName": "Brass Helmet",
 			"timesDropped": 11,
-			"dropRate": 0.16176470588235295
+			"dropRate": 0.15714285714285714
 		},
 		{
 			"itemName": "Knife",
-			"timesDropped": 10,
-			"dropRate": 0.14705882352941177
+			"timesDropped": 11,
+			"dropRate": 0.15714285714285714
 		},
 		{
 			"itemName": "Viking Helmet",
 			"timesDropped": 2,
-			"dropRate": 0.029411764705882353
+			"dropRate": 0.02857142857142857
 		},
 		{
 			"itemName": "Brown Piece of Cloth",
 			"timesDropped": 1,
-			"dropRate": 0.014705882352941176
+			"dropRate": 0.014285714285714285
+		},
+		{
+			"itemName": "Scale Armor",
+			"timesDropped": 1,
+			"dropRate": 0.014285714285714285
 		}
 	]
 }

@@ -1,71 +1,71 @@
 {
 	"monsterName": "Lizard Templar",
-	"timesKilled": 1043,
+	"timesKilled": 1254,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 860,
-			"dropRate": 0.8245445829338447
+			"timesDropped": 1033,
+			"dropRate": 0.8237639553429027
 		},
 		{
 			"itemName": "Short Sword",
-			"timesDropped": 84,
-			"dropRate": 0.08053691275167785
+			"timesDropped": 107,
+			"dropRate": 0.08532695374800638
 		},
 		{
 			"itemName": "Sword",
-			"timesDropped": 51,
-			"dropRate": 0.0488974113135187
+			"timesDropped": 57,
+			"dropRate": 0.045454545454545456
 		},
 		{
 			"itemName": "Steel Helmet",
-			"timesDropped": 24,
-			"dropRate": 0.023010546500479387
+			"timesDropped": 29,
+			"dropRate": 0.023125996810207338
 		},
 		{
 			"itemName": "Morning Star",
-			"timesDropped": 21,
-			"dropRate": 0.020134228187919462
+			"timesDropped": 26,
+			"dropRate": 0.02073365231259968
 		},
 		{
 			"itemName": "Lizard Leather",
-			"timesDropped": 13,
-			"dropRate": 0.012464046021093002
+			"timesDropped": 16,
+			"dropRate": 0.012759170653907496
 		},
 		{
 			"itemName": "Plate Armor",
-			"timesDropped": 10,
-			"dropRate": 0.009587727708533078
+			"timesDropped": 14,
+			"dropRate": 0.011164274322169059
 		},
 		{
 			"itemName": "Lizard Scale",
-			"timesDropped": 7,
-			"dropRate": 0.006711409395973154
+			"timesDropped": 8,
+			"dropRate": 0.006379585326953748
 		},
 		{
 			"itemName": "Templar Scytheblade",
-			"timesDropped": 5,
-			"dropRate": 0.004793863854266539
+			"timesDropped": 6,
+			"dropRate": 0.004784688995215311
+		},
+		{
+			"itemName": "Health Potion",
+			"timesDropped": 4,
+			"dropRate": 0.003189792663476874
 		},
 		{
 			"itemName": "Salamander Shield",
 			"timesDropped": 4,
-			"dropRate": 0.003835091083413231
-		},
-		{
-			"itemName": "Health Potion",
-			"timesDropped": 3,
-			"dropRate": 0.0028763183125599234
+			"dropRate": 0.003189792663476874
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 3,
-			"dropRate": 0.0028763183125599234
+			"dropRate": 0.0023923444976076554
 		},
 		{
 			"itemName": "Zaoan Monk Robe",
 			"timesDropped": 2,
-			"dropRate": 0.0019175455417066154
+			"dropRate": 0.001594896331738437
 		}
 	]
 }

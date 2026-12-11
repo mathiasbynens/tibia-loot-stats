@@ -1,56 +1,56 @@
 {
 	"monsterName": "Ghost",
-	"timesKilled": 4235,
+	"timesKilled": 4325,
 	"items": [
 		{
 			"itemName": "Shadow Herb",
-			"timesDropped": 622,
-			"dropRate": 0.14687131050767416
+			"timesDropped": 636,
+			"dropRate": 0.1470520231213873
 		},
 		{
 			"itemName": "Morning Star",
-			"timesDropped": 459,
-			"dropRate": 0.10838252656434474
+			"timesDropped": 470,
+			"dropRate": 0.10867052023121387
 		},
 		{
 			"itemName": "Cape",
-			"timesDropped": 420,
-			"dropRate": 0.09917355371900827
+			"timesDropped": 427,
+			"dropRate": 0.09872832369942197
 		},
 		{
 			"itemName": "Combat Knife",
-			"timesDropped": 312,
-			"dropRate": 0.07367178276269186
+			"timesDropped": 317,
+			"dropRate": 0.07329479768786128
 		},
 		{
 			"itemName": "Ghostly Tissue",
-			"timesDropped": 93,
-			"dropRate": 0.021959858323494688
+			"timesDropped": 94,
+			"dropRate": 0.021734104046242774
 		},
 		{
 			"itemName": "White Piece of Cloth",
-			"timesDropped": 74,
-			"dropRate": 0.017473435655253836
+			"timesDropped": 77,
+			"dropRate": 0.017803468208092487
 		},
 		{
 			"itemName": "Book (Orange)",
-			"timesDropped": 56,
-			"dropRate": 0.013223140495867768
+			"timesDropped": 57,
+			"dropRate": 0.013179190751445087
 		},
 		{
 			"itemName": "Ancient Shield",
 			"timesDropped": 34,
-			"dropRate": 0.008028335301062573
+			"dropRate": 0.007861271676300578
 		},
 		{
 			"itemName": "Stealth Ring",
 			"timesDropped": 11,
-			"dropRate": 0.0025974025974025974
+			"dropRate": 0.0025433526011560694
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 3,
-			"dropRate": 0.0007083825265643448
+			"dropRate": 0.0006936416184971098
 		}
 	]
 }

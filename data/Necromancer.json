@@ -1,66 +1,66 @@
 {
 	"monsterName": "Necromancer",
-	"timesKilled": 72773,
+	"timesKilled": 72949,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 21887,
-			"dropRate": 0.30075714894260236
+			"timesDropped": 21943,
+			"dropRate": 0.30079918847413945
 		},
 		{
 			"itemName": "Poison Arrow",
-			"timesDropped": 10896,
-			"dropRate": 0.1497258598656095
+			"timesDropped": 10926,
+			"dropRate": 0.14977587081385627
 		},
 		{
 			"itemName": "Book of Necromantic Rituals",
-			"timesDropped": 7287,
-			"dropRate": 0.1001332911931623
+			"timesDropped": 7305,
+			"dropRate": 0.10013845289174629
 		},
 		{
 			"itemName": "Green Mushroom",
-			"timesDropped": 1087,
-			"dropRate": 0.014936858450249406
+			"timesDropped": 1090,
+			"dropRate": 0.014941945742916284
 		},
 		{
 			"itemName": "Necromantic Robe",
 			"timesDropped": 744,
-			"dropRate": 0.010223571929149548
+			"dropRate": 0.010198906085073133
 		},
 		{
 			"itemName": "Mystic Turban",
-			"timesDropped": 359,
-			"dropRate": 0.004933148283017053
+			"timesDropped": 360,
+			"dropRate": 0.004934954557293452
 		},
 		{
 			"itemName": "Clerical Mace",
 			"timesDropped": 277,
-			"dropRate": 0.003806356753191431
+			"dropRate": 0.0037971733676952393
 		},
 		{
 			"itemName": "Strong Mana Potion",
 			"timesDropped": 254,
-			"dropRate": 0.0034903054704354636
+			"dropRate": 0.003481884604312602
 		},
 		{
 			"itemName": "Boots of Haste",
 			"timesDropped": 153,
-			"dropRate": 0.002102428098333173
+			"dropRate": 0.002097355686849717
 		},
 		{
 			"itemName": "Spellbook of Warding",
 			"timesDropped": 77,
-			"dropRate": 0.0010580847292264988
+			"dropRate": 0.0010555319469766548
 		},
 		{
 			"itemName": "Skull Staff",
 			"timesDropped": 75,
-			"dropRate": 0.0010306020089868495
+			"dropRate": 0.0010281155327694692
 		},
 		{
 			"itemName": "Noble Axe",
 			"timesDropped": 5,
-			"dropRate": 0.00006870680059912331
+			"dropRate": 0.00006854103551796461
 		}
 	]
 }

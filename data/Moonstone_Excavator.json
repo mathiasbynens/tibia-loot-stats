@@ -1,66 +1,66 @@
 {
 	"monsterName": "Moonstone Excavator",
-	"timesKilled": 1394,
+	"timesKilled": 1440,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1109,
-			"dropRate": 0.7955523672883787
+			"timesDropped": 1145,
+			"dropRate": 0.7951388888888888
 		},
 		{
 			"itemName": "Small Diamond",
-			"timesDropped": 450,
-			"dropRate": 0.32281205164992827
+			"timesDropped": 462,
+			"dropRate": 0.32083333333333336
 		},
 		{
 			"itemName": "Small Sapphire",
-			"timesDropped": 227,
-			"dropRate": 0.16284074605451937
+			"timesDropped": 236,
+			"dropRate": 0.1638888888888889
 		},
 		{
 			"itemName": "Small Emerald",
-			"timesDropped": 196,
-			"dropRate": 0.1406025824964132
+			"timesDropped": 203,
+			"dropRate": 0.14097222222222222
 		},
 		{
 			"itemName": "Small Ruby",
-			"timesDropped": 178,
-			"dropRate": 0.12769010043041606
+			"timesDropped": 188,
+			"dropRate": 0.13055555555555556
 		},
 		{
 			"itemName": "Small Amethyst",
-			"timesDropped": 174,
-			"dropRate": 0.12482065997130559
+			"timesDropped": 179,
+			"dropRate": 0.12430555555555556
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 169,
-			"dropRate": 0.1212338593974175
+			"timesDropped": 172,
+			"dropRate": 0.11944444444444445
 		},
 		{
 			"itemName": "Candlestick",
-			"timesDropped": 50,
-			"dropRate": 0.035868005738880916
+			"timesDropped": 51,
+			"dropRate": 0.035416666666666666
 		},
 		{
 			"itemName": "Iron Ore",
-			"timesDropped": 36,
-			"dropRate": 0.02582496413199426
+			"timesDropped": 38,
+			"dropRate": 0.02638888888888889
 		},
 		{
 			"itemName": "Moonstone",
 			"timesDropped": 17,
-			"dropRate": 0.012195121951219513
+			"dropRate": 0.011805555555555555
 		},
 		{
 			"itemName": "Pick",
-			"timesDropped": 12,
-			"dropRate": 0.00860832137733142
+			"timesDropped": 13,
+			"dropRate": 0.009027777777777777
 		},
 		{
 			"itemName": "Gold Nugget",
 			"timesDropped": 9,
-			"dropRate": 0.006456241032998565
+			"dropRate": 0.00625
 		}
 	]
 }

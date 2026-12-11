@@ -1,21 +1,21 @@
 {
 	"monsterName": "Deer",
-	"timesKilled": 25548,
+	"timesKilled": 25745,
 	"items": [
 		{
 			"itemName": "Meat",
-			"timesDropped": 20430,
-			"dropRate": 0.7996712071395021
+			"timesDropped": 20586,
+			"dropRate": 0.7996115750631191
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 12838,
-			"dropRate": 0.5025050884609362
+			"timesDropped": 12934,
+			"dropRate": 0.5023888133618178
 		},
 		{
 			"itemName": "Antlers",
-			"timesDropped": 302,
-			"dropRate": 0.011820886175043056
+			"timesDropped": 303,
+			"dropRate": 0.011769275587492717
 		}
 	]
 }

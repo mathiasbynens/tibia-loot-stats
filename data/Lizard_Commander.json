@@ -1,51 +1,51 @@
 {
 	"monsterName": "Lizard Commander",
-	"timesKilled": 441,
+	"timesKilled": 475,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 335,
-			"dropRate": 0.7596371882086168
+			"timesDropped": 359,
+			"dropRate": 0.7557894736842106
 		},
 		{
 			"itemName": "Dragon Necklace",
-			"timesDropped": 228,
-			"dropRate": 0.5170068027210885
+			"timesDropped": 247,
+			"dropRate": 0.52
 		},
 		{
 			"itemName": "Health Potion",
-			"timesDropped": 135,
-			"dropRate": 0.30612244897959184
+			"timesDropped": 147,
+			"dropRate": 0.3094736842105263
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 125,
-			"dropRate": 0.2834467120181406
+			"timesDropped": 136,
+			"dropRate": 0.2863157894736842
 		},
 		{
 			"itemName": "Lizard Tail",
-			"timesDropped": 81,
-			"dropRate": 0.1836734693877551
+			"timesDropped": 84,
+			"dropRate": 0.17684210526315788
 		},
 		{
 			"itemName": "Scale Armor",
-			"timesDropped": 31,
-			"dropRate": 0.07029478458049887
+			"timesDropped": 33,
+			"dropRate": 0.06947368421052631
 		},
 		{
 			"itemName": "Small Emerald",
-			"timesDropped": 18,
-			"dropRate": 0.04081632653061224
+			"timesDropped": 21,
+			"dropRate": 0.04421052631578947
 		},
 		{
 			"itemName": "Lizard Scale",
 			"timesDropped": 4,
-			"dropRate": 0.009070294784580499
+			"dropRate": 0.008421052631578947
 		},
 		{
 			"itemName": "Lizard Leather",
 			"timesDropped": 2,
-			"dropRate": 0.0045351473922902496
+			"dropRate": 0.004210526315789474
 		}
 	]
 }

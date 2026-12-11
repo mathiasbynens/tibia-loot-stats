@@ -1,41 +1,41 @@
 {
 	"monsterName": "Pirate Ghost",
-	"timesKilled": 675,
+	"timesKilled": 712,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 315,
-			"dropRate": 0.4666666666666667
+			"timesDropped": 331,
+			"dropRate": 0.4648876404494382
 		},
 		{
 			"itemName": "Tattered Piece of Robe",
-			"timesDropped": 49,
-			"dropRate": 0.0725925925925926
+			"timesDropped": 52,
+			"dropRate": 0.07303370786516854
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 13,
-			"dropRate": 0.01925925925925926
+			"dropRate": 0.018258426966292134
 		},
 		{
 			"itemName": "Parchment (Rewritable)",
 			"timesDropped": 10,
-			"dropRate": 0.014814814814814815
+			"dropRate": 0.014044943820224719
 		},
 		{
 			"itemName": "Spike Sword",
 			"timesDropped": 4,
-			"dropRate": 0.005925925925925926
+			"dropRate": 0.0056179775280898875
 		},
 		{
 			"itemName": "Stealth Ring",
 			"timesDropped": 2,
-			"dropRate": 0.002962962962962963
+			"dropRate": 0.0028089887640449437
 		},
 		{
 			"itemName": "Red Robe",
 			"timesDropped": 1,
-			"dropRate": 0.0014814814814814814
+			"dropRate": 0.0014044943820224719
 		}
 	]
 }

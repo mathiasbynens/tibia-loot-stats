@@ -1,51 +1,51 @@
 {
 	"monsterName": "Evil Prospector",
-	"timesKilled": 745,
+	"timesKilled": 778,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 745,
+			"timesDropped": 778,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Spectral Silver Nugget",
-			"timesDropped": 83,
-			"dropRate": 0.11140939597315436
+			"timesDropped": 85,
+			"dropRate": 0.10925449871465295
 		},
 		{
 			"itemName": "Wand of Starstorm",
-			"timesDropped": 75,
-			"dropRate": 0.10067114093959731
+			"timesDropped": 76,
+			"dropRate": 0.09768637532133675
 		},
 		{
 			"itemName": "Stone Skin Amulet",
-			"timesDropped": 28,
-			"dropRate": 0.03758389261744966
+			"timesDropped": 30,
+			"dropRate": 0.038560411311053984
+		},
+		{
+			"itemName": "Emerald Bangle",
+			"timesDropped": 27,
+			"dropRate": 0.03470437017994859
 		},
 		{
 			"itemName": "Strange Talisman",
 			"timesDropped": 27,
-			"dropRate": 0.036241610738255034
-		},
-		{
-			"itemName": "Emerald Bangle",
-			"timesDropped": 26,
-			"dropRate": 0.0348993288590604
+			"dropRate": 0.03470437017994859
 		},
 		{
 			"itemName": "Lightning Pendant",
-			"timesDropped": 24,
-			"dropRate": 0.032214765100671144
+			"timesDropped": 25,
+			"dropRate": 0.032133676092544985
 		},
 		{
 			"itemName": "Wand of Defiance",
 			"timesDropped": 22,
-			"dropRate": 0.02953020134228188
+			"dropRate": 0.028277634961439587
 		},
 		{
 			"itemName": "Lightning Headband",
 			"timesDropped": 21,
-			"dropRate": 0.028187919463087248
+			"dropRate": 0.02699228791773779
 		}
 	]
 }

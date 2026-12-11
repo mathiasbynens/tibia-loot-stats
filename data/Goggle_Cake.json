@@ -1,126 +1,126 @@
 {
 	"monsterName": "Goggle Cake",
-	"timesKilled": 6832,
+	"timesKilled": 6921,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 6832,
+			"timesDropped": 6921,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 5449,
-			"dropRate": 0.7975702576112412
+			"timesDropped": 5519,
+			"dropRate": 0.7974281173240861
 		},
 		{
 			"itemName": "Small Enchanted Sapphire",
-			"timesDropped": 467,
-			"dropRate": 0.06835480093676816
-		},
-		{
-			"itemName": "Combat Knife",
-			"timesDropped": 392,
-			"dropRate": 0.05737704918032787
+			"timesDropped": 473,
+			"dropRate": 0.06834272503973414
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 392,
-			"dropRate": 0.05737704918032787
+			"timesDropped": 400,
+			"dropRate": 0.05779511631267158
+		},
+		{
+			"itemName": "Combat Knife",
+			"timesDropped": 396,
+			"dropRate": 0.05721716514954486
 		},
 		{
 			"itemName": "Rainbow Quartz",
-			"timesDropped": 266,
-			"dropRate": 0.0389344262295082
+			"timesDropped": 268,
+			"dropRate": 0.038722727929489956
 		},
 		{
 			"itemName": "Small Sapphire",
-			"timesDropped": 251,
-			"dropRate": 0.03673887587822014
+			"timesDropped": 255,
+			"dropRate": 0.03684438664932813
 		},
 		{
 			"itemName": "Red Gem",
-			"timesDropped": 168,
-			"dropRate": 0.02459016393442623
+			"timesDropped": 171,
+			"dropRate": 0.0247074122236671
 		},
 		{
 			"itemName": "Spirit Cloak",
-			"timesDropped": 122,
-			"dropRate": 0.017857142857142856
+			"timesDropped": 124,
+			"dropRate": 0.01791648605692819
 		},
 		{
 			"itemName": "Gummy Rotworm",
-			"timesDropped": 104,
-			"dropRate": 0.01522248243559719
+			"timesDropped": 105,
+			"dropRate": 0.01517121803207629
 		},
 		{
 			"itemName": "Churro Heart",
-			"timesDropped": 100,
-			"dropRate": 0.014637002341920375
+			"timesDropped": 101,
+			"dropRate": 0.014593266868949574
 		},
 		{
 			"itemName": "Egg",
-			"timesDropped": 71,
-			"dropRate": 0.010392271662763465
+			"timesDropped": 76,
+			"dropRate": 0.0109810720994076
 		},
 		{
 			"itemName": "Glacier Amulet",
 			"timesDropped": 58,
-			"dropRate": 0.008489461358313818
+			"dropRate": 0.00838029186533738
 		},
 		{
 			"itemName": "Flour",
-			"timesDropped": 50,
-			"dropRate": 0.007318501170960188
+			"timesDropped": 51,
+			"dropRate": 0.007368877329865626
 		},
 		{
 			"itemName": "Milk Chocolate Coin",
-			"timesDropped": 43,
-			"dropRate": 0.006293911007025761
+			"timesDropped": 44,
+			"dropRate": 0.006357462794393874
 		},
 		{
 			"itemName": "Cookie",
-			"timesDropped": 42,
-			"dropRate": 0.006147540983606557
+			"timesDropped": 43,
+			"dropRate": 0.006212975003612195
 		},
 		{
 			"itemName": "Glacier Robe",
-			"timesDropped": 39,
-			"dropRate": 0.005708430913348946
+			"timesDropped": 40,
+			"dropRate": 0.005779511631267158
 		},
 		{
 			"itemName": "Epee",
-			"timesDropped": 30,
-			"dropRate": 0.004391100702576112
+			"timesDropped": 31,
+			"dropRate": 0.0044791215142320475
 		},
 		{
 			"itemName": "Ice Rapier",
 			"timesDropped": 16,
-			"dropRate": 0.00234192037470726
+			"dropRate": 0.002311804652506863
 		},
 		{
 			"itemName": "Cream Cake",
 			"timesDropped": 11,
-			"dropRate": 0.0016100702576112413
+			"dropRate": 0.0015893656985984685
 		},
 		{
 			"itemName": "Gold Coins (Bounty Talisman Effect: More Loot)",
 			"timesDropped": 3,
-			"dropRate": 0.00043911007025761124
+			"dropRate": 0.00043346337234503684
 		},
 		{
 			"itemName": "Platinum Coins (Bounty Talisman Effect: More Loot)",
 			"timesDropped": 3,
-			"dropRate": 0.00043911007025761124
+			"dropRate": 0.00043346337234503684
 		},
 		{
 			"itemName": "Combat Knife (Bounty Talisman Effect: More Loot)",
 			"timesDropped": 1,
-			"dropRate": 0.00014637002341920375
+			"dropRate": 0.00014448779078167894
 		},
 		{
 			"itemName": "Small Enchanted Sapphires (Bounty Talisman Effect: More Loot)",
 			"timesDropped": 1,
-			"dropRate": 0.00014637002341920375
+			"dropRate": 0.00014448779078167894
 		}
 	]
 }

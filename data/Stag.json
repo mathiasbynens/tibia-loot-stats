@@ -1,26 +1,26 @@
 {
 	"monsterName": "Stag",
-	"timesKilled": 971,
+	"timesKilled": 980,
 	"items": [
 		{
 			"itemName": "Meat",
-			"timesDropped": 771,
-			"dropRate": 0.7940267765190525
+			"timesDropped": 776,
+			"dropRate": 0.7918367346938775
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 458,
-			"dropRate": 0.47167868177136973
+			"timesDropped": 463,
+			"dropRate": 0.47244897959183674
 		},
 		{
 			"itemName": "Tender Venison",
 			"timesDropped": 243,
-			"dropRate": 0.25025746652935116
+			"dropRate": 0.2479591836734694
 		},
 		{
 			"itemName": "Antlers",
 			"timesDropped": 23,
-			"dropRate": 0.02368692070030896
+			"dropRate": 0.02346938775510204
 		}
 	]
 }

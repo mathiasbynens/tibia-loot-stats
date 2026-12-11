@@ -1,76 +1,76 @@
 {
 	"monsterName": "Massive Earth Elemental",
-	"timesKilled": 1375,
+	"timesKilled": 1450,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1287,
-			"dropRate": 0.936
+			"timesDropped": 1359,
+			"dropRate": 0.9372413793103448
 		},
 		{
 			"itemName": "Lump of Earth",
-			"timesDropped": 517,
-			"dropRate": 0.376
+			"timesDropped": 545,
+			"dropRate": 0.3758620689655172
 		},
 		{
 			"itemName": "Small Stone",
-			"timesDropped": 335,
-			"dropRate": 0.24363636363636362
+			"timesDropped": 360,
+			"dropRate": 0.2482758620689655
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 73,
-			"dropRate": 0.05309090909090909
+			"timesDropped": 80,
+			"dropRate": 0.05517241379310345
 		},
 		{
 			"itemName": "Small Diamond",
-			"timesDropped": 67,
-			"dropRate": 0.04872727272727273
+			"timesDropped": 69,
+			"dropRate": 0.04758620689655172
 		},
 		{
 			"itemName": "Rusted Armor",
-			"timesDropped": 57,
-			"dropRate": 0.04145454545454545
+			"timesDropped": 59,
+			"dropRate": 0.04068965517241379
+		},
+		{
+			"itemName": "Might Ring",
+			"timesDropped": 49,
+			"dropRate": 0.03379310344827586
 		},
 		{
 			"itemName": "Dwarven Ring",
 			"timesDropped": 47,
-			"dropRate": 0.03418181818181818
-		},
-		{
-			"itemName": "Might Ring",
-			"timesDropped": 45,
-			"dropRate": 0.03272727272727273
+			"dropRate": 0.032413793103448274
 		},
 		{
 			"itemName": "Protection Amulet",
 			"timesDropped": 36,
-			"dropRate": 0.02618181818181818
+			"dropRate": 0.02482758620689655
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 14,
-			"dropRate": 0.010181818181818183
+			"dropRate": 0.009655172413793104
 		},
 		{
 			"itemName": "Clay Lump",
 			"timesDropped": 8,
-			"dropRate": 0.005818181818181818
+			"dropRate": 0.005517241379310344
 		},
 		{
 			"itemName": "Coal",
 			"timesDropped": 8,
-			"dropRate": 0.005818181818181818
+			"dropRate": 0.005517241379310344
 		},
 		{
 			"itemName": "Terra Amulet",
 			"timesDropped": 7,
-			"dropRate": 0.005090909090909091
+			"dropRate": 0.004827586206896552
 		},
 		{
 			"itemName": "Diamond Sceptre",
 			"timesDropped": 1,
-			"dropRate": 0.0007272727272727272
+			"dropRate": 0.000689655172413793
 		}
 	]
 }

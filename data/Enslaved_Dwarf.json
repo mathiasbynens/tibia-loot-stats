@@ -1,131 +1,131 @@
 {
 	"monsterName": "Enslaved Dwarf",
-	"timesKilled": 4096,
+	"timesKilled": 4099,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 4096,
+			"timesDropped": 4099,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 4096,
+			"timesDropped": 4099,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Brown Mushroom",
 			"timesDropped": 589,
-			"dropRate": 0.143798828125
+			"dropRate": 0.14369358380092706
 		},
 		{
 			"itemName": "Small Amethyst",
-			"timesDropped": 428,
-			"dropRate": 0.1044921875
+			"timesDropped": 429,
+			"dropRate": 0.1046596730909978
 		},
 		{
 			"itemName": "Iron Ore",
 			"timesDropped": 427,
-			"dropRate": 0.104248046875
+			"dropRate": 0.10417174920712369
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 395,
-			"dropRate": 0.096435546875
+			"dropRate": 0.09636496706513784
 		},
 		{
 			"itemName": "Great Mana Potion",
 			"timesDropped": 245,
-			"dropRate": 0.059814453125
+			"dropRate": 0.05977067577457917
 		},
 		{
 			"itemName": "Great Health Potion",
 			"timesDropped": 241,
-			"dropRate": 0.058837890625
+			"dropRate": 0.05879482800683093
 		},
 		{
 			"itemName": "Shiny Stone",
 			"timesDropped": 218,
-			"dropRate": 0.05322265625
+			"dropRate": 0.05318370334227861
 		},
 		{
 			"itemName": "Drill Bolt",
 			"timesDropped": 207,
-			"dropRate": 0.050537109375
+			"dropRate": 0.050500121980970966
 		},
 		{
 			"itemName": "Brown Crystal Splinter",
 			"timesDropped": 189,
-			"dropRate": 0.046142578125
+			"dropRate": 0.046108807026103926
 		},
 		{
 			"itemName": "War Hammer",
 			"timesDropped": 155,
-			"dropRate": 0.037841796875
+			"dropRate": 0.03781410100024396
 		},
 		{
 			"itemName": "Red Crystal Fragment",
 			"timesDropped": 151,
-			"dropRate": 0.036865234375
+			"dropRate": 0.03683825323249573
 		},
 		{
 			"itemName": "Ancient Shield",
 			"timesDropped": 133,
-			"dropRate": 0.032470703125
+			"dropRate": 0.03244693827762869
 		},
 		{
 			"itemName": "Green Crystal Splinter",
 			"timesDropped": 132,
-			"dropRate": 0.0322265625
+			"dropRate": 0.032202976335691635
 		},
 		{
 			"itemName": "Guardian Shield",
 			"timesDropped": 103,
-			"dropRate": 0.025146484375
+			"dropRate": 0.025128080019516955
+		},
+		{
+			"itemName": "Axe Ring",
+			"timesDropped": 80,
+			"dropRate": 0.019516955354964626
 		},
 		{
 			"itemName": "Green Crystal Shard",
 			"timesDropped": 80,
-			"dropRate": 0.01953125
-		},
-		{
-			"itemName": "Axe Ring",
-			"timesDropped": 78,
-			"dropRate": 0.01904296875
+			"dropRate": 0.019516955354964626
 		},
 		{
 			"itemName": "Glorious Axe",
 			"timesDropped": 68,
-			"dropRate": 0.0166015625
+			"dropRate": 0.01658941205171993
 		},
 		{
 			"itemName": "Coal",
 			"timesDropped": 51,
-			"dropRate": 0.012451171875
+			"dropRate": 0.012442059038789949
 		},
 		{
 			"itemName": "Titan Axe",
 			"timesDropped": 42,
-			"dropRate": 0.01025390625
+			"dropRate": 0.010246401561356429
 		},
 		{
 			"itemName": "Tower Shield",
 			"timesDropped": 21,
-			"dropRate": 0.005126953125
+			"dropRate": 0.005123200780678214
 		},
 		{
 			"itemName": "Sapphire Hammer",
 			"timesDropped": 15,
-			"dropRate": 0.003662109375
+			"dropRate": 0.003659429129055867
 		},
 		{
 			"itemName": "Warrior Helmet",
 			"timesDropped": 14,
-			"dropRate": 0.00341796875
+			"dropRate": 0.0034154671871188093
 		},
 		{
 			"itemName": "Soul Prism",
 			"timesDropped": 1,
-			"dropRate": 0.000244140625
+			"dropRate": 0.00024396194193705782
 		}
 	]
 }

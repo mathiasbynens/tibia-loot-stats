@@ -1,86 +1,86 @@
 {
 	"monsterName": "Lizard Dragon Priest",
-	"timesKilled": 57394,
+	"timesKilled": 57439,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 53880,
-			"dropRate": 0.9387740878837509
+			"timesDropped": 53920,
+			"dropRate": 0.9387350058322742
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 6944,
-			"dropRate": 0.12098825661218943
+			"timesDropped": 6951,
+			"dropRate": 0.12101533801075924
 		},
 		{
 			"itemName": "Dragon Priest's Wandtip",
-			"timesDropped": 5725,
-			"dropRate": 0.09974910269366136
+			"timesDropped": 5731,
+			"dropRate": 0.09977541391737321
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 4613,
-			"dropRate": 0.0803742551486218
+			"timesDropped": 4617,
+			"dropRate": 0.08038092585177319
 		},
 		{
 			"itemName": "Small Amethyst",
 			"timesDropped": 2809,
-			"dropRate": 0.04894239816008642
+			"dropRate": 0.04890405473632897
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 2314,
-			"dropRate": 0.04031780325469561
+			"timesDropped": 2315,
+			"dropRate": 0.04030362645589234
 		},
 		{
 			"itemName": "Wand of Inferno",
 			"timesDropped": 877,
-			"dropRate": 0.015280342892985329
+			"dropRate": 0.015268371663852087
 		},
 		{
 			"itemName": "Lizard Scale",
-			"timesDropped": 612,
-			"dropRate": 0.010663135519392271
+			"timesDropped": 614,
+			"dropRate": 0.010689601142081165
 		},
 		{
 			"itemName": "Lizard Leather",
-			"timesDropped": 605,
-			"dropRate": 0.010541171551033209
+			"timesDropped": 606,
+			"dropRate": 0.010550322951304862
 		},
 		{
 			"itemName": "Terra Rod",
 			"timesDropped": 566,
-			"dropRate": 0.009861658013032721
+			"dropRate": 0.009853931997423354
+		},
+		{
+			"itemName": "Bunch of Ripe Rice",
+			"timesDropped": 550,
+			"dropRate": 0.009575375615870749
 		},
 		{
 			"itemName": "Yellow Gem",
 			"timesDropped": 550,
-			"dropRate": 0.009582883228212009
-		},
-		{
-			"itemName": "Bunch of Ripe Rice",
-			"timesDropped": 546,
-			"dropRate": 0.00951318953200683
+			"dropRate": 0.009575375615870749
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 451,
-			"dropRate": 0.007857964247133847
+			"dropRate": 0.007851808005014015
 		},
 		{
 			"itemName": "Focus Cape",
-			"timesDropped": 387,
-			"dropRate": 0.006742865107850995
+			"timesDropped": 388,
+			"dropRate": 0.006754992252650638
 		},
 		{
 			"itemName": "Zaoan Shoes",
 			"timesDropped": 252,
-			"dropRate": 0.004390702860926229
+			"dropRate": 0.004387263009453507
 		},
 		{
 			"itemName": "Zaoan Robe",
 			"timesDropped": 161,
-			"dropRate": 0.002805171272258424
+			"dropRate": 0.002802973589373074
 		}
 	]
 }

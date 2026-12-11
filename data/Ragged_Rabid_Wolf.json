@@ -1,51 +1,51 @@
 {
 	"monsterName": "Ragged Rabid Wolf",
-	"timesKilled": 899,
+	"timesKilled": 940,
 	"items": [
 		{
 			"itemName": "Arrow",
-			"timesDropped": 686,
-			"dropRate": 0.7630700778642937
+			"timesDropped": 717,
+			"dropRate": 0.7627659574468085
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 542,
-			"dropRate": 0.6028921023359288
+			"timesDropped": 566,
+			"dropRate": 0.6021276595744681
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 533,
-			"dropRate": 0.592880978865406
+			"timesDropped": 557,
+			"dropRate": 0.5925531914893617
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 354,
-			"dropRate": 0.39377085650723026
+			"timesDropped": 371,
+			"dropRate": 0.3946808510638298
 		},
 		{
 			"itemName": "Small Health Potion",
-			"timesDropped": 172,
-			"dropRate": 0.19132369299221358
+			"timesDropped": 183,
+			"dropRate": 0.1946808510638298
 		},
 		{
 			"itemName": "Health Potion",
-			"timesDropped": 97,
-			"dropRate": 0.10789766407119021
+			"timesDropped": 99,
+			"dropRate": 0.10531914893617021
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 91,
-			"dropRate": 0.10122358175750834
+			"timesDropped": 97,
+			"dropRate": 0.10319148936170212
 		},
 		{
 			"itemName": "Wolf Tooth Chain",
-			"timesDropped": 81,
-			"dropRate": 0.09010011123470522
+			"timesDropped": 83,
+			"dropRate": 0.08829787234042553
 		},
 		{
 			"itemName": "Wolf Paw",
-			"timesDropped": 72,
-			"dropRate": 0.08008898776418243
+			"timesDropped": 76,
+			"dropRate": 0.08085106382978724
 		}
 	]
 }

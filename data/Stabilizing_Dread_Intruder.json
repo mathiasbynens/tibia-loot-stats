@@ -1,91 +1,91 @@
 {
 	"monsterName": "Stabilizing Dread Intruder",
-	"timesKilled": 6526,
+	"timesKilled": 6571,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 6449,
-			"dropRate": 0.9882010419859025
+			"timesDropped": 6489,
+			"dropRate": 0.9875209252777355
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 5650,
-			"dropRate": 0.8657676984370212
+			"timesDropped": 5683,
+			"dropRate": 0.8648607517881601
 		},
 		{
 			"itemName": "Energy Bar",
-			"timesDropped": 670,
-			"dropRate": 0.1026662580447441
+			"timesDropped": 672,
+			"dropRate": 0.1022675391873383
 		},
 		{
 			"itemName": "Solid Rage",
-			"timesDropped": 649,
-			"dropRate": 0.09944836040453571
+			"timesDropped": 659,
+			"dropRate": 0.10028914929234516
 		},
 		{
 			"itemName": "Strange Proto Matter",
-			"timesDropped": 634,
-			"dropRate": 0.09714986209010114
-		},
-		{
-			"itemName": "Energy Drink",
-			"timesDropped": 631,
-			"dropRate": 0.09669016242721422
+			"timesDropped": 639,
+			"dropRate": 0.09724547253081722
 		},
 		{
 			"itemName": "Glistening Bone",
-			"timesDropped": 630,
-			"dropRate": 0.09653692920625191
+			"timesDropped": 635,
+			"dropRate": 0.09663673717851164
+		},
+		{
+			"itemName": "Energy Drink",
+			"timesDropped": 633,
+			"dropRate": 0.09633236950235885
 		},
 		{
 			"itemName": "Great Spirit Potion",
-			"timesDropped": 621,
-			"dropRate": 0.09515783021759118
+			"timesDropped": 622,
+			"dropRate": 0.09465834728351849
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 612,
-			"dropRate": 0.09377873122893043
+			"timesDropped": 616,
+			"dropRate": 0.09374524425506012
 		},
 		{
 			"itemName": "Ultimate Health Potion",
-			"timesDropped": 604,
-			"dropRate": 0.092552865461232
+			"timesDropped": 606,
+			"dropRate": 0.09222340587429614
 		},
 		{
 			"itemName": "Violet Crystal Shard",
-			"timesDropped": 350,
-			"dropRate": 0.05363162733680662
+			"timesDropped": 351,
+			"dropRate": 0.0534165271648151
 		},
 		{
 			"itemName": "Cyan Crystal Fragment",
-			"timesDropped": 347,
-			"dropRate": 0.053171927673919706
+			"timesDropped": 348,
+			"dropRate": 0.05295997565058591
 		},
 		{
 			"itemName": "Blue Crystal Splinter",
-			"timesDropped": 316,
-			"dropRate": 0.04842169782408826
+			"timesDropped": 319,
+			"dropRate": 0.04854664434637042
 		},
 		{
 			"itemName": "Small Sapphire",
-			"timesDropped": 314,
-			"dropRate": 0.048115231382163656
+			"timesDropped": 315,
+			"dropRate": 0.04793790899406483
 		},
 		{
 			"itemName": "Small Amethyst",
-			"timesDropped": 309,
-			"dropRate": 0.04734906527735213
+			"timesDropped": 310,
+			"dropRate": 0.04717698980368285
 		},
 		{
 			"itemName": "Small Ruby",
-			"timesDropped": 286,
-			"dropRate": 0.043824701195219126
+			"timesDropped": 288,
+			"dropRate": 0.04382894536600213
 		},
 		{
 			"itemName": "Violet Gem",
 			"timesDropped": 13,
-			"dropRate": 0.00199203187250996
+			"dropRate": 0.0019783898949931517
 		}
 	]
 }

@@ -1,26 +1,26 @@
 {
 	"monsterName": "Imperial",
-	"timesKilled": 50,
+	"timesKilled": 51,
 	"items": [
 		{
 			"itemName": "Tender Venison",
-			"timesDropped": 50,
+			"timesDropped": 51,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Meat",
 			"timesDropped": 44,
-			"dropRate": 0.88
+			"dropRate": 0.8627450980392157
 		},
 		{
 			"itemName": "Ham",
 			"timesDropped": 21,
-			"dropRate": 0.42
+			"dropRate": 0.4117647058823529
 		},
 		{
 			"itemName": "Antlers",
 			"timesDropped": 3,
-			"dropRate": 0.06
+			"dropRate": 0.058823529411764705
 		}
 	]
 }

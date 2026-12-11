@@ -1,66 +1,66 @@
 {
 	"monsterName": "Dwarf Soldier",
-	"timesKilled": 59720,
+	"timesKilled": 59768,
 	"items": [
 		{
 			"itemName": "White Mushroom",
-			"timesDropped": 23848,
-			"dropRate": 0.39933020763563293
+			"timesDropped": 23865,
+			"dropRate": 0.3992939365546781
 		},
 		{
 			"itemName": "Bolt",
-			"timesDropped": 22614,
-			"dropRate": 0.3786671131949096
+			"timesDropped": 22633,
+			"dropRate": 0.3786808994779815
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 16969,
-			"dropRate": 0.2841426657736102
+			"timesDropped": 16983,
+			"dropRate": 0.2841487083389104
 		},
 		{
 			"itemName": "Soldier Helmet",
-			"timesDropped": 7084,
-			"dropRate": 0.11862022772940388
+			"timesDropped": 7087,
+			"dropRate": 0.11857515727479588
 		},
 		{
 			"itemName": "Shovel",
-			"timesDropped": 6030,
-			"dropRate": 0.10097119892833221
+			"timesDropped": 6037,
+			"dropRate": 0.10100722794806585
 		},
 		{
 			"itemName": "Chain Armor",
-			"timesDropped": 4438,
-			"dropRate": 0.07431346282652378
+			"timesDropped": 4443,
+			"dropRate": 0.07433743809396333
 		},
 		{
 			"itemName": "Piercing Bolt",
-			"timesDropped": 2283,
-			"dropRate": 0.038228399196249166
+			"timesDropped": 2287,
+			"dropRate": 0.038264623209744345
 		},
 		{
 			"itemName": "Dwarven Shield",
-			"timesDropped": 1838,
-			"dropRate": 0.030776959142665775
+			"timesDropped": 1840,
+			"dropRate": 0.03078570472493642
 		},
 		{
 			"itemName": "Crossbow",
-			"timesDropped": 1821,
-			"dropRate": 0.03049229738780978
+			"timesDropped": 1822,
+			"dropRate": 0.030484540222192477
 		},
 		{
 			"itemName": "Battle Axe",
 			"timesDropped": 1472,
-			"dropRate": 0.0246483590087073
+			"dropRate": 0.024628563779949136
 		},
 		{
 			"itemName": "Iron Ore",
 			"timesDropped": 183,
-			"dropRate": 0.0030643000669792362
+			"dropRate": 0.0030618391112300896
 		},
 		{
 			"itemName": "Axe Ring",
 			"timesDropped": 69,
-			"dropRate": 0.0011553918285331548
+			"dropRate": 0.0011544639271851157
 		}
 	]
 }

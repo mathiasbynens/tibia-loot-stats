@@ -1,76 +1,76 @@
 {
 	"monsterName": "Rot Elemental",
-	"timesKilled": 7236,
+	"timesKilled": 7255,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 7236,
+			"timesDropped": 7255,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Glob of Glooth",
 			"timesDropped": 1026,
-			"dropRate": 0.1417910447761194
+			"dropRate": 0.1414197105444521
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 729,
-			"dropRate": 0.10074626865671642
+			"timesDropped": 730,
+			"dropRate": 0.10062026188835287
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 726,
-			"dropRate": 0.10033167495854063
+			"timesDropped": 729,
+			"dropRate": 0.10048242591316334
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 697,
-			"dropRate": 0.09632393587617469
+			"timesDropped": 698,
+			"dropRate": 0.09620951068228807
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 391,
-			"dropRate": 0.05403537866224433
+			"timesDropped": 392,
+			"dropRate": 0.05403170227429359
 		},
 		{
 			"itemName": "Small Sapphire",
-			"timesDropped": 383,
-			"dropRate": 0.0529297954671089
+			"timesDropped": 384,
+			"dropRate": 0.0529290144727774
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 363,
-			"dropRate": 0.050165837479270316
+			"dropRate": 0.05003445899379738
 		},
 		{
 			"itemName": "Glooth Spear",
-			"timesDropped": 339,
-			"dropRate": 0.046849087893864015
+			"timesDropped": 340,
+			"dropRate": 0.04686423156443832
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 99,
-			"dropRate": 0.013681592039800995
+			"dropRate": 0.013645761543762923
 		},
 		{
 			"itemName": "Glooth Axe",
 			"timesDropped": 9,
-			"dropRate": 0.0012437810945273632
+			"dropRate": 0.0012405237767057202
 		},
 		{
 			"itemName": "Green Gem",
 			"timesDropped": 6,
-			"dropRate": 0.0008291873963515755
+			"dropRate": 0.0008270158511371468
 		},
 		{
 			"itemName": "Glooth Amulet",
 			"timesDropped": 4,
-			"dropRate": 0.000552791597567717
+			"dropRate": 0.0005513439007580978
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 4,
-			"dropRate": 0.000552791597567717
+			"dropRate": 0.0005513439007580978
 		}
 	]
 }

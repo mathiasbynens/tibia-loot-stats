@@ -1,51 +1,51 @@
 {
 	"monsterName": "Pirate Skeleton",
-	"timesKilled": 1409,
+	"timesKilled": 1539,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 695,
-			"dropRate": 0.49325762952448543
+			"timesDropped": 767,
+			"dropRate": 0.4983755685510071
 		},
 		{
 			"itemName": "Spooky Blue Eye",
-			"timesDropped": 74,
-			"dropRate": 0.0525195173882186
-		},
-		{
-			"itemName": "Skull",
-			"timesDropped": 69,
-			"dropRate": 0.048970901348474094
+			"timesDropped": 78,
+			"dropRate": 0.050682261208576995
 		},
 		{
 			"itemName": "Big Bone",
-			"timesDropped": 66,
-			"dropRate": 0.0468417317246274
+			"timesDropped": 74,
+			"dropRate": 0.04808317089018843
+		},
+		{
+			"itemName": "Skull",
+			"timesDropped": 73,
+			"dropRate": 0.04743339831059129
 		},
 		{
 			"itemName": "Bone",
-			"timesDropped": 63,
-			"dropRate": 0.044712562100780694
+			"timesDropped": 67,
+			"dropRate": 0.043534762833008445
 		},
 		{
 			"itemName": "Stone Skin Amulet",
-			"timesDropped": 43,
-			"dropRate": 0.030518097941802696
+			"timesDropped": 48,
+			"dropRate": 0.031189083820662766
 		},
 		{
 			"itemName": "Bone Club",
 			"timesDropped": 20,
-			"dropRate": 0.014194464158977998
+			"dropRate": 0.01299545159194282
 		},
 		{
 			"itemName": "Sword",
 			"timesDropped": 12,
-			"dropRate": 0.008516678495386799
+			"dropRate": 0.007797270955165692
 		},
 		{
 			"itemName": "Short Sword",
-			"timesDropped": 10,
-			"dropRate": 0.007097232079488999
+			"timesDropped": 11,
+			"dropRate": 0.007147498375568551
 		}
 	]
 }

@@ -1,71 +1,71 @@
 {
 	"monsterName": "Monk",
-	"timesKilled": 2277,
+	"timesKilled": 2367,
 	"items": [
 		{
 			"itemName": "Bread",
-			"timesDropped": 452,
-			"dropRate": 0.1985068072024594
+			"timesDropped": 469,
+			"dropRate": 0.19814110688635403
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 370,
-			"dropRate": 0.16249451032059728
+			"timesDropped": 389,
+			"dropRate": 0.16434305027460921
 		},
 		{
 			"itemName": "Book of Prayers",
-			"timesDropped": 138,
-			"dropRate": 0.06060606060606061
+			"timesDropped": 140,
+			"dropRate": 0.059146599070553446
 		},
 		{
 			"itemName": "Rope Belt",
-			"timesDropped": 69,
-			"dropRate": 0.030303030303030304
+			"timesDropped": 71,
+			"dropRate": 0.02999577524292353
 		},
 		{
 			"itemName": "Ankh",
-			"timesDropped": 54,
-			"dropRate": 0.023715415019762844
+			"timesDropped": 55,
+			"dropRate": 0.02323616392057457
 		},
 		{
 			"itemName": "Scroll",
-			"timesDropped": 48,
-			"dropRate": 0.021080368906455864
+			"timesDropped": 51,
+			"dropRate": 0.021546261089987327
 		},
 		{
 			"itemName": "Safety Pin",
-			"timesDropped": 24,
-			"dropRate": 0.010540184453227932
+			"timesDropped": 26,
+			"dropRate": 0.010984368398817067
+		},
+		{
+			"itemName": "Brown Flask",
+			"timesDropped": 23,
+			"dropRate": 0.009716941275876637
 		},
 		{
 			"itemName": "Lamp",
 			"timesDropped": 22,
-			"dropRate": 0.00966183574879227
-		},
-		{
-			"itemName": "Brown Flask",
-			"timesDropped": 21,
-			"dropRate": 0.00922266139657444
+			"dropRate": 0.009294465568229826
 		},
 		{
 			"itemName": "Life Crystal",
-			"timesDropped": 21,
-			"dropRate": 0.00922266139657444
+			"timesDropped": 22,
+			"dropRate": 0.009294465568229826
 		},
 		{
 			"itemName": "Sandals",
-			"timesDropped": 17,
-			"dropRate": 0.007465963987703118
+			"timesDropped": 18,
+			"dropRate": 0.0076045627376425855
 		},
 		{
 			"itemName": "Staff",
-			"timesDropped": 11,
-			"dropRate": 0.004830917874396135
+			"timesDropped": 12,
+			"dropRate": 0.005069708491761723
 		},
 		{
 			"itemName": "Power Ring",
 			"timesDropped": 1,
-			"dropRate": 0.0004391743522178305
+			"dropRate": 0.0004224757076468103
 		}
 	]
 }

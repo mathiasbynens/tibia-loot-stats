@@ -1,71 +1,71 @@
 {
 	"monsterName": "Giant Spider",
-	"timesKilled": 104568,
+	"timesKilled": 104597,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 104553,
-			"dropRate": 0.9998565526738582
+			"timesDropped": 104582,
+			"dropRate": 0.99985659244529
 		},
 		{
 			"itemName": "Poison Arrow",
-			"timesDropped": 12478,
-			"dropRate": 0.11932904903985923
+			"timesDropped": 12482,
+			"dropRate": 0.11933420652599978
 		},
 		{
 			"itemName": "Plate Armor",
-			"timesDropped": 10494,
-			"dropRate": 0.10035574936883176
+			"timesDropped": 10497,
+			"dropRate": 0.1003566067860455
 		},
 		{
 			"itemName": "Plate Legs",
-			"timesDropped": 8248,
-			"dropRate": 0.07887690306786015
+			"timesDropped": 8252,
+			"dropRate": 0.07889327609778483
 		},
 		{
 			"itemName": "Two Handed Sword",
 			"timesDropped": 5314,
-			"dropRate": 0.050818606074516104
+			"dropRate": 0.050804516381923
 		},
 		{
 			"itemName": "Steel Helmet",
-			"timesDropped": 5136,
-			"dropRate": 0.04911636447096626
+			"timesDropped": 5139,
+			"dropRate": 0.04913142824363988
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 3703,
-			"dropRate": 0.03541236324688241
+			"dropRate": 0.03540254500607092
 		},
 		{
 			"itemName": "Spider Silk",
 			"timesDropped": 2073,
-			"dropRate": 0.019824420472802386
+			"dropRate": 0.019818924060919528
 		},
 		{
 			"itemName": "Knight Legs",
 			"timesDropped": 853,
-			"dropRate": 0.008157371279932676
+			"dropRate": 0.008155109611174317
 		},
 		{
 			"itemName": "Time Ring",
 			"timesDropped": 749,
-			"dropRate": 0.0071628031520159135
+			"dropRate": 0.007160817231851774
 		},
 		{
 			"itemName": "Knight Armor",
 			"timesDropped": 515,
-			"dropRate": 0.004925024864203198
+			"dropRate": 0.004923659378376053
 		},
 		{
 			"itemName": "Lightning Headband",
-			"timesDropped": 285,
-			"dropRate": 0.0027254991966949734
+			"timesDropped": 286,
+			"dropRate": 0.0027343040431369926
 		},
 		{
 			"itemName": "Platinum Amulet",
 			"timesDropped": 284,
-			"dropRate": 0.0027159360416188507
+			"dropRate": 0.002715183035842328
 		}
 	]
 }

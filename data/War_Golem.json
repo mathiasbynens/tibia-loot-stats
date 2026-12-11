@@ -1,126 +1,126 @@
 {
 	"monsterName": "War Golem",
-	"timesKilled": 4053,
+	"timesKilled": 4090,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 4035,
-			"dropRate": 0.9955588452997779
+			"timesDropped": 4072,
+			"dropRate": 0.9955990220048899
 		},
 		{
 			"itemName": "Ultimate Health Potion",
-			"timesDropped": 391,
-			"dropRate": 0.09647174932149026
+			"timesDropped": 394,
+			"dropRate": 0.09633251833740832
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 364,
-			"dropRate": 0.08981001727115717
+			"timesDropped": 369,
+			"dropRate": 0.0902200488997555
 		},
 		{
 			"itemName": "Plate Shield",
-			"timesDropped": 348,
-			"dropRate": 0.08586232420429311
+			"timesDropped": 355,
+			"dropRate": 0.08679706601466992
 		},
 		{
 			"itemName": "Morning Star",
-			"timesDropped": 343,
-			"dropRate": 0.0846286701208981
+			"timesDropped": 345,
+			"dropRate": 0.0843520782396088
 		},
 		{
 			"itemName": "War Crystal",
-			"timesDropped": 330,
-			"dropRate": 0.08142116950407106
+			"timesDropped": 331,
+			"dropRate": 0.08092909535452322
 		},
 		{
 			"itemName": "Epee",
-			"timesDropped": 274,
-			"dropRate": 0.06760424377004688
+			"timesDropped": 275,
+			"dropRate": 0.06723716381418093
+		},
+		{
+			"itemName": "Nail",
+			"timesDropped": 218,
+			"dropRate": 0.05330073349633252
 		},
 		{
 			"itemName": "Battle Shield",
 			"timesDropped": 217,
-			"dropRate": 0.0535405872193437
-		},
-		{
-			"itemName": "Nail",
-			"timesDropped": 214,
-			"dropRate": 0.05280039476930669
+			"dropRate": 0.05305623471882641
 		},
 		{
 			"itemName": "Two Handed Sword",
-			"timesDropped": 189,
-			"dropRate": 0.046632124352331605
+			"timesDropped": 190,
+			"dropRate": 0.04645476772616137
 		},
 		{
 			"itemName": "Rusted Armor",
 			"timesDropped": 142,
-			"dropRate": 0.035035775968418455
+			"dropRate": 0.03471882640586797
 		},
 		{
 			"itemName": "Iron Ore",
 			"timesDropped": 77,
-			"dropRate": 0.018998272884283247
+			"dropRate": 0.01882640586797066
 		},
 		{
 			"itemName": "Dwarven Ring",
 			"timesDropped": 48,
-			"dropRate": 0.011843079200592153
+			"dropRate": 0.0117359413202934
 		},
 		{
 			"itemName": "Crystal Pedestal (Red)",
 			"timesDropped": 43,
-			"dropRate": 0.010609425117197138
+			"dropRate": 0.010513447432762836
+		},
+		{
+			"itemName": "Club Ring",
+			"timesDropped": 38,
+			"dropRate": 0.009290953545232274
+		},
+		{
+			"itemName": "Life Crystal",
+			"timesDropped": 38,
+			"dropRate": 0.009290953545232274
 		},
 		{
 			"itemName": "Berserk Potion",
 			"timesDropped": 37,
-			"dropRate": 0.009129040217123118
-		},
-		{
-			"itemName": "Club Ring",
-			"timesDropped": 37,
-			"dropRate": 0.009129040217123118
-		},
-		{
-			"itemName": "Life Crystal",
-			"timesDropped": 37,
-			"dropRate": 0.009129040217123118
+			"dropRate": 0.009046454767726161
 		},
 		{
 			"itemName": "Bonebreaker",
-			"timesDropped": 27,
-			"dropRate": 0.006661732050333087
+			"timesDropped": 28,
+			"dropRate": 0.006845965770171149
 		},
 		{
 			"itemName": "Steel Boots",
 			"timesDropped": 22,
-			"dropRate": 0.00542807796693807
+			"dropRate": 0.0053789731051344745
 		},
 		{
 			"itemName": "Lightning Boots",
 			"timesDropped": 8,
-			"dropRate": 0.0019738465334320256
+			"dropRate": 0.0019559902200488996
 		},
 		{
 			"itemName": "Berserker",
 			"timesDropped": 7,
-			"dropRate": 0.0017271157167530224
+			"dropRate": 0.0017114914425427872
 		},
 		{
 			"itemName": "Jade Hammer",
 			"timesDropped": 7,
-			"dropRate": 0.0017271157167530224
+			"dropRate": 0.0017114914425427872
 		},
 		{
 			"itemName": "Crystal of Power",
 			"timesDropped": 4,
-			"dropRate": 0.0009869232667160128
+			"dropRate": 0.0009779951100244498
 		},
 		{
 			"itemName": "Crystal Pedestal",
 			"timesDropped": 1,
-			"dropRate": 0.0002467308166790032
+			"dropRate": 0.00024449877750611245
 		}
 	]
 }

@@ -1,101 +1,101 @@
 {
 	"monsterName": "Moohtant",
-	"timesKilled": 9714,
+	"timesKilled": 9736,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 9714,
+			"timesDropped": 9736,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 5334,
-			"dropRate": 0.5491043854231007
+			"timesDropped": 5342,
+			"dropRate": 0.5486852917009039
 		},
 		{
 			"itemName": "Moohtant Horn",
-			"timesDropped": 1495,
-			"dropRate": 0.15390158534074533
+			"timesDropped": 1499,
+			"dropRate": 0.15396466721446178
 		},
 		{
 			"itemName": "Giant Pacifier",
 			"timesDropped": 1070,
-			"dropRate": 0.1101502985381923
+			"dropRate": 0.1099013968775678
 		},
 		{
 			"itemName": "Great Health Potion",
-			"timesDropped": 884,
-			"dropRate": 0.09100267654931027
+			"timesDropped": 885,
+			"dropRate": 0.09089975349219392
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 862,
-			"dropRate": 0.08873790405600164
+			"timesDropped": 863,
+			"dropRate": 0.08864009860312243
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 715,
-			"dropRate": 0.07360510603253037
+			"timesDropped": 716,
+			"dropRate": 0.07354149548069022
 		},
 		{
 			"itemName": "Small Diamond",
-			"timesDropped": 499,
-			"dropRate": 0.05136915791640931
+			"timesDropped": 500,
+			"dropRate": 0.05135579293344289
 		},
 		{
 			"itemName": "Small Ruby",
 			"timesDropped": 495,
-			"dropRate": 0.0509573810994441
+			"dropRate": 0.05084223500410846
 		},
 		{
 			"itemName": "Minotaur Leather",
 			"timesDropped": 469,
-			"dropRate": 0.04828083178917027
+			"dropRate": 0.048171733771569435
 		},
 		{
 			"itemName": "Ring of Healing",
 			"timesDropped": 249,
-			"dropRate": 0.025633106856084
+			"dropRate": 0.02557518488085456
 		},
 		{
 			"itemName": "Red Piece of Cloth",
 			"timesDropped": 233,
-			"dropRate": 0.023985999588223183
+			"dropRate": 0.02393179950698439
 		},
 		{
 			"itemName": "Moohtant Cudgel",
 			"timesDropped": 88,
-			"dropRate": 0.009059089973234506
+			"dropRate": 0.009038619556285949
 		},
 		{
 			"itemName": "Red Gem",
 			"timesDropped": 82,
-			"dropRate": 0.0084414247477867
+			"dropRate": 0.008422350041084634
 		},
 		{
 			"itemName": "Spiked Squelcher",
 			"timesDropped": 78,
-			"dropRate": 0.008029647930821495
+			"dropRate": 0.00801150369761709
 		},
 		{
 			"itemName": "Yellow Gem",
-			"timesDropped": 74,
-			"dropRate": 0.00761787111385629
+			"timesDropped": 75,
+			"dropRate": 0.007703368940016434
 		},
 		{
 			"itemName": "Gold Ingot",
 			"timesDropped": 49,
-			"dropRate": 0.005044266007823759
+			"dropRate": 0.005032867707477404
 		},
 		{
 			"itemName": "Chaos Mace",
 			"timesDropped": 41,
-			"dropRate": 0.00422071237389335
+			"dropRate": 0.004211175020542317
 		},
 		{
 			"itemName": "Minotaur Trophy",
 			"timesDropped": 35,
-			"dropRate": 0.0036030471484455426
+			"dropRate": 0.0035949055053410024
 		}
 	]
 }

@@ -1,71 +1,71 @@
 {
 	"monsterName": "Candy Horror",
-	"timesKilled": 14419,
+	"timesKilled": 14497,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 14419,
+			"timesDropped": 14497,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 11680,
-			"dropRate": 0.8100423052916291
+			"timesDropped": 11744,
+			"dropRate": 0.8100986410981582
 		},
 		{
 			"itemName": "Giant Shimmering Pearl",
-			"timesDropped": 952,
-			"dropRate": 0.06602399611623552
+			"timesDropped": 955,
+			"dropRate": 0.06587569842036284
 		},
 		{
 			"itemName": "Energy Bar",
-			"timesDropped": 837,
-			"dropRate": 0.058048408350093623
+			"timesDropped": 841,
+			"dropRate": 0.0580120024832724
 		},
 		{
 			"itemName": "Red Gem",
-			"timesDropped": 745,
-			"dropRate": 0.05166793813718011
+			"timesDropped": 754,
+			"dropRate": 0.052010760847071805
 		},
 		{
 			"itemName": "Black Shield",
 			"timesDropped": 408,
-			"dropRate": 0.02829599833552951
+			"dropRate": 0.028143753880113125
 		},
 		{
 			"itemName": "Wand of Decay",
-			"timesDropped": 325,
-			"dropRate": 0.022539704556487968
+			"timesDropped": 327,
+			"dropRate": 0.022556390977443608
 		},
 		{
 			"itemName": "Gummy Rotworm",
-			"timesDropped": 324,
-			"dropRate": 0.02247035161939108
+			"timesDropped": 326,
+			"dropRate": 0.022487411188521763
 		},
 		{
 			"itemName": "Brigadeiro",
-			"timesDropped": 209,
-			"dropRate": 0.014494763853249186
+			"timesDropped": 210,
+			"dropRate": 0.014485755673587638
 		},
 		{
 			"itemName": "Strawberry",
-			"timesDropped": 186,
-			"dropRate": 0.012899646300020806
+			"timesDropped": 187,
+			"dropRate": 0.012899220528385184
 		},
 		{
 			"itemName": "Violet Gem",
-			"timesDropped": 170,
-			"dropRate": 0.011789999306470629
+			"timesDropped": 171,
+			"dropRate": 0.011795543905635648
 		},
 		{
 			"itemName": "Dark Chocolate Coin",
 			"timesDropped": 72,
-			"dropRate": 0.004993411470975796
+			"dropRate": 0.004966544802372905
 		},
 		{
 			"itemName": "Dreaded Cleaver",
 			"timesDropped": 9,
-			"dropRate": 0.0006241764338719745
+			"dropRate": 0.0006208181002966131
 		}
 	]
 }

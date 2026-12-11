@@ -1,41 +1,41 @@
 {
 	"monsterName": "Tortoise",
-	"timesKilled": 38787,
+	"timesKilled": 38896,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 23383,
-			"dropRate": 0.6028566272204605
+			"timesDropped": 23450,
+			"dropRate": 0.6028897573015221
 		},
 		{
 			"itemName": "Fish",
-			"timesDropped": 1973,
-			"dropRate": 0.05086755871812721
+			"timesDropped": 1975,
+			"dropRate": 0.05077642945290004
 		},
 		{
 			"itemName": "Plate Shield",
-			"timesDropped": 1148,
-			"dropRate": 0.029597545569391807
+			"timesDropped": 1152,
+			"dropRate": 0.029617441382147263
 		},
 		{
 			"itemName": "Tortoise Egg",
 			"timesDropped": 416,
-			"dropRate": 0.010725242993786578
+			"dropRate": 0.0106951871657754
 		},
 		{
 			"itemName": "Battle Hammer",
-			"timesDropped": 333,
-			"dropRate": 0.008585350761853199
+			"timesDropped": 336,
+			"dropRate": 0.008638420403126285
 		},
 		{
 			"itemName": "Turtle Shell",
 			"timesDropped": 301,
-			"dropRate": 0.007760332070023462
+			"dropRate": 0.0077385849444672975
 		},
 		{
 			"itemName": "Tortoise Shield",
 			"timesDropped": 70,
-			"dropRate": 0.001804728388377549
+			"dropRate": 0.001799670917317976
 		}
 	]
 }

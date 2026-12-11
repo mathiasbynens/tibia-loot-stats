@@ -1,76 +1,81 @@
 {
 	"monsterName": "Candy Floss Elemental",
-	"timesKilled": 1421,
+	"timesKilled": 1475,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1362,
-			"dropRate": 0.9584799437016186
+			"timesDropped": 1414,
+			"dropRate": 0.9586440677966102
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1196,
-			"dropRate": 0.8416608022519353
+			"timesDropped": 1240,
+			"dropRate": 0.8406779661016949
 		},
 		{
 			"itemName": "Fairy Wings",
-			"timesDropped": 86,
-			"dropRate": 0.06052076002814919
+			"timesDropped": 88,
+			"dropRate": 0.059661016949152545
 		},
 		{
 			"itemName": "Energy Bar",
-			"timesDropped": 59,
-			"dropRate": 0.04152005629838142
-		},
-		{
-			"itemName": "Violet Crystal Shard",
-			"timesDropped": 51,
-			"dropRate": 0.03589021815622801
+			"timesDropped": 64,
+			"dropRate": 0.04338983050847458
 		},
 		{
 			"itemName": "Opal",
-			"timesDropped": 49,
-			"dropRate": 0.034482758620689655
+			"timesDropped": 53,
+			"dropRate": 0.03593220338983051
+		},
+		{
+			"itemName": "Violet Crystal Shard",
+			"timesDropped": 52,
+			"dropRate": 0.03525423728813559
 		},
 		{
 			"itemName": "Gummy Rotworm",
-			"timesDropped": 46,
-			"dropRate": 0.03237156931738212
+			"timesDropped": 48,
+			"dropRate": 0.03254237288135593
 		},
 		{
 			"itemName": "Rainbow Quartz",
-			"timesDropped": 37,
-			"dropRate": 0.026038001407459536
+			"timesDropped": 38,
+			"dropRate": 0.02576271186440678
 		},
 		{
 			"itemName": "Wad of Fairy Floss",
-			"timesDropped": 31,
-			"dropRate": 0.021815622800844477
+			"timesDropped": 32,
+			"dropRate": 0.02169491525423729
 		},
 		{
 			"itemName": "Might Ring",
-			"timesDropped": 29,
-			"dropRate": 0.02040816326530612
+			"timesDropped": 31,
+			"dropRate": 0.021016949152542375
 		},
 		{
 			"itemName": "Springsprout Rod",
 			"timesDropped": 11,
-			"dropRate": 0.007741027445460943
+			"dropRate": 0.007457627118644068
 		},
 		{
 			"itemName": "Violet Gem",
 			"timesDropped": 11,
-			"dropRate": 0.007741027445460943
+			"dropRate": 0.007457627118644068
 		},
 		{
 			"itemName": "Milk Chocolate Coin",
 			"timesDropped": 9,
-			"dropRate": 0.0063335679099225895
+			"dropRate": 0.006101694915254237
 		},
 		{
 			"itemName": "Club Ring",
 			"timesDropped": 2,
-			"dropRate": 0.0014074595355383533
+			"dropRate": 0.0013559322033898306
+		},
+		{
+			"itemName": "Silver Amulet",
+			"timesDropped": 1,
+			"dropRate": 0.0006779661016949153
 		}
 	]
 }

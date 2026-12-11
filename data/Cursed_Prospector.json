@@ -1,71 +1,71 @@
 {
 	"monsterName": "Cursed Prospector",
-	"timesKilled": 2666,
+	"timesKilled": 2719,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 2666,
+			"timesDropped": 2719,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Flash Arrow",
-			"timesDropped": 474,
-			"dropRate": 0.17779444861215304
+			"timesDropped": 482,
+			"dropRate": 0.1772710555351232
 		},
 		{
 			"itemName": "Great Spirit Potion",
-			"timesDropped": 426,
-			"dropRate": 0.15978994748687173
+			"timesDropped": 436,
+			"dropRate": 0.16035307098197868
 		},
 		{
 			"itemName": "Spectral Silver Nugget",
-			"timesDropped": 270,
-			"dropRate": 0.10127531882970743
+			"timesDropped": 276,
+			"dropRate": 0.10150790731886723
 		},
 		{
 			"itemName": "Spectral Gold Nugget",
-			"timesDropped": 121,
-			"dropRate": 0.04538634658664666
+			"timesDropped": 122,
+			"dropRate": 0.04486943729312247
 		},
 		{
 			"itemName": "Stone Skin Amulet",
-			"timesDropped": 75,
-			"dropRate": 0.028132033008252063
+			"timesDropped": 77,
+			"dropRate": 0.02831923501287238
 		},
 		{
 			"itemName": "Lightning Boots",
 			"timesDropped": 30,
-			"dropRate": 0.011252813203300824
+			"dropRate": 0.011033468186833395
+		},
+		{
+			"itemName": "Lightning Legs",
+			"timesDropped": 30,
+			"dropRate": 0.011033468186833395
 		},
 		{
 			"itemName": "Emerald Bangle",
 			"timesDropped": 29,
-			"dropRate": 0.010877719429857465
-		},
-		{
-			"itemName": "Lightning Legs",
-			"timesDropped": 28,
-			"dropRate": 0.010502625656414103
+			"dropRate": 0.010665685913938948
 		},
 		{
 			"itemName": "Elven Amulet",
 			"timesDropped": 21,
-			"dropRate": 0.007876969242310577
+			"dropRate": 0.007723427730783376
 		},
 		{
 			"itemName": "Diamond",
 			"timesDropped": 19,
-			"dropRate": 0.007126781695423856
+			"dropRate": 0.006987863184994484
 		},
 		{
 			"itemName": "Shockwave Amulet",
 			"timesDropped": 17,
-			"dropRate": 0.006376594148537134
+			"dropRate": 0.00625229863920559
 		},
 		{
 			"itemName": "Lightning Robe",
 			"timesDropped": 13,
-			"dropRate": 0.004876219054763691
+			"dropRate": 0.004781169547627804
 		}
 	]
 }

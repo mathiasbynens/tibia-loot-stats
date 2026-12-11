@@ -1,56 +1,56 @@
 {
 	"monsterName": "Moonstone Overseer",
-	"timesKilled": 901,
+	"timesKilled": 930,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 581,
-			"dropRate": 0.6448390677025527
+			"timesDropped": 597,
+			"dropRate": 0.6419354838709678
 		},
 		{
 			"itemName": "Red Gem",
-			"timesDropped": 44,
-			"dropRate": 0.048834628190899
+			"timesDropped": 46,
+			"dropRate": 0.04946236559139785
 		},
 		{
 			"itemName": "Blue Gem",
 			"timesDropped": 40,
-			"dropRate": 0.04439511653718091
+			"dropRate": 0.043010752688172046
 		},
 		{
 			"itemName": "Yellow Gem",
 			"timesDropped": 38,
-			"dropRate": 0.042175360710321866
+			"dropRate": 0.04086021505376344
 		},
 		{
 			"itemName": "Green Gem",
-			"timesDropped": 33,
-			"dropRate": 0.03662597114317425
+			"timesDropped": 36,
+			"dropRate": 0.03870967741935484
 		},
 		{
 			"itemName": "Crystal Sword",
 			"timesDropped": 20,
-			"dropRate": 0.022197558268590455
+			"dropRate": 0.021505376344086023
 		},
 		{
 			"itemName": "Plate Armor",
 			"timesDropped": 10,
-			"dropRate": 0.011098779134295227
+			"dropRate": 0.010752688172043012
 		},
 		{
 			"itemName": "Iron Ore",
 			"timesDropped": 9,
-			"dropRate": 0.009988901220865706
+			"dropRate": 0.00967741935483871
 		},
 		{
 			"itemName": "Moonstone",
-			"timesDropped": 5,
-			"dropRate": 0.005549389567147614
+			"timesDropped": 6,
+			"dropRate": 0.0064516129032258064
 		},
 		{
 			"itemName": "Diamond",
-			"timesDropped": 4,
-			"dropRate": 0.004439511653718091
+			"timesDropped": 5,
+			"dropRate": 0.005376344086021506
 		}
 	]
 }

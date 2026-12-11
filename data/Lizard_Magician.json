@@ -1,41 +1,41 @@
 {
 	"monsterName": "Lizard Magician",
-	"timesKilled": 3532,
+	"timesKilled": 3767,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 2310,
-			"dropRate": 0.6540203850509626
+			"timesDropped": 2440,
+			"dropRate": 0.6477302893549244
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 1119,
-			"dropRate": 0.3168176670441676
+			"timesDropped": 1188,
+			"dropRate": 0.31537032121051234
 		},
 		{
 			"itemName": "Cape",
-			"timesDropped": 295,
-			"dropRate": 0.08352208380520951
+			"timesDropped": 321,
+			"dropRate": 0.08521369790284046
 		},
 		{
 			"itemName": "Lizard Tail",
-			"timesDropped": 147,
-			"dropRate": 0.04161947904869762
+			"timesDropped": 157,
+			"dropRate": 0.04167772763472259
 		},
 		{
 			"itemName": "Lizard Leather",
-			"timesDropped": 42,
-			"dropRate": 0.01189127972819932
+			"timesDropped": 46,
+			"dropRate": 0.012211308733740376
 		},
 		{
 			"itemName": "Lizard Scale",
-			"timesDropped": 42,
-			"dropRate": 0.01189127972819932
+			"timesDropped": 43,
+			"dropRate": 0.011414919033713831
 		},
 		{
 			"itemName": "Charmer's Tiara",
 			"timesDropped": 37,
-			"dropRate": 0.010475651189127973
+			"dropRate": 0.009822139633660737
 		}
 	]
 }

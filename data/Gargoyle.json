@@ -1,71 +1,71 @@
 {
 	"monsterName": "Gargoyle",
-	"timesKilled": 35399,
+	"timesKilled": 35478,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 31066,
-			"dropRate": 0.8775954122997824
+			"timesDropped": 31133,
+			"dropRate": 0.8775297367382603
 		},
 		{
 			"itemName": "Small Stone",
-			"timesDropped": 5321,
-			"dropRate": 0.15031498064917087
+			"timesDropped": 5335,
+			"dropRate": 0.15037488020745252
 		},
 		{
 			"itemName": "Stone Wing",
-			"timesDropped": 4290,
-			"dropRate": 0.12118986412045538
+			"timesDropped": 4297,
+			"dropRate": 0.12111731213709905
 		},
 		{
 			"itemName": "Potato",
-			"timesDropped": 3492,
-			"dropRate": 0.09864685443091613
+			"timesDropped": 3499,
+			"dropRate": 0.0986244996899487
 		},
 		{
 			"itemName": "Strawberry",
-			"timesDropped": 716,
-			"dropRate": 0.020226560072318427
+			"timesDropped": 718,
+			"dropRate": 0.020237893906082643
 		},
 		{
 			"itemName": "Morning Star",
-			"timesDropped": 521,
-			"dropRate": 0.014717929885025
+			"timesDropped": 522,
+			"dropRate": 0.014713343480466767
 		},
 		{
 			"itemName": "Battle Shield",
-			"timesDropped": 494,
-			"dropRate": 0.01395519647447668
+			"timesDropped": 496,
+			"dropRate": 0.013980494954619765
 		},
 		{
 			"itemName": "Wolf Tooth Chain",
-			"timesDropped": 384,
-			"dropRate": 0.01084776406113167
+			"timesDropped": 385,
+			"dropRate": 0.010851795478888326
 		},
 		{
 			"itemName": "Steel Helmet",
-			"timesDropped": 275,
-			"dropRate": 0.007768581033362525
+			"timesDropped": 276,
+			"dropRate": 0.007779468966683578
 		},
 		{
 			"itemName": "Piece of Marble Rock",
 			"timesDropped": 171,
-			"dropRate": 0.004830644933472697
+			"dropRate": 0.004819888381532217
 		},
 		{
 			"itemName": "Dark Armor",
 			"timesDropped": 94,
-			"dropRate": 0.00265544224413119
+			"dropRate": 0.0026495292857545523
 		},
 		{
 			"itemName": "Club Ring",
 			"timesDropped": 76,
-			"dropRate": 0.002146953303765643
+			"dropRate": 0.002142172614014319
 		},
 		{
 			"itemName": "Shiny Stone",
 			"timesDropped": 74,
-			"dropRate": 0.0020904545326139155
+			"dropRate": 0.002085799650487626
 		}
 	]
 }

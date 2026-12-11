@@ -1,31 +1,31 @@
 {
 	"monsterName": "Toad",
-	"timesKilled": 24998,
+	"timesKilled": 25085,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 20478,
-			"dropRate": 0.8191855348427874
+			"timesDropped": 20554,
+			"dropRate": 0.8193741279649193
 		},
 		{
 			"itemName": "Fish",
-			"timesDropped": 4905,
-			"dropRate": 0.19621569725578047
+			"timesDropped": 4929,
+			"dropRate": 0.19649192744668129
 		},
 		{
 			"itemName": "Poisonous Slime",
-			"timesDropped": 1233,
-			"dropRate": 0.049323945915673253
+			"timesDropped": 1241,
+			"dropRate": 0.049471795893960537
 		},
 		{
 			"itemName": "Mace",
-			"timesDropped": 746,
-			"dropRate": 0.02984238739099128
+			"timesDropped": 751,
+			"dropRate": 0.02993821008570859
 		},
 		{
 			"itemName": "War Hammer",
-			"timesDropped": 29,
-			"dropRate": 0.001160092807424594
+			"timesDropped": 30,
+			"dropRate": 0.001195933824995017
 		}
 	]
 }

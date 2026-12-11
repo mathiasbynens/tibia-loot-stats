@@ -1,71 +1,71 @@
 {
 	"monsterName": "Blood Beast",
-	"timesKilled": 9328,
+	"timesKilled": 9353,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 9328,
+			"timesDropped": 9353,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Slime Heart",
-			"timesDropped": 1872,
-			"dropRate": 0.2006861063464837
+			"timesDropped": 1878,
+			"dropRate": 0.20079118999251577
 		},
 		{
 			"itemName": "Poisoned Fang",
-			"timesDropped": 1466,
-			"dropRate": 0.15716123499142368
+			"timesDropped": 1471,
+			"dropRate": 0.1572757404041484
 		},
 		{
 			"itemName": "Viper Star",
-			"timesDropped": 739,
-			"dropRate": 0.07922384219554031
+			"timesDropped": 741,
+			"dropRate": 0.07922591681813322
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 673,
-			"dropRate": 0.0721483704974271
+			"timesDropped": 674,
+			"dropRate": 0.07206243985886882
 		},
 		{
 			"itemName": "Poisonous Slime",
 			"timesDropped": 437,
-			"dropRate": 0.04684819897084048
+			"dropRate": 0.04672297658505292
 		},
 		{
 			"itemName": "Glooth Steak",
-			"timesDropped": 327,
-			"dropRate": 0.0350557461406518
+			"timesDropped": 328,
+			"dropRate": 0.03506896183042874
 		},
 		{
 			"itemName": "Glooth Spear",
-			"timesDropped": 94,
-			"dropRate": 0.010077186963979417
+			"timesDropped": 95,
+			"dropRate": 0.010157168822837593
 		},
 		{
 			"itemName": "Glooth Blade",
 			"timesDropped": 66,
-			"dropRate": 0.007075471698113208
+			"dropRate": 0.007056559392708222
 		},
 		{
 			"itemName": "Glooth Club",
 			"timesDropped": 66,
-			"dropRate": 0.007075471698113208
+			"dropRate": 0.007056559392708222
 		},
 		{
 			"itemName": "Glooth Amulet",
 			"timesDropped": 63,
-			"dropRate": 0.006753859348198971
+			"dropRate": 0.006735806693039666
 		},
 		{
 			"itemName": "Glooth Axe",
 			"timesDropped": 61,
-			"dropRate": 0.006539451114922813
+			"dropRate": 0.006521971559927296
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 9,
-			"dropRate": 0.0009648370497427101
+			"dropRate": 0.0009622580990056666
 		}
 	]
 }

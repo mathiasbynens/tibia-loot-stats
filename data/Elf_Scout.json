@@ -1,61 +1,61 @@
 {
 	"monsterName": "Elf Scout",
-	"timesKilled": 32356,
+	"timesKilled": 32434,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 24255,
-			"dropRate": 0.7496291259735444
+			"timesDropped": 24310,
+			"dropRate": 0.7495221064315225
 		},
 		{
 			"itemName": "Arrow",
-			"timesDropped": 9792,
-			"dropRate": 0.30263320558783535
+			"timesDropped": 9819,
+			"dropRate": 0.3027378676697293
 		},
 		{
 			"itemName": "Grapes",
-			"timesDropped": 5800,
-			"dropRate": 0.17925577945357893
+			"timesDropped": 5810,
+			"dropRate": 0.1791330085712524
 		},
 		{
 			"itemName": "Poison Arrow",
-			"timesDropped": 4876,
-			"dropRate": 0.15069847941649153
+			"timesDropped": 4884,
+			"dropRate": 0.15058272183511132
 		},
 		{
 			"itemName": "Elven Scouting Glass",
-			"timesDropped": 3266,
-			"dropRate": 0.10093954753368772
+			"timesDropped": 3274,
+			"dropRate": 0.10094345439970401
 		},
 		{
 			"itemName": "Elvish Talisman",
-			"timesDropped": 1643,
-			"dropRate": 0.05077883545555693
+			"timesDropped": 1646,
+			"dropRate": 0.05074921378800025
 		},
 		{
 			"itemName": "Bow",
-			"timesDropped": 1308,
-			"dropRate": 0.04042526888366918
+			"timesDropped": 1312,
+			"dropRate": 0.0404513781833878
 		},
 		{
 			"itemName": "Waterskin",
-			"timesDropped": 424,
-			"dropRate": 0.013104215601434046
+			"timesDropped": 426,
+			"dropRate": 0.013134365172350003
 		},
 		{
 			"itemName": "Sandals",
 			"timesDropped": 370,
-			"dropRate": 0.011435282482383484
+			"dropRate": 0.011407781957205402
 		},
 		{
 			"itemName": "Heaven Blossom",
-			"timesDropped": 356,
-			"dropRate": 0.011002596118185189
+			"timesDropped": 360,
+			"dropRate": 0.01109946352592958
 		},
 		{
 			"itemName": "Elvish Bow",
 			"timesDropped": 37,
-			"dropRate": 0.0011435282482383483
+			"dropRate": 0.00114077819572054
 		}
 	]
 }

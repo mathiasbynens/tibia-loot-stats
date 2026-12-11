@@ -1,36 +1,36 @@
 {
 	"monsterName": "Rabid Wolf",
-	"timesKilled": 2357,
+	"timesKilled": 2502,
 	"items": [
 		{
-			"itemName": "Gold Coin",
-			"timesDropped": 1217,
-			"dropRate": 0.5163343232923208
+			"itemName": "Arrow",
+			"timesDropped": 1286,
+			"dropRate": 0.5139888089528377
 		},
 		{
-			"itemName": "Arrow",
-			"timesDropped": 1211,
-			"dropRate": 0.5137887144675435
+			"itemName": "Gold Coin",
+			"timesDropped": 1279,
+			"dropRate": 0.5111910471622702
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 585,
-			"dropRate": 0.2481968604157828
+			"timesDropped": 617,
+			"dropRate": 0.24660271782573942
 		},
 		{
 			"itemName": "Small Health Potion",
-			"timesDropped": 249,
-			"dropRate": 0.10564276622825626
+			"timesDropped": 266,
+			"dropRate": 0.10631494804156674
 		},
 		{
 			"itemName": "Wolf Paw",
-			"timesDropped": 208,
-			"dropRate": 0.08824777259227833
+			"timesDropped": 217,
+			"dropRate": 0.08673061550759392
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 113,
-			"dropRate": 0.04794229953330505
+			"timesDropped": 122,
+			"dropRate": 0.04876099120703437
 		}
 	]
 }

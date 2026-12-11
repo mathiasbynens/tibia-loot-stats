@@ -1,51 +1,51 @@
 {
 	"monsterName": "Lizard Executioner",
-	"timesKilled": 1952,
+	"timesKilled": 2069,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1196,
-			"dropRate": 0.6127049180327869
+			"timesDropped": 1264,
+			"dropRate": 0.610923151280812
 		},
 		{
 			"itemName": "Health Potion",
-			"timesDropped": 397,
-			"dropRate": 0.2033811475409836
+			"timesDropped": 427,
+			"dropRate": 0.20637989366843887
 		},
 		{
 			"itemName": "Lizard Tail",
-			"timesDropped": 104,
-			"dropRate": 0.05327868852459016
+			"timesDropped": 108,
+			"dropRate": 0.05219913001449976
 		},
 		{
 			"itemName": "Lizard Leather",
-			"timesDropped": 23,
-			"dropRate": 0.0117827868852459
+			"timesDropped": 25,
+			"dropRate": 0.01208313194780087
 		},
 		{
 			"itemName": "Salamander Shield",
 			"timesDropped": 23,
-			"dropRate": 0.0117827868852459
+			"dropRate": 0.011116481391976801
 		},
 		{
 			"itemName": "Hatchet",
-			"timesDropped": 20,
-			"dropRate": 0.010245901639344262
+			"timesDropped": 22,
+			"dropRate": 0.010633156114064766
 		},
 		{
 			"itemName": "Templar Scytheblade",
+			"timesDropped": 20,
+			"dropRate": 0.009666505558240696
+		},
+		{
+			"itemName": "Lizard Scale",
 			"timesDropped": 19,
-			"dropRate": 0.00973360655737705
+			"dropRate": 0.00918318028032866
 		},
 		{
 			"itemName": "Mace",
 			"timesDropped": 18,
-			"dropRate": 0.009221311475409836
-		},
-		{
-			"itemName": "Lizard Scale",
-			"timesDropped": 17,
-			"dropRate": 0.008709016393442622
+			"dropRate": 0.008699855002416627
 		}
 	]
 }

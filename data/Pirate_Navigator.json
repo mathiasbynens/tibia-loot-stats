@@ -1,66 +1,66 @@
 {
 	"monsterName": "Pirate Navigator",
-	"timesKilled": 5407,
+	"timesKilled": 5630,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 3788,
-			"dropRate": 0.7005733308673942
+			"timesDropped": 3935,
+			"dropRate": 0.6989342806394316
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 1337,
-			"dropRate": 0.24727205474385056
+			"timesDropped": 1387,
+			"dropRate": 0.2463587921847247
 		},
 		{
 			"itemName": "Arrow",
-			"timesDropped": 1082,
-			"dropRate": 0.20011096726465694
+			"timesDropped": 1129,
+			"dropRate": 0.2005328596802842
 		},
 		{
 			"itemName": "Sail Pass",
-			"timesDropped": 520,
-			"dropRate": 0.09617162936933604
+			"timesDropped": 536,
+			"dropRate": 0.09520426287744227
 		},
 		{
 			"itemName": "Spear",
-			"timesDropped": 304,
-			"dropRate": 0.056223414092842615
+			"timesDropped": 314,
+			"dropRate": 0.05577264653641208
 		},
 		{
 			"itemName": "Gold Tooth",
-			"timesDropped": 258,
-			"dropRate": 0.04771592380247827
+			"timesDropped": 271,
+			"dropRate": 0.04813499111900533
 		},
 		{
 			"itemName": "Rope",
-			"timesDropped": 147,
-			"dropRate": 0.02718697984094692
+			"timesDropped": 153,
+			"dropRate": 0.027175843694493784
 		},
 		{
 			"itemName": "Bandana",
-			"timesDropped": 59,
-			"dropRate": 0.010911781024597743
+			"timesDropped": 64,
+			"dropRate": 0.011367673179396092
 		},
 		{
 			"itemName": "Empty Goldfish Bowl",
-			"timesDropped": 50,
-			"dropRate": 0.009247272054743851
+			"timesDropped": 52,
+			"dropRate": 0.009236234458259326
 		},
 		{
 			"itemName": "Eye Patch",
 			"timesDropped": 7,
-			"dropRate": 0.0012946180876641392
+			"dropRate": 0.0012433392539964476
 		},
 		{
 			"itemName": "Peg Leg",
 			"timesDropped": 7,
-			"dropRate": 0.0012946180876641392
+			"dropRate": 0.0012433392539964476
 		},
 		{
 			"itemName": "Hook",
 			"timesDropped": 6,
-			"dropRate": 0.001109672646569262
+			"dropRate": 0.0010657193605683837
 		}
 	]
 }

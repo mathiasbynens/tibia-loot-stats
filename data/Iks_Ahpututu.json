@@ -1,76 +1,76 @@
 {
 	"monsterName": "Iks Ahpututu",
-	"timesKilled": 358,
+	"timesKilled": 382,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 358,
+			"timesDropped": 382,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Giant Shimmering Pearl (Green)",
-			"timesDropped": 25,
-			"dropRate": 0.06983240223463687
+			"timesDropped": 28,
+			"dropRate": 0.07329842931937172
 		},
 		{
 			"itemName": "Stone Skin Amulet",
-			"timesDropped": 20,
-			"dropRate": 0.055865921787709494
+			"timesDropped": 22,
+			"dropRate": 0.05759162303664921
 		},
 		{
 			"itemName": "Tiger Eye",
 			"timesDropped": 20,
-			"dropRate": 0.055865921787709494
+			"dropRate": 0.05235602094240838
+		},
+		{
+			"itemName": "Small Sapphire",
+			"timesDropped": 16,
+			"dropRate": 0.041884816753926704
 		},
 		{
 			"itemName": "Strong Mana Potion",
 			"timesDropped": 16,
-			"dropRate": 0.0446927374301676
-		},
-		{
-			"itemName": "Small Sapphire",
-			"timesDropped": 15,
-			"dropRate": 0.04189944134078212
+			"dropRate": 0.041884816753926704
 		},
 		{
 			"itemName": "Daedal Chisel",
 			"timesDropped": 8,
-			"dropRate": 0.0223463687150838
+			"dropRate": 0.020942408376963352
 		},
 		{
 			"itemName": "Gold-Brocaded Cloth",
 			"timesDropped": 8,
-			"dropRate": 0.0223463687150838
+			"dropRate": 0.020942408376963352
 		},
 		{
 			"itemName": "Opal",
 			"timesDropped": 5,
-			"dropRate": 0.013966480446927373
+			"dropRate": 0.013089005235602094
 		},
 		{
 			"itemName": "Gold Ingot",
 			"timesDropped": 3,
-			"dropRate": 0.008379888268156424
+			"dropRate": 0.007853403141361256
 		},
 		{
 			"itemName": "Rotten Feather",
 			"timesDropped": 3,
-			"dropRate": 0.008379888268156424
+			"dropRate": 0.007853403141361256
 		},
 		{
 			"itemName": "Spellbook of Enlightenment",
 			"timesDropped": 2,
-			"dropRate": 0.00558659217877095
+			"dropRate": 0.005235602094240838
 		},
 		{
 			"itemName": "Broken Iks Faulds",
 			"timesDropped": 1,
-			"dropRate": 0.002793296089385475
+			"dropRate": 0.002617801047120419
 		},
 		{
 			"itemName": "Ritual Tooth",
 			"timesDropped": 1,
-			"dropRate": 0.002793296089385475
+			"dropRate": 0.002617801047120419
 		}
 	]
 }
