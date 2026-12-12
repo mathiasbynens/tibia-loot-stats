@@ -1,91 +1,91 @@
 {
 	"monsterName": "Rustheap Golem",
-	"timesKilled": 7190,
+	"timesKilled": 7201,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 7183,
-			"dropRate": 0.9990264255910988
+			"timesDropped": 7194,
+			"dropRate": 0.9990279127898903
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 3867,
-			"dropRate": 0.5378303198887343
+			"timesDropped": 3874,
+			"dropRate": 0.5379808359950007
 		},
 		{
 			"itemName": "Necromantic Rust",
-			"timesDropped": 1115,
-			"dropRate": 0.15507649513212796
+			"timesDropped": 1116,
+			"dropRate": 0.15497847521177613
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 484,
-			"dropRate": 0.06731571627260083
+			"dropRate": 0.06721288709901403
 		},
 		{
 			"itemName": "Strong Mana Potion",
 			"timesDropped": 481,
-			"dropRate": 0.06689847009735744
+			"dropRate": 0.0667962782946813
 		},
 		{
 			"itemName": "Flask of Rust Remover",
 			"timesDropped": 337,
-			"dropRate": 0.04687065368567455
+			"dropRate": 0.04679905568671018
 		},
 		{
 			"itemName": "Gearwheel Chain",
-			"timesDropped": 240,
-			"dropRate": 0.03337969401947149
+			"timesDropped": 242,
+			"dropRate": 0.033606443549507016
 		},
 		{
 			"itemName": "Slightly Rusted Legs",
 			"timesDropped": 229,
-			"dropRate": 0.03184979137691238
+			"dropRate": 0.03180113873073184
 		},
 		{
 			"itemName": "Slightly Rusted Armor",
-			"timesDropped": 216,
-			"dropRate": 0.03004172461752434
+			"timesDropped": 217,
+			"dropRate": 0.030134703513400918
 		},
 		{
 			"itemName": "Bronze Gear Wheel",
 			"timesDropped": 200,
-			"dropRate": 0.027816411682892908
+			"dropRate": 0.027773920288848772
 		},
 		{
 			"itemName": "Nail",
 			"timesDropped": 200,
-			"dropRate": 0.027816411682892908
+			"dropRate": 0.027773920288848772
 		},
 		{
 			"itemName": "White Pearl",
 			"timesDropped": 154,
-			"dropRate": 0.02141863699582754
+			"dropRate": 0.021385918622413555
 		},
 		{
 			"itemName": "War Hammer",
 			"timesDropped": 141,
-			"dropRate": 0.0196105702364395
+			"dropRate": 0.019580613803638385
 		},
 		{
 			"itemName": "Black Pearl",
 			"timesDropped": 109,
-			"dropRate": 0.015159944367176634
+			"dropRate": 0.01513678655742258
 		},
 		{
 			"itemName": "Iron Ore",
-			"timesDropped": 104,
-			"dropRate": 0.014464534075104311
+			"timesDropped": 105,
+			"dropRate": 0.014581308151645605
 		},
 		{
 			"itemName": "Metal Bat",
 			"timesDropped": 47,
-			"dropRate": 0.006536856745479833
+			"dropRate": 0.006526871267879461
 		},
 		{
 			"itemName": "Spiked Squelcher",
 			"timesDropped": 34,
-			"dropRate": 0.004728789986091794
+			"dropRate": 0.004721566449104291
 		}
 	]
 }

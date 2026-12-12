@@ -1,51 +1,51 @@
 {
 	"monsterName": "Wyvern",
-	"timesKilled": 74839,
+	"timesKilled": 74863,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 74827,
-			"dropRate": 0.9998396557944387
+			"timesDropped": 74851,
+			"dropRate": 0.9998397071984826
 		},
 		{
 			"itemName": "Dragon Ham",
-			"timesDropped": 45106,
-			"dropRate": 0.6027071446705594
+			"timesDropped": 45122,
+			"dropRate": 0.6027276491724884
 		},
 		{
 			"itemName": "Wyvern Talisman",
-			"timesDropped": 8964,
-			"dropRate": 0.11977712155426984
+			"timesDropped": 8970,
+			"dropRate": 0.1198188691342853
 		},
 		{
 			"itemName": "Small Sapphire",
-			"timesDropped": 3699,
-			"dropRate": 0.04942610136426195
+			"timesDropped": 3700,
+			"dropRate": 0.04942361380121021
 		},
 		{
 			"itemName": "Power Bolt",
-			"timesDropped": 2558,
-			"dropRate": 0.03418003981881105
+			"timesDropped": 2559,
+			"dropRate": 0.034182439923593766
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 1888,
-			"dropRate": 0.025227488341640052
+			"timesDropped": 1889,
+			"dropRate": 0.02523275850553678
 		},
 		{
 			"itemName": "Wand of Inferno",
 			"timesDropped": 589,
-			"dropRate": 0.00787022808963241
+			"dropRate": 0.007867705007814274
 		},
 		{
 			"itemName": "Emerald Bangle",
 			"timesDropped": 438,
-			"dropRate": 0.005852563502986411
+			"dropRate": 0.005850687255386506
 		},
 		{
 			"itemName": "Wyvern Fang",
-			"timesDropped": 337,
-			"dropRate": 0.004502999772845709
+			"timesDropped": 338,
+			"dropRate": 0.004514913909407852
 		}
 	]
 }

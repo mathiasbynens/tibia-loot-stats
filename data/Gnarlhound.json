@@ -1,31 +1,31 @@
 {
 	"monsterName": "Gnarlhound",
-	"timesKilled": 15243,
+	"timesKilled": 15312,
 	"items": [
 		{
-			"itemName": "Worm",
-			"timesDropped": 7530,
-			"dropRate": 0.4939972446368825
+			"itemName": "Gold Coin",
+			"timesDropped": 7570,
+			"dropRate": 0.49438349007314525
 		},
 		{
-			"itemName": "Gold Coin",
-			"timesDropped": 7529,
-			"dropRate": 0.49393164075313256
+			"itemName": "Worm",
+			"timesDropped": 7557,
+			"dropRate": 0.49353448275862066
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 6154,
-			"dropRate": 0.4037263005969953
+			"timesDropped": 6189,
+			"dropRate": 0.40419278996865204
 		},
 		{
 			"itemName": "Shaggy Tail",
-			"timesDropped": 3796,
-			"dropRate": 0.24903234271468871
+			"timesDropped": 3816,
+			"dropRate": 0.24921630094043887
 		},
 		{
 			"itemName": "Soul Prism",
 			"timesDropped": 1,
-			"dropRate": 0.000065603883749918
+			"dropRate": 0.00006530825496342738
 		}
 	]
 }

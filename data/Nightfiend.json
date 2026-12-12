@@ -1,66 +1,66 @@
 {
 	"monsterName": "Nightfiend",
-	"timesKilled": 618,
+	"timesKilled": 628,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 610,
-			"dropRate": 0.9870550161812298
+			"timesDropped": 620,
+			"dropRate": 0.9872611464968153
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 200,
-			"dropRate": 0.32362459546925565
+			"timesDropped": 201,
+			"dropRate": 0.3200636942675159
 		},
 		{
 			"itemName": "Vampire Teeth",
-			"timesDropped": 66,
-			"dropRate": 0.10679611650485436
+			"timesDropped": 67,
+			"dropRate": 0.10668789808917198
 		},
 		{
 			"itemName": "Small Ruby",
 			"timesDropped": 52,
-			"dropRate": 0.08414239482200647
+			"dropRate": 0.08280254777070063
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 48,
-			"dropRate": 0.07766990291262135
+			"dropRate": 0.07643312101910828
 		},
 		{
 			"itemName": "Tooth File",
 			"timesDropped": 48,
-			"dropRate": 0.07766990291262135
+			"dropRate": 0.07643312101910828
 		},
 		{
 			"itemName": "Strong Mana Potion",
 			"timesDropped": 41,
-			"dropRate": 0.06634304207119741
+			"dropRate": 0.06528662420382166
 		},
 		{
 			"itemName": "Blood Preservation",
-			"timesDropped": 34,
-			"dropRate": 0.05501618122977346
+			"timesDropped": 38,
+			"dropRate": 0.06050955414012739
 		},
 		{
 			"itemName": "Ring of Healing",
-			"timesDropped": 22,
-			"dropRate": 0.03559870550161812
+			"timesDropped": 23,
+			"dropRate": 0.03662420382165605
 		},
 		{
 			"itemName": "Emerald Bangle",
 			"timesDropped": 6,
-			"dropRate": 0.009708737864077669
+			"dropRate": 0.009554140127388535
 		},
 		{
 			"itemName": "Red Gem",
 			"timesDropped": 6,
-			"dropRate": 0.009708737864077669
+			"dropRate": 0.009554140127388535
 		},
 		{
 			"itemName": "Vampire Shield",
 			"timesDropped": 1,
-			"dropRate": 0.0016181229773462784
+			"dropRate": 0.0015923566878980893
 		}
 	]
 }

@@ -1,81 +1,81 @@
 {
 	"monsterName": "Witch",
-	"timesKilled": 39572,
+	"timesKilled": 39591,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 25311,
-			"dropRate": 0.6396189224704336
+			"timesDropped": 25325,
+			"dropRate": 0.6396655805612387
 		},
 		{
 			"itemName": "Cookie",
-			"timesDropped": 11848,
-			"dropRate": 0.2994036187203073
+			"timesDropped": 11859,
+			"dropRate": 0.29953777373645524
 		},
 		{
 			"itemName": "Wolf Tooth Chain",
-			"timesDropped": 4002,
-			"dropRate": 0.10113211361568786
+			"timesDropped": 4005,
+			"dropRate": 0.10115935439872699
 		},
 		{
 			"itemName": "Witch Broom",
-			"timesDropped": 3954,
-			"dropRate": 0.09991913474173658
+			"timesDropped": 3957,
+			"dropRate": 0.09994695764188831
 		},
 		{
 			"itemName": "Star Herb",
-			"timesDropped": 3578,
-			"dropRate": 0.09041746689578489
+			"timesDropped": 3579,
+			"dropRate": 0.09039933318178374
 		},
 		{
 			"itemName": "Leather Boots",
 			"timesDropped": 1985,
-			"dropRate": 0.05016173051652684
+			"dropRate": 0.050137657548432725
 		},
 		{
 			"itemName": "Cape",
 			"timesDropped": 1964,
-			"dropRate": 0.04963105225917315
+			"dropRate": 0.049607233967315804
 		},
 		{
 			"itemName": "Sickle",
 			"timesDropped": 1547,
-			"dropRate": 0.039093298291721416
+			"dropRate": 0.03907453714227981
 		},
 		{
 			"itemName": "Garlic Necklace",
 			"timesDropped": 1017,
-			"dropRate": 0.025699989891842717
+			"dropRate": 0.025687656285519438
 		},
 		{
 			"itemName": "Coat",
-			"timesDropped": 791,
-			"dropRate": 0.01998888102698878
+			"timesDropped": 792,
+			"dropRate": 0.020004546487838146
 		},
 		{
 			"itemName": "Necrotic Rod",
 			"timesDropped": 424,
-			"dropRate": 0.010714646719902961
+			"dropRate": 0.0107095046854083
 		},
 		{
 			"itemName": "Bag of Apple Slices",
-			"timesDropped": 356,
-			"dropRate": 0.008996259981805317
+			"timesDropped": 357,
+			"dropRate": 0.00901720087898765
 		},
 		{
 			"itemName": "Silver Dagger",
 			"timesDropped": 215,
-			"dropRate": 0.0054331345395734355
+			"dropRate": 0.005430527140006567
 		},
 		{
 			"itemName": "Witch Hat",
 			"timesDropped": 39,
-			"dropRate": 0.0009855453350854138
+			"dropRate": 0.0009850723649314239
 		},
 		{
 			"itemName": "Stuffed Toad",
 			"timesDropped": 2,
-			"dropRate": 0.00005054078641463661
+			"dropRate": 0.00005051653153494481
 		}
 	]
 }

@@ -1,71 +1,71 @@
 {
 	"monsterName": "Blood Beast",
-	"timesKilled": 9353,
+	"timesKilled": 9418,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 9353,
+			"timesDropped": 9418,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Slime Heart",
-			"timesDropped": 1878,
-			"dropRate": 0.20079118999251577
+			"timesDropped": 1893,
+			"dropRate": 0.2009980887661924
 		},
 		{
 			"itemName": "Poisoned Fang",
-			"timesDropped": 1471,
-			"dropRate": 0.1572757404041484
+			"timesDropped": 1480,
+			"dropRate": 0.15714589084731365
 		},
 		{
 			"itemName": "Viper Star",
-			"timesDropped": 741,
-			"dropRate": 0.07922591681813322
+			"timesDropped": 743,
+			"dropRate": 0.07889148439159058
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 674,
-			"dropRate": 0.07206243985886882
+			"timesDropped": 680,
+			"dropRate": 0.07220216606498195
 		},
 		{
 			"itemName": "Poisonous Slime",
-			"timesDropped": 437,
-			"dropRate": 0.04672297658505292
+			"timesDropped": 439,
+			"dropRate": 0.04661286897430452
 		},
 		{
 			"itemName": "Glooth Steak",
-			"timesDropped": 328,
-			"dropRate": 0.03506896183042874
+			"timesDropped": 330,
+			"dropRate": 0.03503928647271183
 		},
 		{
 			"itemName": "Glooth Spear",
-			"timesDropped": 95,
-			"dropRate": 0.010157168822837593
+			"timesDropped": 97,
+			"dropRate": 0.010299426629857718
+		},
+		{
+			"itemName": "Glooth Club",
+			"timesDropped": 68,
+			"dropRate": 0.007220216606498195
 		},
 		{
 			"itemName": "Glooth Blade",
 			"timesDropped": 66,
-			"dropRate": 0.007056559392708222
-		},
-		{
-			"itemName": "Glooth Club",
-			"timesDropped": 66,
-			"dropRate": 0.007056559392708222
+			"dropRate": 0.0070078572945423655
 		},
 		{
 			"itemName": "Glooth Amulet",
 			"timesDropped": 63,
-			"dropRate": 0.006735806693039666
+			"dropRate": 0.006689318326608622
 		},
 		{
 			"itemName": "Glooth Axe",
-			"timesDropped": 61,
-			"dropRate": 0.006521971559927296
+			"timesDropped": 62,
+			"dropRate": 0.006583138670630707
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 9,
-			"dropRate": 0.0009622580990056666
+			"dropRate": 0.0009556169038012317
 		}
 	]
 }

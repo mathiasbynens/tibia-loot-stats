@@ -1,56 +1,56 @@
 {
 	"monsterName": "Skeleton",
-	"timesKilled": 9156,
+	"timesKilled": 9164,
 	"items": [
 		{
 			"itemName": "Bone",
-			"timesDropped": 4587,
-			"dropRate": 0.5009829619921363
+			"timesDropped": 4590,
+			"dropRate": 0.5008729812309035
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 4181,
-			"dropRate": 0.4566404543468764
+			"timesDropped": 4185,
+			"dropRate": 0.45667830641641205
 		},
 		{
 			"itemName": "Pelvis Bone",
 			"timesDropped": 958,
-			"dropRate": 0.10463084316295325
+			"dropRate": 0.10453950240069838
 		},
 		{
 			"itemName": "Torch",
 			"timesDropped": 913,
-			"dropRate": 0.09971603320227174
+			"dropRate": 0.099628982976866
 		},
 		{
 			"itemName": "Viking Helmet",
-			"timesDropped": 747,
-			"dropRate": 0.08158584534731324
+			"timesDropped": 750,
+			"dropRate": 0.08184199039720647
 		},
 		{
 			"itemName": "Mace",
-			"timesDropped": 465,
-			"dropRate": 0.050786369593709045
+			"timesDropped": 467,
+			"dropRate": 0.05096027935399389
 		},
 		{
 			"itemName": "Hatchet",
 			"timesDropped": 455,
-			"dropRate": 0.04969418960244648
+			"dropRate": 0.04965080750763859
 		},
 		{
 			"itemName": "Heavy Old Tome",
 			"timesDropped": 174,
-			"dropRate": 0.019003931847968544
+			"dropRate": 0.0189873417721519
 		},
 		{
 			"itemName": "Sword",
 			"timesDropped": 170,
-			"dropRate": 0.01856705985146352
+			"dropRate": 0.018550851156700132
 		},
 		{
 			"itemName": "Brass Shield",
 			"timesDropped": 89,
-			"dropRate": 0.009720401922236785
+			"dropRate": 0.009711916193801833
 		}
 	]
 }

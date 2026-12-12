@@ -1,71 +1,71 @@
 {
 	"monsterName": "Monk",
-	"timesKilled": 2367,
+	"timesKilled": 2380,
 	"items": [
 		{
 			"itemName": "Bread",
-			"timesDropped": 469,
-			"dropRate": 0.19814110688635403
+			"timesDropped": 473,
+			"dropRate": 0.19873949579831932
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 389,
-			"dropRate": 0.16434305027460921
+			"timesDropped": 392,
+			"dropRate": 0.16470588235294117
 		},
 		{
 			"itemName": "Book of Prayers",
-			"timesDropped": 140,
-			"dropRate": 0.059146599070553446
+			"timesDropped": 141,
+			"dropRate": 0.059243697478991594
 		},
 		{
 			"itemName": "Rope Belt",
 			"timesDropped": 71,
-			"dropRate": 0.02999577524292353
+			"dropRate": 0.029831932773109245
 		},
 		{
 			"itemName": "Ankh",
 			"timesDropped": 55,
-			"dropRate": 0.02323616392057457
+			"dropRate": 0.023109243697478993
 		},
 		{
 			"itemName": "Scroll",
-			"timesDropped": 51,
-			"dropRate": 0.021546261089987327
+			"timesDropped": 52,
+			"dropRate": 0.021848739495798318
 		},
 		{
 			"itemName": "Safety Pin",
 			"timesDropped": 26,
-			"dropRate": 0.010984368398817067
+			"dropRate": 0.010924369747899159
 		},
 		{
 			"itemName": "Brown Flask",
 			"timesDropped": 23,
-			"dropRate": 0.009716941275876637
+			"dropRate": 0.009663865546218488
 		},
 		{
 			"itemName": "Lamp",
 			"timesDropped": 22,
-			"dropRate": 0.009294465568229826
+			"dropRate": 0.009243697478991597
 		},
 		{
 			"itemName": "Life Crystal",
 			"timesDropped": 22,
-			"dropRate": 0.009294465568229826
+			"dropRate": 0.009243697478991597
 		},
 		{
 			"itemName": "Sandals",
 			"timesDropped": 18,
-			"dropRate": 0.0076045627376425855
+			"dropRate": 0.007563025210084034
 		},
 		{
 			"itemName": "Staff",
 			"timesDropped": 12,
-			"dropRate": 0.005069708491761723
+			"dropRate": 0.005042016806722689
 		},
 		{
 			"itemName": "Power Ring",
 			"timesDropped": 1,
-			"dropRate": 0.0004224757076468103
+			"dropRate": 0.0004201680672268908
 		}
 	]
 }

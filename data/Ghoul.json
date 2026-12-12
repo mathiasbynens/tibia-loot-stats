@@ -1,76 +1,76 @@
 {
 	"monsterName": "Ghoul",
-	"timesKilled": 11889,
+	"timesKilled": 11911,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 8266,
-			"dropRate": 0.6952645302380351
+			"timesDropped": 8283,
+			"dropRate": 0.6954076064142389
 		},
 		{
 			"itemName": "Rotten Piece of Cloth",
-			"timesDropped": 1760,
-			"dropRate": 0.14803599966355455
+			"timesDropped": 1761,
+			"dropRate": 0.1478465284191084
 		},
 		{
 			"itemName": "Worm",
-			"timesDropped": 1197,
-			"dropRate": 0.10068130204390613
+			"timesDropped": 1199,
+			"dropRate": 0.10066325245571321
 		},
 		{
 			"itemName": "Ghoul Snack",
-			"timesDropped": 593,
-			"dropRate": 0.04987803852300446
+			"timesDropped": 594,
+			"dropRate": 0.049869868189068925
 		},
 		{
 			"itemName": "Torch",
-			"timesDropped": 555,
-			"dropRate": 0.046681806712086805
+			"timesDropped": 557,
+			"dropRate": 0.046763495928133655
 		},
 		{
 			"itemName": "Heavy Old Tome",
-			"timesDropped": 267,
-			"dropRate": 0.022457734039868785
+			"timesDropped": 268,
+			"dropRate": 0.02250020989001763
 		},
 		{
 			"itemName": "Pile of Grave Earth",
 			"timesDropped": 125,
-			"dropRate": 0.010513920430650182
+			"dropRate": 0.010494500881538074
 		},
 		{
 			"itemName": "Scale Armor",
-			"timesDropped": 124,
-			"dropRate": 0.01042980906720498
+			"timesDropped": 125,
+			"dropRate": 0.010494500881538074
 		},
 		{
 			"itemName": "Viking Helmet",
 			"timesDropped": 106,
-			"dropRate": 0.008915804525191353
+			"dropRate": 0.008899336747544288
 		},
 		{
 			"itemName": "Brown Piece of Cloth",
-			"timesDropped": 103,
-			"dropRate": 0.00866347043485575
+			"timesDropped": 104,
+			"dropRate": 0.008731424733439677
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 34,
-			"dropRate": 0.002859786357136849
+			"dropRate": 0.0028545042397783564
 		},
 		{
 			"itemName": "Skull",
 			"timesDropped": 32,
-			"dropRate": 0.0026915636302464463
+			"dropRate": 0.002686592225673747
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 3,
-			"dropRate": 0.00025233409033560434
+			"dropRate": 0.00025186802115691377
 		},
 		{
 			"itemName": "Lesser Spiritualist Gem",
 			"timesDropped": 1,
-			"dropRate": 0.00008411136344520145
+			"dropRate": 0.00008395600705230459
 		}
 	]
 }
