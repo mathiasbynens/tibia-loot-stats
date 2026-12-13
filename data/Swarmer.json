@@ -1,31 +1,31 @@
 {
 	"monsterName": "Swarmer",
-	"timesKilled": 64899,
+	"timesKilled": 65003,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 64898,
-			"dropRate": 0.999984591442087
+			"timesDropped": 65002,
+			"dropRate": 0.9999846160946417
 		},
 		{
 			"itemName": "Swarmer Antenna",
-			"timesDropped": 9883,
-			"dropRate": 0.15228277785482056
+			"timesDropped": 9897,
+			"dropRate": 0.15225451133024628
 		},
 		{
 			"itemName": "Compound Eye",
-			"timesDropped": 7801,
-			"dropRate": 0.1202021602798194
+			"timesDropped": 7813,
+			"dropRate": 0.12019445256372782
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 642,
-			"dropRate": 0.009892294180187677
+			"dropRate": 0.00987646723997354
 		},
 		{
 			"itemName": "Epee",
-			"timesDropped": 278,
-			"dropRate": 0.004283579099832046
+			"timesDropped": 279,
+			"dropRate": 0.004292109594941772
 		}
 	]
 }

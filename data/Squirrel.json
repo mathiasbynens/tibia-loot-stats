@@ -1,21 +1,21 @@
 {
 	"monsterName": "Squirrel",
-	"timesKilled": 8838,
+	"timesKilled": 8840,
 	"items": [
 		{
 			"itemName": "Acorn",
 			"timesDropped": 3561,
-			"dropRate": 0.4029192124915139
+			"dropRate": 0.40282805429864255
 		},
 		{
 			"itemName": "Peanut",
 			"timesDropped": 69,
-			"dropRate": 0.007807196198234894
+			"dropRate": 0.007805429864253394
 		},
 		{
 			"itemName": "Walnut",
 			"timesDropped": 63,
-			"dropRate": 0.007128309572301426
+			"dropRate": 0.007126696832579185
 		}
 	]
 }

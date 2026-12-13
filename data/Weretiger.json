@@ -1,66 +1,66 @@
 {
 	"monsterName": "Weretiger",
-	"timesKilled": 5638,
+	"timesKilled": 5658,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 5638,
+			"timesDropped": 5658,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 5638,
+			"timesDropped": 5658,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Weretiger Tooth",
-			"timesDropped": 547,
-			"dropRate": 0.09702021993614757
+			"timesDropped": 549,
+			"dropRate": 0.09703075291622482
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 342,
-			"dropRate": 0.060659808442710184
+			"timesDropped": 344,
+			"dropRate": 0.0607988688582538
 		},
 		{
 			"itemName": "Furry Club",
 			"timesDropped": 336,
-			"dropRate": 0.0595956012770486
+			"dropRate": 0.05938494167550371
 		},
 		{
 			"itemName": "Violet Crystal Shard",
 			"timesDropped": 219,
-			"dropRate": 0.03884356154664775
+			"dropRate": 0.03870625662778367
 		},
 		{
 			"itemName": "Moonlight Crystals",
-			"timesDropped": 185,
-			"dropRate": 0.03281305427456545
+			"timesDropped": 188,
+			"dropRate": 0.03322728879462708
 		},
 		{
 			"itemName": "Knight Armor",
-			"timesDropped": 177,
-			"dropRate": 0.03139411138701667
+			"timesDropped": 178,
+			"dropRate": 0.031459879816189466
 		},
 		{
 			"itemName": "Angelic Axe",
 			"timesDropped": 92,
-			"dropRate": 0.016317843206810925
+			"dropRate": 0.016260162601626018
 		},
 		{
 			"itemName": "Blue Gem",
 			"timesDropped": 34,
-			"dropRate": 0.006030507272082299
+			"dropRate": 0.006009190526687876
 		},
 		{
 			"itemName": "Weretiger Trophy",
 			"timesDropped": 32,
-			"dropRate": 0.005675771550195104
+			"dropRate": 0.005655708731000354
 		},
 		{
 			"itemName": "Silver Moon Coin",
 			"timesDropped": 24,
-			"dropRate": 0.004256828662646328
+			"dropRate": 0.0042417815482502655
 		}
 	]
 }

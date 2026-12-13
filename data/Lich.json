@@ -1,106 +1,106 @@
 {
 	"monsterName": "Lich",
-	"timesKilled": 1867,
+	"timesKilled": 1870,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1867,
+			"timesDropped": 1870,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 367,
-			"dropRate": 0.19657204070701662
+			"timesDropped": 368,
+			"dropRate": 0.19679144385026737
 		},
 		{
 			"itemName": "Spellbook",
-			"timesDropped": 191,
-			"dropRate": 0.10230316014997322
+			"timesDropped": 192,
+			"dropRate": 0.10267379679144385
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 157,
-			"dropRate": 0.08409212640599893
+			"timesDropped": 158,
+			"dropRate": 0.08449197860962566
 		},
 		{
 			"itemName": "White Pearl",
-			"timesDropped": 118,
-			"dropRate": 0.06320299946438136
+			"timesDropped": 119,
+			"dropRate": 0.06363636363636363
 		},
 		{
 			"itemName": "Black Pearl",
 			"timesDropped": 107,
-			"dropRate": 0.05731119442956615
+			"dropRate": 0.0572192513368984
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 53,
-			"dropRate": 0.028387787895018748
+			"timesDropped": 54,
+			"dropRate": 0.028877005347593583
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 38,
-			"dropRate": 0.020353508302088912
+			"dropRate": 0.020320855614973262
 		},
 		{
 			"itemName": "Ring of Healing",
 			"timesDropped": 36,
-			"dropRate": 0.0192822710230316
+			"dropRate": 0.019251336898395723
 		},
 		{
 			"itemName": "Ancient Shield",
 			"timesDropped": 34,
-			"dropRate": 0.01821103374397429
+			"dropRate": 0.01818181818181818
 		},
 		{
 			"itemName": "Mind Stone",
 			"timesDropped": 15,
-			"dropRate": 0.008034279592929834
+			"dropRate": 0.008021390374331552
 		},
 		{
 			"itemName": "Yellow Gem",
 			"timesDropped": 14,
-			"dropRate": 0.007498660953401178
+			"dropRate": 0.0074866310160427805
 		},
 		{
 			"itemName": "Platinum Amulet",
 			"timesDropped": 12,
-			"dropRate": 0.006427423674343867
+			"dropRate": 0.006417112299465241
 		},
 		{
 			"itemName": "Castle Shield",
 			"timesDropped": 11,
-			"dropRate": 0.0058918050348152114
+			"dropRate": 0.0058823529411764705
 		},
 		{
 			"itemName": "Strange Helmet",
 			"timesDropped": 8,
-			"dropRate": 0.004284949116229245
+			"dropRate": 0.0042780748663101605
 		},
 		{
 			"itemName": "Blue Robe",
 			"timesDropped": 4,
-			"dropRate": 0.0021424745581146223
+			"dropRate": 0.0021390374331550803
 		},
 		{
 			"itemName": "Skull Staff",
 			"timesDropped": 4,
-			"dropRate": 0.0021424745581146223
+			"dropRate": 0.0021390374331550803
 		},
 		{
 			"itemName": "Lightning Boots",
 			"timesDropped": 3,
-			"dropRate": 0.0016068559185859668
+			"dropRate": 0.0016042780748663102
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 2,
-			"dropRate": 0.0010712372790573112
+			"dropRate": 0.0010695187165775401
 		},
 		{
 			"itemName": "Maxilla Maximus",
 			"timesDropped": 1,
-			"dropRate": 0.0005356186395286556
+			"dropRate": 0.0005347593582887701
 		}
 	]
 }

@@ -1,91 +1,91 @@
 {
 	"monsterName": "Drillworm",
-	"timesKilled": 76395,
+	"timesKilled": 76498,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 76395,
+			"timesDropped": 76498,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Lump of Earth",
-			"timesDropped": 11453,
-			"dropRate": 0.14991818836311277
+			"timesDropped": 11472,
+			"dropRate": 0.1499647049596068
 		},
 		{
 			"itemName": "Coal",
-			"timesDropped": 9318,
-			"dropRate": 0.12197133320243471
+			"timesDropped": 9338,
+			"dropRate": 0.12206855081178593
 		},
 		{
 			"itemName": "Brown Crystal Splinter",
-			"timesDropped": 7690,
-			"dropRate": 0.10066103802604882
+			"timesDropped": 7710,
+			"dropRate": 0.10078694867839683
 		},
 		{
 			"itemName": "Green Crystal Splinter",
-			"timesDropped": 7682,
-			"dropRate": 0.10055631913083317
+			"timesDropped": 7695,
+			"dropRate": 0.10059086512065675
 		},
 		{
 			"itemName": "Blue Crystal Splinter",
-			"timesDropped": 7595,
-			"dropRate": 0.09941750114536292
+			"timesDropped": 7606,
+			"dropRate": 0.09942743601139899
 		},
 		{
 			"itemName": "Vein of Ore",
-			"timesDropped": 5625,
-			"dropRate": 0.07363047319850775
+			"timesDropped": 5632,
+			"dropRate": 0.07362283981280557
 		},
 		{
 			"itemName": "Pulverized Ore",
-			"timesDropped": 3933,
-			"dropRate": 0.05148242686039662
+			"timesDropped": 3934,
+			"dropRate": 0.051426181076629454
 		},
 		{
 			"itemName": "Pick",
-			"timesDropped": 3848,
-			"dropRate": 0.050369788598730286
-		},
-		{
-			"itemName": "Worm",
-			"timesDropped": 3830,
-			"dropRate": 0.05013417108449506
+			"timesDropped": 3856,
+			"dropRate": 0.050406546576381085
 		},
 		{
 			"itemName": "Drill Bolt",
-			"timesDropped": 3827,
-			"dropRate": 0.05009490149878919
+			"timesDropped": 3837,
+			"dropRate": 0.05015817406991033
+		},
+		{
+			"itemName": "Worm",
+			"timesDropped": 3836,
+			"dropRate": 0.050145101832727655
 		},
 		{
 			"itemName": "Terra Amulet",
-			"timesDropped": 1950,
-			"dropRate": 0.025525230708816023
+			"timesDropped": 1951,
+			"dropRate": 0.025503934743391986
 		},
 		{
 			"itemName": "Dwarven Ring",
-			"timesDropped": 1854,
-			"dropRate": 0.024268603966228156
+			"timesDropped": 1856,
+			"dropRate": 0.024262072211038196
 		},
 		{
 			"itemName": "Iron Ore",
-			"timesDropped": 1155,
-			"dropRate": 0.01511879049676026
+			"timesDropped": 1157,
+			"dropRate": 0.01512457842035086
 		},
 		{
 			"itemName": "Clay Lump",
-			"timesDropped": 572,
-			"dropRate": 0.007487401007919367
+			"timesDropped": 574,
+			"dropRate": 0.0075034641428534075
 		},
 		{
 			"itemName": "Spiked Squelcher",
 			"timesDropped": 394,
-			"dropRate": 0.005157405589371032
+			"dropRate": 0.005150461449972548
 		},
 		{
 			"itemName": "Lesser Spiritualist Gem",
 			"timesDropped": 1,
-			"dropRate": 0.000013089861901956935
+			"dropRate": 0.000013072237182671442
 		}
 	]
 }

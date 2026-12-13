@@ -1,76 +1,76 @@
 {
 	"monsterName": "Ghoul",
-	"timesKilled": 11911,
+	"timesKilled": 11921,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 8283,
-			"dropRate": 0.6954076064142389
+			"timesDropped": 8292,
+			"dropRate": 0.695579229930375
 		},
 		{
 			"itemName": "Rotten Piece of Cloth",
-			"timesDropped": 1761,
-			"dropRate": 0.1478465284191084
+			"timesDropped": 1762,
+			"dropRate": 0.14780639208120125
 		},
 		{
 			"itemName": "Worm",
 			"timesDropped": 1199,
-			"dropRate": 0.10066325245571321
+			"dropRate": 0.10057881050247462
 		},
 		{
 			"itemName": "Ghoul Snack",
 			"timesDropped": 594,
-			"dropRate": 0.049869868189068925
+			"dropRate": 0.04982803456085899
 		},
 		{
 			"itemName": "Torch",
 			"timesDropped": 557,
-			"dropRate": 0.046763495928133655
+			"dropRate": 0.0467242680983139
 		},
 		{
 			"itemName": "Heavy Old Tome",
 			"timesDropped": 268,
-			"dropRate": 0.02250020989001763
+			"dropRate": 0.022481335458434695
 		},
 		{
 			"itemName": "Pile of Grave Earth",
 			"timesDropped": 125,
-			"dropRate": 0.010494500881538074
+			"dropRate": 0.010485697508598272
 		},
 		{
 			"itemName": "Scale Armor",
 			"timesDropped": 125,
-			"dropRate": 0.010494500881538074
+			"dropRate": 0.010485697508598272
 		},
 		{
 			"itemName": "Viking Helmet",
 			"timesDropped": 106,
-			"dropRate": 0.008899336747544288
+			"dropRate": 0.008891871487291335
 		},
 		{
 			"itemName": "Brown Piece of Cloth",
 			"timesDropped": 104,
-			"dropRate": 0.008731424733439677
+			"dropRate": 0.008724100327153763
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 34,
-			"dropRate": 0.0028545042397783564
+			"dropRate": 0.00285210972233873
 		},
 		{
 			"itemName": "Skull",
 			"timesDropped": 32,
-			"dropRate": 0.002686592225673747
+			"dropRate": 0.0026843385622011577
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 3,
-			"dropRate": 0.00025186802115691377
+			"dropRate": 0.0002516567402063585
 		},
 		{
 			"itemName": "Lesser Spiritualist Gem",
 			"timesDropped": 1,
-			"dropRate": 0.00008395600705230459
+			"dropRate": 0.00008388558006878618
 		}
 	]
 }

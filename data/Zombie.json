@@ -1,66 +1,66 @@
 {
 	"monsterName": "Zombie",
-	"timesKilled": 5594,
+	"timesKilled": 5704,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 4590,
-			"dropRate": 0.8205219878441187
+			"timesDropped": 4686,
+			"dropRate": 0.8215287517531557
 		},
 		{
 			"itemName": "Brass Helmet",
-			"timesDropped": 571,
-			"dropRate": 0.10207365033964963
+			"timesDropped": 581,
+			"dropRate": 0.10185834502103787
 		},
 		{
 			"itemName": "Half-Eaten Brain",
-			"timesDropped": 552,
-			"dropRate": 0.0986771540936718
+			"timesDropped": 565,
+			"dropRate": 0.09905329593267882
 		},
 		{
 			"itemName": "Mace",
-			"timesDropped": 429,
-			"dropRate": 0.07668930997497318
+			"timesDropped": 436,
+			"dropRate": 0.07643758765778401
 		},
 		{
 			"itemName": "Battle Hammer",
-			"timesDropped": 374,
-			"dropRate": 0.06685734715766893
+			"timesDropped": 383,
+			"dropRate": 0.06714586255259467
 		},
 		{
 			"itemName": "Heavily Rusted Armor",
-			"timesDropped": 334,
-			"dropRate": 0.05970682874508402
+			"timesDropped": 342,
+			"dropRate": 0.05995792426367461
 		},
 		{
 			"itemName": "Steel Helmet",
-			"timesDropped": 277,
-			"dropRate": 0.049517340007150516
+			"timesDropped": 281,
+			"dropRate": 0.04926367461430575
 		},
 		{
 			"itemName": "Halberd",
-			"timesDropped": 221,
-			"dropRate": 0.03950661422953164
+			"timesDropped": 227,
+			"dropRate": 0.03979663394109397
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 53,
-			"dropRate": 0.00947443689667501
+			"dropRate": 0.00929172510518934
 		},
 		{
 			"itemName": "Stone Skin Amulet",
-			"timesDropped": 42,
-			"dropRate": 0.007508044333214158
+			"timesDropped": 43,
+			"dropRate": 0.007538569424964937
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 39,
-			"dropRate": 0.006971755452270289
+			"timesDropped": 41,
+			"dropRate": 0.007187938288920056
 		},
 		{
 			"itemName": "Simple Dress",
-			"timesDropped": 26,
-			"dropRate": 0.004647836968180193
+			"timesDropped": 28,
+			"dropRate": 0.004908835904628331
 		}
 	]
 }
