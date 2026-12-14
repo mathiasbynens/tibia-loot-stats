@@ -1,21 +1,21 @@
 {
 	"monsterName": "Sandcrawler",
-	"timesKilled": 68346,
+	"timesKilled": 68396,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 23757,
-			"dropRate": 0.34759898165218156
+			"timesDropped": 23774,
+			"dropRate": 0.34759342651617053
 		},
 		{
 			"itemName": "Sandcrawler Shell",
 			"timesDropped": 1355,
-			"dropRate": 0.019825593304655723
+			"dropRate": 0.019811100064331247
 		},
 		{
 			"itemName": "Soul Prism",
 			"timesDropped": 1,
-			"dropRate": 0.000014631434173177655
+			"dropRate": 0.000014620738054857009
 		}
 	]
 }

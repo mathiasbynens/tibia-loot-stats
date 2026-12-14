@@ -1,41 +1,41 @@
 {
 	"monsterName": "Undead Mine Worker",
-	"timesKilled": 197,
+	"timesKilled": 205,
 	"items": [
 		{
 			"itemName": "Bone",
-			"timesDropped": 99,
-			"dropRate": 0.5025380710659898
+			"timesDropped": 104,
+			"dropRate": 0.5073170731707317
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 85,
-			"dropRate": 0.43147208121827413
+			"timesDropped": 89,
+			"dropRate": 0.43414634146341463
 		},
 		{
 			"itemName": "Mace",
-			"timesDropped": 48,
-			"dropRate": 0.2436548223350254
+			"timesDropped": 50,
+			"dropRate": 0.24390243902439024
 		},
 		{
 			"itemName": "White Mushroom",
 			"timesDropped": 26,
-			"dropRate": 0.1319796954314721
+			"dropRate": 0.12682926829268293
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 8,
-			"dropRate": 0.04060913705583756
+			"dropRate": 0.03902439024390244
 		},
 		{
 			"itemName": "Brown Mushroom",
-			"timesDropped": 4,
-			"dropRate": 0.02030456852791878
+			"timesDropped": 5,
+			"dropRate": 0.024390243902439025
 		},
 		{
 			"itemName": "Sword",
 			"timesDropped": 3,
-			"dropRate": 0.015228426395939087
+			"dropRate": 0.014634146341463415
 		}
 	]
 }

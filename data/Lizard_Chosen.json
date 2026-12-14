@@ -1,86 +1,86 @@
 {
 	"monsterName": "Lizard Chosen",
-	"timesKilled": 5735,
+	"timesKilled": 5750,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 5612,
-			"dropRate": 0.9785527462946818
+			"timesDropped": 5626,
+			"dropRate": 0.9784347826086957
 		},
 		{
 			"itemName": "Spiked Iron Ball",
-			"timesDropped": 549,
-			"dropRate": 0.09572798605056669
+			"timesDropped": 552,
+			"dropRate": 0.096
 		},
 		{
 			"itemName": "Great Health Potion",
-			"timesDropped": 390,
-			"dropRate": 0.06800348735832606
+			"timesDropped": 392,
+			"dropRate": 0.06817391304347827
 		},
 		{
 			"itemName": "Cursed Shoulder Spikes",
 			"timesDropped": 374,
-			"dropRate": 0.06521360069747166
+			"dropRate": 0.06504347826086956
 		},
 		{
 			"itemName": "Scale of Corruption",
 			"timesDropped": 182,
-			"dropRate": 0.03173496076721883
+			"dropRate": 0.03165217391304348
 		},
 		{
 			"itemName": "Platinum Coin",
 			"timesDropped": 170,
-			"dropRate": 0.02964254577157803
+			"dropRate": 0.029565217391304348
 		},
 		{
 			"itemName": "Small Diamond",
-			"timesDropped": 159,
-			"dropRate": 0.027724498692240626
+			"timesDropped": 160,
+			"dropRate": 0.02782608695652174
 		},
 		{
 			"itemName": "Corrupted Flag",
-			"timesDropped": 152,
-			"dropRate": 0.026503923278116827
+			"timesDropped": 155,
+			"dropRate": 0.026956521739130435
 		},
 		{
 			"itemName": "Lizard Leather",
-			"timesDropped": 110,
-			"dropRate": 0.01918047079337402
+			"timesDropped": 111,
+			"dropRate": 0.019304347826086955
 		},
 		{
 			"itemName": "Tower Shield",
 			"timesDropped": 58,
-			"dropRate": 0.01011333914559721
+			"dropRate": 0.01008695652173913
 		},
 		{
 			"itemName": "Zaoan Shoes",
 			"timesDropped": 57,
-			"dropRate": 0.00993897122929381
+			"dropRate": 0.00991304347826087
 		},
 		{
 			"itemName": "Lizard Scale",
 			"timesDropped": 52,
-			"dropRate": 0.009067131647776809
+			"dropRate": 0.009043478260869564
 		},
 		{
 			"itemName": "Zaoan Armor",
-			"timesDropped": 49,
-			"dropRate": 0.008544027898866609
+			"timesDropped": 50,
+			"dropRate": 0.008695652173913044
 		},
 		{
 			"itemName": "Zaoan Legs",
 			"timesDropped": 45,
-			"dropRate": 0.007846556233653008
+			"dropRate": 0.00782608695652174
 		},
 		{
 			"itemName": "Collar of Orange Plasma",
 			"timesDropped": 32,
-			"dropRate": 0.005579773321708806
+			"dropRate": 0.005565217391304348
 		},
 		{
 			"itemName": "Zaoan Helmet",
 			"timesDropped": 2,
-			"dropRate": 0.0003487358326068004
+			"dropRate": 0.00034782608695652176
 		}
 	]
 }
