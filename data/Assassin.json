@@ -1,71 +1,71 @@
 {
 	"monsterName": "Assassin",
-	"timesKilled": 26685,
+	"timesKilled": 26735,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 22167,
-			"dropRate": 0.8306913996627319
+			"timesDropped": 22209,
+			"dropRate": 0.8307088086777632
 		},
 		{
 			"itemName": "Torch",
-			"timesDropped": 8029,
-			"dropRate": 0.30088064455686714
+			"timesDropped": 8047,
+			"dropRate": 0.30099121002431267
 		},
 		{
 			"itemName": "Knife",
-			"timesDropped": 2624,
-			"dropRate": 0.09833239647742177
+			"timesDropped": 2630,
+			"dropRate": 0.09837291939405274
 		},
 		{
 			"itemName": "Throwing Star",
-			"timesDropped": 1902,
-			"dropRate": 0.0712759977515458
+			"timesDropped": 1906,
+			"dropRate": 0.0712923134467926
 		},
 		{
 			"itemName": "Viper Star",
-			"timesDropped": 1097,
-			"dropRate": 0.04110923739928799
+			"timesDropped": 1100,
+			"dropRate": 0.041144567046942214
 		},
 		{
 			"itemName": "Combat Knife",
 			"timesDropped": 1067,
-			"dropRate": 0.03998501030541503
+			"dropRate": 0.03991023003553394
 		},
 		{
 			"itemName": "Steel Helmet",
-			"timesDropped": 799,
-			"dropRate": 0.02994191493348323
+			"timesDropped": 800,
+			"dropRate": 0.029923321488685244
 		},
 		{
 			"itemName": "Plate Shield",
 			"timesDropped": 508,
-			"dropRate": 0.019036912122915497
+			"dropRate": 0.01900130914531513
 		},
 		{
 			"itemName": "Battle Shield",
 			"timesDropped": 432,
-			"dropRate": 0.016188870151770656
+			"dropRate": 0.01615859360389003
 		},
 		{
 			"itemName": "Steel Shield",
-			"timesDropped": 252,
-			"dropRate": 0.009443507588532884
+			"timesDropped": 253,
+			"dropRate": 0.009463250420796708
 		},
 		{
 			"itemName": "Leopard Armor",
 			"timesDropped": 124,
-			"dropRate": 0.004646805321341578
+			"dropRate": 0.004638114830746213
 		},
 		{
 			"itemName": "Horseman Helmet",
 			"timesDropped": 59,
-			"dropRate": 0.0022109799512834926
+			"dropRate": 0.002206844959790537
 		},
 		{
 			"itemName": "Small Diamond",
 			"timesDropped": 56,
-			"dropRate": 0.0020985572418961962
+			"dropRate": 0.002094632504207967
 		}
 	]
 }

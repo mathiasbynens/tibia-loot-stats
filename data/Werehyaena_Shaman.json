@@ -1,91 +1,91 @@
 {
 	"monsterName": "Werehyaena Shaman",
-	"timesKilled": 5174,
+	"timesKilled": 5215,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 5174,
+			"timesDropped": 5215,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 1050,
-			"dropRate": 0.2029377657518361
+			"timesDropped": 1056,
+			"dropRate": 0.2024928092042186
 		},
 		{
 			"itemName": "Werehyaena Nose",
-			"timesDropped": 753,
-			"dropRate": 0.1455353691534596
+			"timesDropped": 759,
+			"dropRate": 0.14554170661553212
 		},
 		{
 			"itemName": "Green Crystal Splinter",
-			"timesDropped": 532,
-			"dropRate": 0.10282180131426362
+			"timesDropped": 537,
+			"dropRate": 0.10297219558964525
 		},
 		{
 			"itemName": "Small Amethyst",
-			"timesDropped": 516,
-			"dropRate": 0.09972941631233088
+			"timesDropped": 518,
+			"dropRate": 0.09932885906040269
 		},
 		{
 			"itemName": "Hailstorm Rod",
-			"timesDropped": 374,
-			"dropRate": 0.07228449942017781
-		},
-		{
-			"itemName": "Doublet",
-			"timesDropped": 262,
-			"dropRate": 0.050637804406648626
+			"timesDropped": 377,
+			"dropRate": 0.07229146692233941
 		},
 		{
 			"itemName": "Wand of Starstorm",
-			"timesDropped": 261,
-			"dropRate": 0.05044453034402783
+			"timesDropped": 267,
+			"dropRate": 0.051198465963566635
+		},
+		{
+			"itemName": "Doublet",
+			"timesDropped": 263,
+			"dropRate": 0.05043144774688399
 		},
 		{
 			"itemName": "Small Enchanted Emerald",
-			"timesDropped": 246,
-			"dropRate": 0.047545419404715884
+			"timesDropped": 248,
+			"dropRate": 0.047555129434324064
 		},
 		{
 			"itemName": "Brown Crystal Splinter",
-			"timesDropped": 237,
-			"dropRate": 0.04580595284112872
+			"timesDropped": 239,
+			"dropRate": 0.04582933844678811
 		},
 		{
 			"itemName": "Sword Ring",
 			"timesDropped": 221,
-			"dropRate": 0.04271356783919598
+			"dropRate": 0.0423777564717162
 		},
 		{
 			"itemName": "Wand of Voodoo",
 			"timesDropped": 191,
-			"dropRate": 0.03691534596057209
+			"dropRate": 0.03662511984659636
 		},
 		{
 			"itemName": "Protection Amulet",
-			"timesDropped": 161,
-			"dropRate": 0.0311171240819482
+			"timesDropped": 163,
+			"dropRate": 0.031255992329817836
 		},
 		{
 			"itemName": "Black Shield",
-			"timesDropped": 137,
-			"dropRate": 0.026478546579049092
+			"timesDropped": 138,
+			"dropRate": 0.026462128475551294
 		},
 		{
 			"itemName": "Moonlight Crystals",
 			"timesDropped": 67,
-			"dropRate": 0.012949362195593351
+			"dropRate": 0.012847555129434324
 		},
 		{
 			"itemName": "Werehyaena Talisman",
-			"timesDropped": 32,
-			"dropRate": 0.006184770003865481
+			"timesDropped": 33,
+			"dropRate": 0.0063279002876318316
 		},
 		{
 			"itemName": "Werehyaena Trophy",
 			"timesDropped": 8,
-			"dropRate": 0.0015461925009663702
+			"dropRate": 0.0015340364333652923
 		}
 	]
 }

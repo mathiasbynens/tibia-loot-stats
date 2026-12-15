@@ -1,71 +1,71 @@
 {
 	"monsterName": "Honey Elemental",
-	"timesKilled": 2232,
+	"timesKilled": 2241,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 2232,
+			"timesDropped": 2241,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1880,
-			"dropRate": 0.8422939068100358
+			"timesDropped": 1889,
+			"dropRate": 0.8429272646140116
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 122,
-			"dropRate": 0.05465949820788531
+			"dropRate": 0.054439982150825524
 		},
 		{
 			"itemName": "Small Diamond",
 			"timesDropped": 74,
-			"dropRate": 0.033154121863799284
+			"dropRate": 0.03302097278000892
 		},
 		{
 			"itemName": "Honeycomb",
 			"timesDropped": 73,
-			"dropRate": 0.03270609318996416
+			"dropRate": 0.03257474341811691
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 65,
-			"dropRate": 0.029121863799283155
+			"dropRate": 0.02900490852298081
 		},
 		{
 			"itemName": "Might Ring",
-			"timesDropped": 54,
-			"dropRate": 0.024193548387096774
+			"timesDropped": 55,
+			"dropRate": 0.024542614904060688
 		},
 		{
 			"itemName": "Beijinho",
 			"timesDropped": 38,
-			"dropRate": 0.017025089605734768
+			"dropRate": 0.016956715751896476
 		},
 		{
 			"itemName": "Magma Boots",
 			"timesDropped": 21,
-			"dropRate": 0.009408602150537635
+			"dropRate": 0.009370816599732263
 		},
 		{
 			"itemName": "Magma Legs",
 			"timesDropped": 21,
-			"dropRate": 0.009408602150537635
+			"dropRate": 0.009370816599732263
 		},
 		{
 			"itemName": "Terra Amulet",
 			"timesDropped": 10,
-			"dropRate": 0.004480286738351254
+			"dropRate": 0.004462293618920125
 		},
 		{
 			"itemName": "Dark Chocolate Coin",
 			"timesDropped": 9,
-			"dropRate": 0.004032258064516129
+			"dropRate": 0.004016064257028112
 		},
 		{
 			"itemName": "Fire Sword",
 			"timesDropped": 8,
-			"dropRate": 0.0035842293906810036
+			"dropRate": 0.0035698348951361
 		}
 	]
 }

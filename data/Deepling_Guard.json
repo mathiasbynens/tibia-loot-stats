@@ -1,81 +1,81 @@
 {
 	"monsterName": "Deepling Guard",
-	"timesKilled": 60017,
+	"timesKilled": 60030,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 60017,
+			"timesDropped": 60030,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 42124,
-			"dropRate": 0.7018678041221654
+			"timesDropped": 42135,
+			"dropRate": 0.7018990504747626
 		},
 		{
 			"itemName": "Great Health Potion",
 			"timesDropped": 9053,
-			"dropRate": 0.15084059516470333
+			"dropRate": 0.150807929368649
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 9027,
-			"dropRate": 0.15040738457437058
+			"timesDropped": 9030,
+			"dropRate": 0.1504247876061969
 		},
 		{
 			"itemName": "Deepling Breaktime Snack",
-			"timesDropped": 9000,
-			"dropRate": 0.14995751203825583
+			"timesDropped": 9002,
+			"dropRate": 0.14995835415625522
 		},
 		{
 			"itemName": "Deepling Guard Belt Buckle",
-			"timesDropped": 7199,
-			"dropRate": 0.11994934768482263
+			"timesDropped": 7200,
+			"dropRate": 0.1199400299850075
 		},
 		{
 			"itemName": "Eye of a Deepling",
 			"timesDropped": 5924,
-			"dropRate": 0.0987053668127364
+			"dropRate": 0.0986839913376645
 		},
 		{
 			"itemName": "Deepling Claw",
-			"timesDropped": 5354,
-			"dropRate": 0.08920805771698019
+			"timesDropped": 5356,
+			"dropRate": 0.08922205563884725
 		},
 		{
 			"itemName": "Small Sapphire",
-			"timesDropped": 1732,
-			"dropRate": 0.028858490094473232
+			"timesDropped": 1734,
+			"dropRate": 0.028885557221389305
 		},
 		{
 			"itemName": "Heavy Trident",
-			"timesDropped": 900,
-			"dropRate": 0.014995751203825583
+			"timesDropped": 901,
+			"dropRate": 0.015009162085623855
 		},
 		{
 			"itemName": "Guardian Axe",
 			"timesDropped": 520,
-			"dropRate": 0.008664211806654781
+			"dropRate": 0.008662335498917208
 		},
 		{
 			"itemName": "Deepling Squelcher",
 			"timesDropped": 434,
-			"dropRate": 0.0072312844694003365
+			"dropRate": 0.007229718474096285
 		},
 		{
 			"itemName": "Ornate Crossbow",
 			"timesDropped": 246,
-			"dropRate": 0.004098838662378992
+			"dropRate": 0.004097951024487756
 		},
 		{
 			"itemName": "Deepling Backpack",
 			"timesDropped": 187,
-			"dropRate": 0.0031157838612393155
+			"dropRate": 0.003115109112110611
 		},
 		{
 			"itemName": "Foxtail",
 			"timesDropped": 11,
-			"dropRate": 0.00018328140360231269
+			"dropRate": 0.0001832417124770948
 		}
 	]
 }

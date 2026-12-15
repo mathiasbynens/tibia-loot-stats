@@ -1,91 +1,91 @@
 {
 	"monsterName": "Wereboar",
-	"timesKilled": 9572,
+	"timesKilled": 9634,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 9572,
+			"timesDropped": 9634,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 7616,
-			"dropRate": 0.795653990806519
+			"timesDropped": 7669,
+			"dropRate": 0.7960348764791364
 		},
 		{
 			"itemName": "Wereboar Tusks",
-			"timesDropped": 1429,
-			"dropRate": 0.14928959465106562
+			"timesDropped": 1444,
+			"dropRate": 0.14988582105044634
 		},
 		{
 			"itemName": "Wereboar Hooves",
-			"timesDropped": 1401,
-			"dropRate": 0.1463643961554534
+			"timesDropped": 1408,
+			"dropRate": 0.14614905542869006
 		},
 		{
 			"itemName": "Brown Mushroom",
-			"timesDropped": 670,
-			"dropRate": 0.06999582114500627
+			"timesDropped": 674,
+			"dropRate": 0.06996055636288147
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 444,
-			"dropRate": 0.04638529043042206
+			"timesDropped": 445,
+			"dropRate": 0.04619057504670957
 		},
 		{
 			"itemName": "Moonlight Crystals",
-			"timesDropped": 233,
-			"dropRate": 0.024341830338487254
+			"timesDropped": 235,
+			"dropRate": 0.024392775586464605
 		},
 		{
 			"itemName": "Ultimate Health Potion",
 			"timesDropped": 178,
-			"dropRate": 0.018595904722106142
+			"dropRate": 0.01847623001868383
 		},
 		{
 			"itemName": "Wereboar Loincloth",
-			"timesDropped": 152,
-			"dropRate": 0.015879648976180525
+			"timesDropped": 153,
+			"dropRate": 0.01588125389246419
 		},
 		{
 			"itemName": "Small Enchanted Ruby",
 			"timesDropped": 140,
-			"dropRate": 0.014625992478061012
+			"dropRate": 0.014531866306829977
 		},
 		{
 			"itemName": "Berserk Potion",
 			"timesDropped": 95,
-			"dropRate": 0.00992478061011283
+			"dropRate": 0.009860909279634627
 		},
 		{
 			"itemName": "Werewolf Amulet",
-			"timesDropped": 75,
-			"dropRate": 0.00783535311324697
+			"timesDropped": 77,
+			"dropRate": 0.007992526468756488
+		},
+		{
+			"itemName": "Furry Club",
+			"timesDropped": 63,
+			"dropRate": 0.00653933983807349
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 63,
-			"dropRate": 0.006581696615127455
-		},
-		{
-			"itemName": "Furry Club",
-			"timesDropped": 62,
-			"dropRate": 0.006477225240284162
+			"dropRate": 0.00653933983807349
 		},
 		{
 			"itemName": "Fur Armor",
-			"timesDropped": 37,
-			"dropRate": 0.003865440869201839
+			"timesDropped": 38,
+			"dropRate": 0.003944363711853851
 		},
 		{
 			"itemName": "Wereboar Trophy",
 			"timesDropped": 23,
-			"dropRate": 0.0024028416213957376
+			"dropRate": 0.0023873780361220675
 		},
 		{
 			"itemName": "Dreaded Cleaver",
 			"timesDropped": 9,
-			"dropRate": 0.0009402423735896364
+			"dropRate": 0.0009341914054390699
 		}
 	]
 }

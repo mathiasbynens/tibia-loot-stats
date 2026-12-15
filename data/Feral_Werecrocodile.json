@@ -1,71 +1,71 @@
 {
 	"monsterName": "Feral Werecrocodile",
-	"timesKilled": 1399,
+	"timesKilled": 1437,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1399,
+			"timesDropped": 1437,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1399,
+			"timesDropped": 1437,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Werecrocodile Tongue",
-			"timesDropped": 136,
-			"dropRate": 0.09721229449606862
+			"timesDropped": 140,
+			"dropRate": 0.09742519137091162
 		},
 		{
 			"itemName": "War Hammer",
-			"timesDropped": 76,
-			"dropRate": 0.054324517512508934
+			"timesDropped": 81,
+			"dropRate": 0.05636743215031315
 		},
 		{
 			"itemName": "Moonlight Crystals",
-			"timesDropped": 65,
-			"dropRate": 0.04646175839885633
+			"timesDropped": 72,
+			"dropRate": 0.05010438413361169
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 63,
-			"dropRate": 0.04503216583273767
+			"timesDropped": 67,
+			"dropRate": 0.04662491301322199
 		},
 		{
 			"itemName": "Violet Gem",
 			"timesDropped": 27,
-			"dropRate": 0.01929949964260186
+			"dropRate": 0.018789144050104383
 		},
 		{
 			"itemName": "Golden Sun Coin",
-			"timesDropped": 22,
-			"dropRate": 0.015725518227305217
+			"timesDropped": 24,
+			"dropRate": 0.016701461377870562
 		},
 		{
 			"itemName": "Ring of Orange Plasma",
-			"timesDropped": 19,
-			"dropRate": 0.013581129378127233
+			"timesDropped": 20,
+			"dropRate": 0.013917884481558803
+		},
+		{
+			"itemName": "Sun Brooch",
+			"timesDropped": 18,
+			"dropRate": 0.012526096033402923
 		},
 		{
 			"itemName": "Terra Mantle",
 			"timesDropped": 17,
-			"dropRate": 0.012151536812008578
-		},
-		{
-			"itemName": "Sun Brooch",
-			"timesDropped": 15,
-			"dropRate": 0.010721944245889922
+			"dropRate": 0.011830201809324982
 		},
 		{
 			"itemName": "Ornate Crossbow",
 			"timesDropped": 11,
-			"dropRate": 0.007862759113652609
+			"dropRate": 0.007654836464857342
 		},
 		{
 			"itemName": "Swamplair Armor",
 			"timesDropped": 4,
-			"dropRate": 0.0028591851322373124
+			"dropRate": 0.0027835768963117608
 		}
 	]
 }

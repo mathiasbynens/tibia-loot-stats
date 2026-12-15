@@ -1,41 +1,41 @@
 {
 	"monsterName": "Noble Lion",
-	"timesKilled": 4046,
+	"timesKilled": 4058,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 4046,
+			"timesDropped": 4058,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 1036,
-			"dropRate": 0.2560553633217993
+			"timesDropped": 1039,
+			"dropRate": 0.25603745687530804
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 973,
-			"dropRate": 0.24048442906574394
+			"timesDropped": 976,
+			"dropRate": 0.2405125677673731
 		},
 		{
 			"itemName": "Lion's Mane",
-			"timesDropped": 815,
-			"dropRate": 0.20143351458230352
+			"timesDropped": 817,
+			"dropRate": 0.20133070478068013
 		},
 		{
 			"itemName": "Meat (Anniversary Calendar Bonus)",
 			"timesDropped": 4,
-			"dropRate": 0.0009886307464162135
+			"dropRate": 0.0009857072449482504
 		},
 		{
 			"itemName": "Ham (Anniversary Calendar Bonus)",
 			"timesDropped": 3,
-			"dropRate": 0.0007414730598121602
+			"dropRate": 0.0007392804337111878
 		},
 		{
 			"itemName": "Lion's Mane (Anniversary Calendar Bonus)",
 			"timesDropped": 1,
-			"dropRate": 0.00024715768660405336
+			"dropRate": 0.0002464268112370626
 		}
 	]
 }

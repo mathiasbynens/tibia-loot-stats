@@ -1,86 +1,86 @@
 {
 	"monsterName": "Renegade Knight",
-	"timesKilled": 21384,
+	"timesKilled": 21500,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 21382,
-			"dropRate": 0.9999064721286943
+			"timesDropped": 21498,
+			"dropRate": 0.999906976744186
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 5394,
-			"dropRate": 0.25224466891133557
+			"timesDropped": 5424,
+			"dropRate": 0.25227906976744185
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 1987,
-			"dropRate": 0.09291994014216236
+			"timesDropped": 1996,
+			"dropRate": 0.09283720930232559
 		},
 		{
 			"itemName": "Great Health Potion",
-			"timesDropped": 1503,
-			"dropRate": 0.07028619528619529
+			"timesDropped": 1508,
+			"dropRate": 0.07013953488372093
 		},
 		{
 			"itemName": "Scroll of Heroic Deeds",
-			"timesDropped": 1293,
-			"dropRate": 0.060465768799102135
+			"timesDropped": 1296,
+			"dropRate": 0.06027906976744186
 		},
 		{
 			"itemName": "Two Handed Sword",
-			"timesDropped": 1093,
-			"dropRate": 0.05111298166853723
+			"timesDropped": 1100,
+			"dropRate": 0.05116279069767442
 		},
 		{
 			"itemName": "Small Ruby",
-			"timesDropped": 791,
-			"dropRate": 0.03699027310138421
+			"timesDropped": 795,
+			"dropRate": 0.03697674418604651
 		},
 		{
 			"itemName": "Red Piece of Cloth",
-			"timesDropped": 380,
-			"dropRate": 0.017770295548073325
+			"timesDropped": 381,
+			"dropRate": 0.01772093023255814
 		},
 		{
 			"itemName": "Small Notebook",
-			"timesDropped": 337,
-			"dropRate": 0.01575944631500187
+			"timesDropped": 338,
+			"dropRate": 0.01572093023255814
 		},
 		{
 			"itemName": "War Hammer",
-			"timesDropped": 213,
-			"dropRate": 0.009960718294051627
+			"timesDropped": 215,
+			"dropRate": 0.01
 		},
 		{
 			"itemName": "Crown Armor",
 			"timesDropped": 141,
-			"dropRate": 0.006593714927048261
+			"dropRate": 0.006558139534883721
 		},
 		{
 			"itemName": "Crown Legs",
 			"timesDropped": 126,
-			"dropRate": 0.005892255892255892
+			"dropRate": 0.00586046511627907
 		},
 		{
 			"itemName": "Crown Helmet",
-			"timesDropped": 121,
-			"dropRate": 0.00565843621399177
+			"timesDropped": 122,
+			"dropRate": 0.005674418604651163
 		},
 		{
 			"itemName": "Fire Sword",
 			"timesDropped": 114,
-			"dropRate": 0.005331088664421998
+			"dropRate": 0.005302325581395349
 		},
 		{
 			"itemName": "Crown Shield",
 			"timesDropped": 42,
-			"dropRate": 0.001964085297418631
+			"dropRate": 0.0019534883720930232
 		},
 		{
 			"itemName": "Piggy Bank",
 			"timesDropped": 24,
-			"dropRate": 0.001122334455667789
+			"dropRate": 0.0011162790697674418
 		}
 	]
 }

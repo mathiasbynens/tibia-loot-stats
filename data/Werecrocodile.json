@@ -1,71 +1,71 @@
 {
 	"monsterName": "Werecrocodile",
-	"timesKilled": 3270,
+	"timesKilled": 3301,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 3270,
+			"timesDropped": 3301,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 3270,
+			"timesDropped": 3301,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Werecrocodile Tongue",
-			"timesDropped": 371,
-			"dropRate": 0.11345565749235474
+			"timesDropped": 376,
+			"dropRate": 0.11390487730990609
 		},
 		{
 			"itemName": "Serpent Sword",
-			"timesDropped": 237,
-			"dropRate": 0.07247706422018349
+			"timesDropped": 239,
+			"dropRate": 0.07240230233262648
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 197,
-			"dropRate": 0.06024464831804281
+			"timesDropped": 199,
+			"dropRate": 0.06028476219327476
+		},
+		{
+			"itemName": "Moonlight Crystals",
+			"timesDropped": 164,
+			"dropRate": 0.049681914571342016
 		},
 		{
 			"itemName": "Crocodile Boots",
 			"timesDropped": 161,
-			"dropRate": 0.049235474006116206
-		},
-		{
-			"itemName": "Moonlight Crystals",
-			"timesDropped": 161,
-			"dropRate": 0.049235474006116206
+			"dropRate": 0.04877309906089064
 		},
 		{
 			"itemName": "Red Gem",
-			"timesDropped": 159,
-			"dropRate": 0.04862385321100918
+			"timesDropped": 160,
+			"dropRate": 0.04847016055740685
 		},
 		{
 			"itemName": "Green Crystal Shard",
-			"timesDropped": 107,
-			"dropRate": 0.0327217125382263
+			"timesDropped": 108,
+			"dropRate": 0.032717358376249624
 		},
 		{
 			"itemName": "Glorious Axe",
 			"timesDropped": 105,
-			"dropRate": 0.03211009174311927
+			"dropRate": 0.03180854286579824
 		},
 		{
 			"itemName": "Golden Sun Coin",
 			"timesDropped": 26,
-			"dropRate": 0.007951070336391437
+			"dropRate": 0.007876401090578612
 		},
 		{
 			"itemName": "Bonebreaker",
 			"timesDropped": 24,
-			"dropRate": 0.007339449541284404
+			"dropRate": 0.007270524083611027
 		},
 		{
 			"itemName": "Werecrocodile Trophy",
 			"timesDropped": 13,
-			"dropRate": 0.003975535168195718
+			"dropRate": 0.003938200545289306
 		}
 	]
 }

@@ -1,26 +1,26 @@
 {
 	"monsterName": "Terramite",
-	"timesKilled": 228861,
+	"timesKilled": 228866,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 223144,
-			"dropRate": 0.9750197718265672
+			"timesDropped": 223148,
+			"dropRate": 0.9750159481967614
 		},
 		{
 			"itemName": "Terramite Legs",
 			"timesDropped": 34252,
-			"dropRate": 0.14966289581885947
+			"dropRate": 0.14965962615679043
 		},
 		{
 			"itemName": "Terramite Shell",
-			"timesDropped": 17059,
-			"dropRate": 0.07453869379230188
+			"timesDropped": 17061,
+			"dropRate": 0.0745458040949726
 		},
 		{
 			"itemName": "Terramite Eggs",
 			"timesDropped": 11404,
-			"dropRate": 0.049829372413823236
+			"dropRate": 0.04982828379925371
 		}
 	]
 }

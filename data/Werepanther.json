@@ -1,76 +1,76 @@
 {
 	"monsterName": "Werepanther",
-	"timesKilled": 5530,
+	"timesKilled": 5576,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 5530,
+			"timesDropped": 5576,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 5530,
+			"timesDropped": 5576,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Werepanther Claw",
-			"timesDropped": 811,
-			"dropRate": 0.14665461121157325
+			"timesDropped": 819,
+			"dropRate": 0.14687948350071736
 		},
 		{
 			"itemName": "Golden Sickle",
-			"timesDropped": 299,
-			"dropRate": 0.05406871609403255
+			"timesDropped": 307,
+			"dropRate": 0.055057388809182206
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 295,
-			"dropRate": 0.05334538878842676
+			"timesDropped": 301,
+			"dropRate": 0.05398134863701578
 		},
 		{
 			"itemName": "Small Ruby",
-			"timesDropped": 219,
-			"dropRate": 0.03960216998191682
+			"timesDropped": 221,
+			"dropRate": 0.039634146341463415
 		},
 		{
 			"itemName": "Moonlight Crystals",
-			"timesDropped": 204,
-			"dropRate": 0.03688969258589512
+			"timesDropped": 208,
+			"dropRate": 0.03730272596843615
 		},
 		{
 			"itemName": "Red Gem",
-			"timesDropped": 109,
-			"dropRate": 0.019710669077757686
+			"timesDropped": 110,
+			"dropRate": 0.019727403156384504
 		},
 		{
 			"itemName": "Magma Monocle",
-			"timesDropped": 72,
-			"dropRate": 0.013019891500904159
+			"timesDropped": 74,
+			"dropRate": 0.01327116212338594
 		},
 		{
 			"itemName": "Ripper Lance",
-			"timesDropped": 50,
-			"dropRate": 0.009041591320072333
+			"timesDropped": 51,
+			"dropRate": 0.009146341463414634
 		},
 		{
 			"itemName": "Fur Armor",
 			"timesDropped": 46,
-			"dropRate": 0.008318264014466547
+			"dropRate": 0.00824964131994261
 		},
 		{
 			"itemName": "Gemmed Figurine",
-			"timesDropped": 43,
-			"dropRate": 0.007775768535262206
+			"timesDropped": 44,
+			"dropRate": 0.007890961262553802
 		},
 		{
 			"itemName": "Magma Amulet",
-			"timesDropped": 39,
-			"dropRate": 0.007052441229656419
+			"timesDropped": 40,
+			"dropRate": 0.007173601147776184
 		},
 		{
 			"itemName": "Werepanther Trophy",
 			"timesDropped": 10,
-			"dropRate": 0.0018083182640144665
+			"dropRate": 0.001793400286944046
 		}
 	]
 }

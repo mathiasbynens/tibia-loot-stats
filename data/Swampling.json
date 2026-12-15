@@ -1,36 +1,36 @@
 {
 	"monsterName": "Swampling",
-	"timesKilled": 49328,
+	"timesKilled": 49341,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 41922,
-			"dropRate": 0.8498621472591632
+			"timesDropped": 41931,
+			"dropRate": 0.849820635982246
 		},
 		{
 			"itemName": "Swampling Moss",
 			"timesDropped": 9852,
-			"dropRate": 0.1997242945183263
+			"dropRate": 0.19967167264546726
 		},
 		{
 			"itemName": "Piece of Swampling Wood",
-			"timesDropped": 7369,
-			"dropRate": 0.1493877716509893
+			"timesDropped": 7372,
+			"dropRate": 0.14940921343304756
 		},
 		{
 			"itemName": "White Mushroom",
-			"timesDropped": 5046,
-			"dropRate": 0.10229484268569575
+			"timesDropped": 5047,
+			"dropRate": 0.10228815792140411
 		},
 		{
 			"itemName": "Swampling Club",
 			"timesDropped": 3667,
-			"dropRate": 0.07433911774245865
+			"dropRate": 0.07431953142417057
 		},
 		{
 			"itemName": "Rope",
 			"timesDropped": 2493,
-			"dropRate": 0.050539247486214724
+			"dropRate": 0.05052593178087189
 		}
 	]
 }
