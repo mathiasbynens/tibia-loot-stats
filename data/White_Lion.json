@@ -1,86 +1,86 @@
 {
 	"monsterName": "White Lion",
-	"timesKilled": 10612,
+	"timesKilled": 10616,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 10612,
+			"timesDropped": 10616,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Great Spirit Potion",
 			"timesDropped": 2575,
-			"dropRate": 0.2426498303807011
+			"dropRate": 0.2425584024114544
 		},
 		{
 			"itemName": "Lion's Mane",
-			"timesDropped": 2017,
-			"dropRate": 0.19006784771956275
+			"timesDropped": 2018,
+			"dropRate": 0.1900904295403165
 		},
 		{
 			"itemName": "Axe",
 			"timesDropped": 1605,
-			"dropRate": 0.1512438748586506
+			"dropRate": 0.15118688771665412
 		},
 		{
 			"itemName": "Terra Boots",
 			"timesDropped": 1576,
-			"dropRate": 0.14851111948737278
+			"dropRate": 0.14845516201959308
 		},
 		{
 			"itemName": "Leather Boots",
 			"timesDropped": 1543,
-			"dropRate": 0.14540143234074632
+			"dropRate": 0.14534664657121327
 		},
 		{
 			"itemName": "Twin Hooks",
-			"timesDropped": 1355,
-			"dropRate": 0.12768563889935922
+			"timesDropped": 1357,
+			"dropRate": 0.12782592313489072
 		},
 		{
 			"itemName": "Green Crystal Shard",
 			"timesDropped": 602,
-			"dropRate": 0.05672823218997362
+			"dropRate": 0.056706857573474004
 		},
 		{
 			"itemName": "Cyan Crystal Fragment",
 			"timesDropped": 473,
-			"dropRate": 0.04457218243497927
+			"dropRate": 0.04455538809344386
 		},
 		{
 			"itemName": "War Hammer",
 			"timesDropped": 373,
-			"dropRate": 0.03514888805126272
+			"dropRate": 0.03513564431047476
 		},
 		{
 			"itemName": "Yellow Gem",
 			"timesDropped": 288,
-			"dropRate": 0.027139087825103655
+			"dropRate": 0.027128862094951016
 		},
 		{
 			"itemName": "Green Crystal Fragment",
 			"timesDropped": 208,
-			"dropRate": 0.01960045231813042
+			"dropRate": 0.019593067068575734
 		},
 		{
 			"itemName": "Combat Knife",
 			"timesDropped": 204,
-			"dropRate": 0.019223520542781758
+			"dropRate": 0.01921627731725697
 		},
 		{
 			"itemName": "Axe (Anniversary Calendar Bonus)",
 			"timesDropped": 1,
-			"dropRate": 0.00009423294383716548
+			"dropRate": 0.00009419743782969103
 		},
 		{
 			"itemName": "Leather Boots (Anniversary Calendar Bonus)",
 			"timesDropped": 1,
-			"dropRate": 0.00009423294383716548
+			"dropRate": 0.00009419743782969103
 		},
 		{
 			"itemName": "Terra Boots (Anniversary Calendar Bonus)",
 			"timesDropped": 1,
-			"dropRate": 0.00009423294383716548
+			"dropRate": 0.00009419743782969103
 		}
 	]
 }
