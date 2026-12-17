@@ -1,56 +1,56 @@
 {
 	"monsterName": "Elf",
-	"timesKilled": 45728,
+	"timesKilled": 45767,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 20452,
-			"dropRate": 0.44725332400279916
+			"timesDropped": 20467,
+			"dropRate": 0.4471999475604693
 		},
 		{
 			"itemName": "Plum",
-			"timesDropped": 9168,
-			"dropRate": 0.20048985304408679
+			"timesDropped": 9169,
+			"dropRate": 0.2003408569493303
 		},
 		{
 			"itemName": "Studded Helmet",
-			"timesDropped": 6902,
-			"dropRate": 0.15093596920923724
+			"timesDropped": 6909,
+			"dropRate": 0.1509602989053248
 		},
 		{
 			"itemName": "Leather Boots",
-			"timesDropped": 5060,
-			"dropRate": 0.11065430370888733
+			"timesDropped": 5065,
+			"dropRate": 0.11066925951012739
 		},
 		{
 			"itemName": "Longsword",
-			"timesDropped": 5026,
-			"dropRate": 0.1099107767669699
-		},
-		{
-			"itemName": "Studded Armor",
-			"timesDropped": 4099,
-			"dropRate": 0.089638733379986
+			"timesDropped": 5033,
+			"dropRate": 0.10997006576791138
 		},
 		{
 			"itemName": "Plate Shield",
-			"timesDropped": 4098,
-			"dropRate": 0.08961686494051785
+			"timesDropped": 4103,
+			"dropRate": 0.08964974763475866
+		},
+		{
+			"itemName": "Studded Armor",
+			"timesDropped": 4102,
+			"dropRate": 0.08962789783031441
 		},
 		{
 			"itemName": "Arrow",
-			"timesDropped": 3187,
-			"dropRate": 0.06969471658502449
+			"timesDropped": 3188,
+			"dropRate": 0.06965717656826971
 		},
 		{
 			"itemName": "Elvish Talisman",
 			"timesDropped": 889,
-			"dropRate": 0.019441042687193842
+			"dropRate": 0.01942447615093845
 		},
 		{
 			"itemName": "Heaven Blossom",
-			"timesDropped": 455,
-			"dropRate": 0.009950139958012597
+			"timesDropped": 457,
+			"dropRate": 0.009985360631022353
 		}
 	]
 }

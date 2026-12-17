@@ -1,51 +1,51 @@
 {
 	"monsterName": "Pirate Quartermaster",
-	"timesKilled": 3291,
+	"timesKilled": 3313,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 2001,
-			"dropRate": 0.6080218778486782
+			"timesDropped": 2014,
+			"dropRate": 0.6079082402656203
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 959,
-			"dropRate": 0.2914007900334245
+			"timesDropped": 962,
+			"dropRate": 0.29037126471476005
 		},
 		{
 			"itemName": "Gold Tooth",
-			"timesDropped": 223,
-			"dropRate": 0.06776055910057734
+			"timesDropped": 226,
+			"dropRate": 0.06821611832176275
 		},
 		{
 			"itemName": "Die",
 			"timesDropped": 40,
-			"dropRate": 0.012154360376785172
+			"dropRate": 0.012073649260488983
 		},
 		{
 			"itemName": "Pirate Bag",
 			"timesDropped": 31,
-			"dropRate": 0.009419629292008508
+			"dropRate": 0.009357078176878962
 		},
 		{
 			"itemName": "Pirate Knee Breeches",
 			"timesDropped": 29,
-			"dropRate": 0.00881191127316925
+			"dropRate": 0.008753395713854513
 		},
 		{
 			"itemName": "Eye Patch",
 			"timesDropped": 5,
-			"dropRate": 0.0015192950470981465
+			"dropRate": 0.001509206157561123
 		},
 		{
 			"itemName": "Hook",
 			"timesDropped": 5,
-			"dropRate": 0.0015192950470981465
+			"dropRate": 0.001509206157561123
 		},
 		{
 			"itemName": "Peg Leg",
 			"timesDropped": 5,
-			"dropRate": 0.0015192950470981465
+			"dropRate": 0.001509206157561123
 		}
 	]
 }

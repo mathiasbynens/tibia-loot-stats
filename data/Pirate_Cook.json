@@ -1,51 +1,51 @@
 {
 	"monsterName": "Pirate Cook",
-	"timesKilled": 4129,
+	"timesKilled": 4167,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 2869,
-			"dropRate": 0.6948413659481715
+			"timesDropped": 2899,
+			"dropRate": 0.6957043436525078
 		},
 		{
 			"itemName": "Health Potion",
-			"timesDropped": 986,
-			"dropRate": 0.23879874061516104
+			"timesDropped": 999,
+			"dropRate": 0.23974082073434125
 		},
 		{
 			"itemName": "Gold Tooth",
-			"timesDropped": 336,
-			"dropRate": 0.08137563574715427
+			"timesDropped": 340,
+			"dropRate": 0.08159347252219823
 		},
 		{
 			"itemName": "Light Shovel",
-			"timesDropped": 68,
-			"dropRate": 0.016468878663114556
+			"timesDropped": 69,
+			"dropRate": 0.01655867530597552
 		},
 		{
 			"itemName": "Pirate Knee Breeches",
 			"timesDropped": 42,
-			"dropRate": 0.010171954468394284
+			"dropRate": 0.010079193664506839
 		},
 		{
 			"itemName": "Rum Flask",
-			"timesDropped": 39,
-			"dropRate": 0.009445386292080407
+			"timesDropped": 40,
+			"dropRate": 0.009599232061435085
 		},
 		{
 			"itemName": "Hook",
 			"timesDropped": 8,
-			"dropRate": 0.0019375151368370065
+			"dropRate": 0.001919846412287017
 		},
 		{
 			"itemName": "Eye Patch",
 			"timesDropped": 3,
-			"dropRate": 0.0007265681763138775
+			"dropRate": 0.0007199424046076314
 		},
 		{
 			"itemName": "Peg Leg",
 			"timesDropped": 3,
-			"dropRate": 0.0007265681763138775
+			"dropRate": 0.0007199424046076314
 		}
 	]
 }

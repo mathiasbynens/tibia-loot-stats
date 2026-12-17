@@ -1,81 +1,81 @@
 {
 	"monsterName": "Ink Splash",
-	"timesKilled": 3727,
+	"timesKilled": 3739,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 2393,
-			"dropRate": 0.6420713710759324
+			"timesDropped": 2402,
+			"dropRate": 0.6424177587590265
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 2212,
-			"dropRate": 0.5935068419640461
+			"timesDropped": 2219,
+			"dropRate": 0.5934741909601498
 		},
 		{
 			"itemName": "Star Ink",
 			"timesDropped": 242,
-			"dropRate": 0.0649315803595385
+			"dropRate": 0.06472318801818668
 		},
 		{
 			"itemName": "Poisonous Slime",
 			"timesDropped": 155,
-			"dropRate": 0.041588408907968874
+			"dropRate": 0.04145493447445841
 		},
 		{
 			"itemName": "Inkwell",
 			"timesDropped": 128,
-			"dropRate": 0.03434397638851623
+			"dropRate": 0.03423375234019791
 		},
 		{
 			"itemName": "Giant Shimmering Pearl",
 			"timesDropped": 101,
-			"dropRate": 0.02709954386906359
+			"dropRate": 0.027012570205937416
 		},
 		{
 			"itemName": "Black Pearl",
 			"timesDropped": 37,
-			"dropRate": 0.009927555674805473
+			"dropRate": 0.009895694035838459
 		},
 		{
 			"itemName": "Candlestick",
 			"timesDropped": 26,
-			"dropRate": 0.00697612020391736
+			"dropRate": 0.006953730944102701
 		},
 		{
 			"itemName": "Terra Legs",
 			"timesDropped": 16,
-			"dropRate": 0.004292997048564529
+			"dropRate": 0.004279219042524739
 		},
 		{
 			"itemName": "Terra Hood",
 			"timesDropped": 13,
-			"dropRate": 0.00348806010195868
+			"dropRate": 0.0034768654720513507
+		},
+		{
+			"itemName": "Terra Mantle",
+			"timesDropped": 13,
+			"dropRate": 0.0034768654720513507
 		},
 		{
 			"itemName": "Terra Boots",
 			"timesDropped": 12,
-			"dropRate": 0.0032197477864233967
-		},
-		{
-			"itemName": "Terra Mantle",
-			"timesDropped": 12,
-			"dropRate": 0.0032197477864233967
+			"dropRate": 0.0032094142818935543
 		},
 		{
 			"itemName": "Terra Amulet",
 			"timesDropped": 7,
-			"dropRate": 0.0018781862087469815
+			"dropRate": 0.0018721583311045735
 		},
 		{
 			"itemName": "Gold Coins (Anniversary Calendar Bonus)",
 			"timesDropped": 1,
-			"dropRate": 0.00026831231553528306
+			"dropRate": 0.0002674511901577962
 		},
 		{
 			"itemName": "Platinum Coins (Anniversary Calendar Bonus)",
 			"timesDropped": 1,
-			"dropRate": 0.00026831231553528306
+			"dropRate": 0.0002674511901577962
 		}
 	]
 }
