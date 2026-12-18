@@ -1,66 +1,66 @@
 {
 	"monsterName": "Sea Captain",
-	"timesKilled": 1012,
+	"timesKilled": 1013,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1012,
+			"timesDropped": 1013,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Health Potion",
 			"timesDropped": 307,
-			"dropRate": 0.30335968379446643
+			"dropRate": 0.30306021717670284
 		},
 		{
 			"itemName": "Mana Potion",
 			"timesDropped": 281,
-			"dropRate": 0.2776679841897233
+			"dropRate": 0.2773938795656466
 		},
 		{
 			"itemName": "Gold Tooth",
 			"timesDropped": 210,
-			"dropRate": 0.2075098814229249
+			"dropRate": 0.2073050345508391
 		},
 		{
 			"itemName": "Sabre",
 			"timesDropped": 94,
-			"dropRate": 0.09288537549407115
+			"dropRate": 0.09279368213228036
 		},
 		{
 			"itemName": "Sailor's Burn Cure",
 			"timesDropped": 47,
-			"dropRate": 0.046442687747035576
+			"dropRate": 0.04639684106614018
 		},
 		{
 			"itemName": "Pirate Bag",
 			"timesDropped": 12,
-			"dropRate": 0.011857707509881422
+			"dropRate": 0.011846001974333662
 		},
 		{
 			"itemName": "Pirate Backpack",
 			"timesDropped": 10,
-			"dropRate": 0.009881422924901186
+			"dropRate": 0.009871668311944718
 		},
 		{
 			"itemName": "Rum Flask",
 			"timesDropped": 8,
-			"dropRate": 0.007905138339920948
+			"dropRate": 0.007897334649555774
 		},
 		{
 			"itemName": "Pirate Hat",
 			"timesDropped": 7,
-			"dropRate": 0.00691699604743083
+			"dropRate": 0.006910167818361303
 		},
 		{
 			"itemName": "Pirate Boots",
 			"timesDropped": 4,
-			"dropRate": 0.003952569169960474
+			"dropRate": 0.003948667324777887
 		},
 		{
 			"itemName": "Piggy Bank",
 			"timesDropped": 1,
-			"dropRate": 0.0009881422924901185
+			"dropRate": 0.0009871668311944718
 		}
 	]
 }

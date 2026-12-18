@@ -1,91 +1,91 @@
 {
 	"monsterName": "Arctic Faun",
-	"timesKilled": 10430,
+	"timesKilled": 10440,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 10430,
+			"timesDropped": 10440,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Dandelion Seeds",
-			"timesDropped": 1567,
-			"dropRate": 0.15023969319271333
+			"timesDropped": 1569,
+			"dropRate": 0.1502873563218391
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 1178,
-			"dropRate": 0.11294343240651966
+			"dropRate": 0.11283524904214559
 		},
 		{
 			"itemName": "Fresh Fruit",
 			"timesDropped": 1044,
-			"dropRate": 0.10009587727708533
+			"dropRate": 0.1
 		},
 		{
 			"itemName": "Shimmering Beetles",
-			"timesDropped": 1032,
-			"dropRate": 0.09894534995206136
+			"timesDropped": 1033,
+			"dropRate": 0.09894636015325671
 		},
 		{
 			"itemName": "Goat Grass",
-			"timesDropped": 860,
-			"dropRate": 0.08245445829338446
+			"timesDropped": 863,
+			"dropRate": 0.08266283524904215
 		},
 		{
 			"itemName": "Leaf Star",
-			"timesDropped": 856,
-			"dropRate": 0.08207094918504315
+			"timesDropped": 858,
+			"dropRate": 0.08218390804597701
 		},
 		{
 			"itemName": "Cookie",
-			"timesDropped": 634,
-			"dropRate": 0.06078619367209971
+			"timesDropped": 635,
+			"dropRate": 0.06082375478927203
 		},
 		{
 			"itemName": "Panpipes",
 			"timesDropped": 535,
-			"dropRate": 0.05129434324065196
+			"dropRate": 0.05124521072796935
 		},
 		{
 			"itemName": "Grapes",
-			"timesDropped": 531,
-			"dropRate": 0.050910834132310644
+			"timesDropped": 532,
+			"dropRate": 0.050957854406130265
 		},
 		{
 			"itemName": "Small Stone",
-			"timesDropped": 528,
-			"dropRate": 0.05062320230105465
+			"timesDropped": 529,
+			"dropRate": 0.050670498084291186
 		},
 		{
 			"itemName": "Rainbow Quartz",
 			"timesDropped": 502,
-			"dropRate": 0.04813039309683605
+			"dropRate": 0.048084291187739464
 		},
 		{
 			"itemName": "Great Health Potion",
 			"timesDropped": 371,
-			"dropRate": 0.03557046979865772
+			"dropRate": 0.03553639846743295
 		},
 		{
 			"itemName": "Wood Cape",
 			"timesDropped": 99,
-			"dropRate": 0.009491850431447747
+			"dropRate": 0.009482758620689655
 		},
 		{
 			"itemName": "Leaf Legs",
 			"timesDropped": 29,
-			"dropRate": 0.0027804410354745927
+			"dropRate": 0.002777777777777778
 		},
 		{
 			"itemName": "Wooden Spellbook",
 			"timesDropped": 21,
-			"dropRate": 0.0020134228187919465
+			"dropRate": 0.002011494252873563
 		},
 		{
 			"itemName": "Die",
 			"timesDropped": 19,
-			"dropRate": 0.0018216682646212848
+			"dropRate": 0.0018199233716475096
 		}
 	]
 }

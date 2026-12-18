@@ -1,21 +1,21 @@
 {
 	"monsterName": "Polar Bear",
-	"timesKilled": 22377,
+	"timesKilled": 22381,
 	"items": [
 		{
 			"itemName": "Meat",
-			"timesDropped": 11262,
-			"dropRate": 0.5032846226035662
+			"timesDropped": 11264,
+			"dropRate": 0.5032840355658817
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 11148,
-			"dropRate": 0.4981901059123207
+			"timesDropped": 11150,
+			"dropRate": 0.49819042938206515
 		},
 		{
 			"itemName": "Polar Bear Paw",
 			"timesDropped": 224,
-			"dropRate": 0.010010278410868302
+			"dropRate": 0.010008489343639694
 		}
 	]
 }

@@ -1,46 +1,46 @@
 {
 	"monsterName": "Lizard Swordmaster",
-	"timesKilled": 2796,
+	"timesKilled": 2807,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1811,
-			"dropRate": 0.6477110157367668
+			"timesDropped": 1818,
+			"dropRate": 0.6476665479159245
 		},
 		{
 			"itemName": "Health Potion",
 			"timesDropped": 429,
-			"dropRate": 0.15343347639484978
+			"dropRate": 0.15283220520128252
 		},
 		{
 			"itemName": "Arrow",
-			"timesDropped": 410,
-			"dropRate": 0.14663805436337626
+			"timesDropped": 412,
+			"dropRate": 0.14677591734948345
 		},
 		{
 			"itemName": "Lizard Tail",
 			"timesDropped": 166,
-			"dropRate": 0.059370529327610874
+			"dropRate": 0.05913786961168507
 		},
 		{
 			"itemName": "Lizard Scale",
 			"timesDropped": 35,
-			"dropRate": 0.01251788268955651
+			"dropRate": 0.012468827930174564
 		},
 		{
 			"itemName": "Templar Scytheblade",
 			"timesDropped": 31,
-			"dropRate": 0.011087267525035766
+			"dropRate": 0.0110438190238689
 		},
 		{
 			"itemName": "Lizard Leather",
 			"timesDropped": 29,
-			"dropRate": 0.010371959942775394
+			"dropRate": 0.010331314570716068
 		},
 		{
 			"itemName": "Salamander Shield",
 			"timesDropped": 17,
-			"dropRate": 0.006080114449213162
+			"dropRate": 0.006056287851799074
 		}
 	]
 }

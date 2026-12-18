@@ -1,91 +1,91 @@
 {
 	"monsterName": "Hellfire Fighter",
-	"timesKilled": 28877,
+	"timesKilled": 29280,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 28877,
+			"timesDropped": 29280,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Burnt Scroll",
-			"timesDropped": 14384,
-			"dropRate": 0.4981126848356824
+			"timesDropped": 14595,
+			"dropRate": 0.4984631147540984
 		},
 		{
 			"itemName": "Blank Rune",
-			"timesDropped": 8770,
-			"dropRate": 0.30370190809294595
+			"timesDropped": 8883,
+			"dropRate": 0.3033811475409836
 		},
 		{
 			"itemName": "Demonic Essence",
-			"timesDropped": 4277,
-			"dropRate": 0.14811095335388025
+			"timesDropped": 4339,
+			"dropRate": 0.14818989071038252
 		},
 		{
 			"itemName": "Soul Orb",
-			"timesDropped": 3470,
-			"dropRate": 0.12016483706756242
+			"timesDropped": 3511,
+			"dropRate": 0.11991120218579235
 		},
 		{
 			"itemName": "Fiery Heart",
-			"timesDropped": 3015,
-			"dropRate": 0.10440835266821345
+			"timesDropped": 3050,
+			"dropRate": 0.10416666666666667
 		},
 		{
 			"itemName": "Wand of Inferno",
-			"timesDropped": 2611,
-			"dropRate": 0.09041797970703327
+			"timesDropped": 2646,
+			"dropRate": 0.0903688524590164
 		},
 		{
 			"itemName": "Piece of Hellfire Armor",
-			"timesDropped": 1442,
-			"dropRate": 0.04993593517332133
+			"timesDropped": 1456,
+			"dropRate": 0.04972677595628415
 		},
 		{
 			"itemName": "Fire Sword",
-			"timesDropped": 1174,
-			"dropRate": 0.04065519271392458
+			"timesDropped": 1187,
+			"dropRate": 0.040539617486338796
 		},
 		{
 			"itemName": "Emerald Bangle",
-			"timesDropped": 570,
-			"dropRate": 0.01973889254423936
+			"timesDropped": 579,
+			"dropRate": 0.019774590163934427
 		},
 		{
 			"itemName": "Small Diamond",
-			"timesDropped": 441,
-			"dropRate": 0.01527166949475361
+			"timesDropped": 446,
+			"dropRate": 0.01523224043715847
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 299,
-			"dropRate": 0.010354261176715033
+			"timesDropped": 302,
+			"dropRate": 0.010314207650273225
 		},
 		{
 			"itemName": "Magma Legs",
-			"timesDropped": 232,
-			"dropRate": 0.008034075561865845
+			"timesDropped": 234,
+			"dropRate": 0.007991803278688524
+		},
+		{
+			"itemName": "Magma Coat",
+			"timesDropped": 157,
+			"dropRate": 0.005362021857923498
 		},
 		{
 			"itemName": "Coal",
 			"timesDropped": 156,
-			"dropRate": 0.00540222322263393
-		},
-		{
-			"itemName": "Magma Coat",
-			"timesDropped": 155,
-			"dropRate": 0.005367593586591405
+			"dropRate": 0.005327868852459016
 		},
 		{
 			"itemName": "Fire Axe",
-			"timesDropped": 115,
-			"dropRate": 0.003982408144890397
+			"timesDropped": 117,
+			"dropRate": 0.003995901639344262
 		},
 		{
 			"itemName": "Demonbone Amulet",
-			"timesDropped": 51,
-			"dropRate": 0.0017661114381687848
+			"timesDropped": 53,
+			"dropRate": 0.0018101092896174863
 		}
 	]
 }

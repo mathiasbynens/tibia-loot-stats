@@ -1,166 +1,166 @@
 {
 	"monsterName": "Hellflayer",
-	"timesKilled": 49290,
+	"timesKilled": 49507,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 34472,
-			"dropRate": 0.6993710691823899
+			"timesDropped": 34626,
+			"dropRate": 0.6994162441674915
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 26387,
-			"dropRate": 0.5353418543315074
+			"timesDropped": 26504,
+			"dropRate": 0.5353586361524633
 		},
 		{
 			"itemName": "Flask of Demonic Blood",
-			"timesDropped": 10458,
-			"dropRate": 0.2121728545343883
+			"timesDropped": 10502,
+			"dropRate": 0.2121316177510251
 		},
 		{
 			"itemName": "Demonic Essence",
-			"timesDropped": 8561,
-			"dropRate": 0.17368634611483058
+			"timesDropped": 8594,
+			"dropRate": 0.17359161330720907
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 6949,
-			"dropRate": 0.14098194359910732
-		},
-		{
-			"itemName": "Pair of Hellflayer Horns",
-			"timesDropped": 6921,
-			"dropRate": 0.1404138770541692
+			"timesDropped": 6982,
+			"dropRate": 0.14103056133476075
 		},
 		{
 			"itemName": "Great Spirit Potion",
-			"timesDropped": 6909,
-			"dropRate": 0.14017041996348142
+			"timesDropped": 6941,
+			"dropRate": 0.1402023956208213
+		},
+		{
+			"itemName": "Pair of Hellflayer Horns",
+			"timesDropped": 6938,
+			"dropRate": 0.14014179812955743
 		},
 		{
 			"itemName": "Ultimate Health Potion",
-			"timesDropped": 6155,
-			"dropRate": 0.12487319943193345
+			"timesDropped": 6183,
+			"dropRate": 0.12489142949481892
 		},
 		{
 			"itemName": "Small Emerald",
-			"timesDropped": 3486,
-			"dropRate": 0.0707242848447961
+			"timesDropped": 3502,
+			"dropRate": 0.0707374714686812
 		},
 		{
 			"itemName": "Small Diamond",
-			"timesDropped": 3463,
-			"dropRate": 0.07025765875431123
+			"timesDropped": 3478,
+			"dropRate": 0.0702526915385703
 		},
 		{
 			"itemName": "Small Ruby",
-			"timesDropped": 3444,
-			"dropRate": 0.06987218502738893
+			"timesDropped": 3460,
+			"dropRate": 0.06988910659098713
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 3412,
-			"dropRate": 0.06922296611888822
+			"timesDropped": 3430,
+			"dropRate": 0.06928313167834851
 		},
 		{
 			"itemName": "Small Amethyst",
-			"timesDropped": 3406,
-			"dropRate": 0.06910123757354433
+			"timesDropped": 3424,
+			"dropRate": 0.0691619366958208
 		},
 		{
 			"itemName": "Gold Ingot",
-			"timesDropped": 2737,
-			"dropRate": 0.05552850476770136
+			"timesDropped": 2748,
+			"dropRate": 0.055507301997697295
 		},
 		{
 			"itemName": "Giant Shimmering Pearl (Green)",
-			"timesDropped": 1761,
-			"dropRate": 0.0357273280584297
+			"timesDropped": 1772,
+			"dropRate": 0.03579291817318763
 		},
 		{
 			"itemName": "Red Gem",
-			"timesDropped": 1012,
-			"dropRate": 0.020531547981334955
+			"timesDropped": 1019,
+			"dropRate": 0.02058294786595835
 		},
 		{
 			"itemName": "Violet Gem",
-			"timesDropped": 512,
-			"dropRate": 0.010387502536011362
+			"timesDropped": 514,
+			"dropRate": 0.010382370169874967
 		},
 		{
 			"itemName": "Magma Boots",
-			"timesDropped": 428,
-			"dropRate": 0.008683302901196998
+			"timesDropped": 430,
+			"dropRate": 0.00868564041448684
 		},
 		{
 			"itemName": "Magma Legs",
-			"timesDropped": 423,
-			"dropRate": 0.008581862446743761
+			"timesDropped": 427,
+			"dropRate": 0.008625042923222978
 		},
 		{
 			"itemName": "Green Gem",
-			"timesDropped": 356,
-			"dropRate": 0.0072225603570703996
+			"timesDropped": 358,
+			"dropRate": 0.00723130062415416
 		},
 		{
 			"itemName": "Rift Lance",
-			"timesDropped": 347,
-			"dropRate": 0.007039967539054575
+			"timesDropped": 349,
+			"dropRate": 0.007049508150362575
 		},
 		{
 			"itemName": "Titan Axe",
-			"timesDropped": 315,
-			"dropRate": 0.006390748630553865
+			"timesDropped": 317,
+			"dropRate": 0.006403134910214717
 		},
 		{
 			"itemName": "Rift Shield",
-			"timesDropped": 248,
-			"dropRate": 0.005031446540880503
+			"timesDropped": 249,
+			"dropRate": 0.0050295917749005195
 		},
 		{
 			"itemName": "Rift Bow",
 			"timesDropped": 205,
-			"dropRate": 0.004159058632582674
+			"dropRate": 0.004140828569697215
 		},
 		{
 			"itemName": "Rift Crossbow",
 			"timesDropped": 204,
-			"dropRate": 0.004138770541692027
+			"dropRate": 0.0041206294059425936
 		},
 		{
 			"itemName": "Skull Helmet",
 			"timesDropped": 190,
-			"dropRate": 0.003854737269222966
+			"dropRate": 0.0038378411133779063
 		},
 		{
 			"itemName": "Mastermind Shield",
-			"timesDropped": 176,
-			"dropRate": 0.0035707039967539053
+			"timesDropped": 177,
+			"dropRate": 0.003575251984567839
 		},
 		{
 			"itemName": "Golden Armor",
-			"timesDropped": 158,
-			"dropRate": 0.003205518360722256
+			"timesDropped": 159,
+			"dropRate": 0.003211667036984669
 		},
 		{
 			"itemName": "Demonbone Amulet",
 			"timesDropped": 83,
-			"dropRate": 0.0016839115439237168
+			"dropRate": 0.0016765305916335064
 		},
 		{
 			"itemName": "Magic Plate Armor",
 			"timesDropped": 66,
-			"dropRate": 0.0013390139987827145
+			"dropRate": 0.001333144807804957
 		},
 		{
 			"itemName": "Spellbook of Mind Control",
 			"timesDropped": 54,
-			"dropRate": 0.0010955569080949483
+			"dropRate": 0.0010907548427495101
 		},
 		{
 			"itemName": "Heavy Mace",
 			"timesDropped": 26,
-			"dropRate": 0.0005274903631568269
+			"dropRate": 0.0005251782576201345
 		}
 	]
 }
