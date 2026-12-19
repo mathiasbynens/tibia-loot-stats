@@ -1,56 +1,56 @@
 {
 	"monsterName": "Cult Believer",
-	"timesKilled": 20052,
+	"timesKilled": 20057,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 20052,
+			"timesDropped": 20057,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Meat",
 			"timesDropped": 2596,
-			"dropRate": 0.12946339517255137
+			"dropRate": 0.1294311213042828
 		},
 		{
 			"itemName": "Great Health Potion",
 			"timesDropped": 1199,
-			"dropRate": 0.05979453421105127
+			"dropRate": 0.05977962806002892
 		},
 		{
 			"itemName": "Cultish Robe",
-			"timesDropped": 849,
-			"dropRate": 0.04233991621783363
+			"timesDropped": 850,
+			"dropRate": 0.04237921922520815
 		},
 		{
 			"itemName": "Small Diamond",
-			"timesDropped": 506,
-			"dropRate": 0.025234390584480352
+			"timesDropped": 507,
+			"dropRate": 0.025277957820212395
 		},
 		{
 			"itemName": "Small Amethyst",
 			"timesDropped": 497,
-			"dropRate": 0.024785557550369042
+			"dropRate": 0.024779378770504065
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 490,
-			"dropRate": 0.02443646519050469
+			"dropRate": 0.02443037343570823
 		},
 		{
 			"itemName": "Scarf",
 			"timesDropped": 204,
-			"dropRate": 0.010173548773189706
+			"dropRate": 0.010171012614049957
 		},
 		{
 			"itemName": "Might Ring",
 			"timesDropped": 41,
-			"dropRate": 0.002044683822062637
+			"dropRate": 0.002044174103804158
 		},
 		{
 			"itemName": "Piggy Bank",
 			"timesDropped": 13,
-			"dropRate": 0.0006483143826052265
+			"dropRate": 0.0006481527646208307
 		}
 	]
 }

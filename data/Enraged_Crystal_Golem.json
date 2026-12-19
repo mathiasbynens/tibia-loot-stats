@@ -1,51 +1,51 @@
 {
 	"monsterName": "Enraged Crystal Golem",
-	"timesKilled": 16370,
+	"timesKilled": 16407,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 16370,
+			"timesDropped": 16407,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Crystalline Spikes",
-			"timesDropped": 1373,
-			"dropRate": 0.08387293830177153
+			"timesDropped": 1376,
+			"dropRate": 0.08386664228682879
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 1335,
-			"dropRate": 0.08155161881490532
+			"timesDropped": 1337,
+			"dropRate": 0.08148960809410617
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 1322,
-			"dropRate": 0.08075748320097739
+			"timesDropped": 1327,
+			"dropRate": 0.08088011214725423
 		},
 		{
 			"itemName": "Crystalline Arrow",
-			"timesDropped": 830,
-			"dropRate": 0.05070250458155162
+			"timesDropped": 834,
+			"dropRate": 0.05083196196745292
 		},
 		{
 			"itemName": "Crystal Sword",
-			"timesDropped": 774,
-			"dropRate": 0.047281612706169825
+			"timesDropped": 775,
+			"dropRate": 0.04723593588102639
 		},
 		{
 			"itemName": "Blue Crystal Splinter",
-			"timesDropped": 659,
-			"dropRate": 0.040256566890653635
+			"timesDropped": 660,
+			"dropRate": 0.040226732492228925
 		},
 		{
 			"itemName": "Cyan Crystal Fragment",
-			"timesDropped": 154,
-			"dropRate": 0.009407452657299939
+			"timesDropped": 155,
+			"dropRate": 0.009447187176205279
 		},
 		{
 			"itemName": "Glorious Axe",
 			"timesDropped": 61,
-			"dropRate": 0.0037263286499694564
+			"dropRate": 0.003717925275796916
 		}
 	]
 }

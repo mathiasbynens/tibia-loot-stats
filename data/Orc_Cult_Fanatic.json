@@ -1,81 +1,81 @@
 {
 	"monsterName": "Orc Cult Fanatic",
-	"timesKilled": 4999,
+	"timesKilled": 5015,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 4999,
+			"timesDropped": 5015,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Fish",
-			"timesDropped": 1548,
-			"dropRate": 0.30966193238647727
+			"timesDropped": 1558,
+			"dropRate": 0.3106679960119641
 		},
 		{
 			"itemName": "Orc Leather",
-			"timesDropped": 963,
-			"dropRate": 0.1926385277055411
+			"timesDropped": 967,
+			"dropRate": 0.19282153539381855
 		},
 		{
 			"itemName": "Brown Mushroom",
-			"timesDropped": 758,
-			"dropRate": 0.15163032606521304
+			"timesDropped": 764,
+			"dropRate": 0.15234297108673978
 		},
 		{
 			"itemName": "Plate Shield",
-			"timesDropped": 755,
-			"dropRate": 0.15103020604120823
+			"timesDropped": 756,
+			"dropRate": 0.15074775672981056
 		},
 		{
 			"itemName": "Skull Belt",
-			"timesDropped": 588,
-			"dropRate": 0.11762352470494099
+			"timesDropped": 590,
+			"dropRate": 0.11764705882352941
 		},
 		{
 			"itemName": "Warrior Helmet",
-			"timesDropped": 533,
-			"dropRate": 0.10662132426485298
+			"timesDropped": 534,
+			"dropRate": 0.10648055832502493
 		},
 		{
 			"itemName": "Cultish Robe",
 			"timesDropped": 529,
-			"dropRate": 0.10582116423284657
+			"dropRate": 0.10548354935194416
 		},
 		{
 			"itemName": "Small Ruby",
-			"timesDropped": 519,
-			"dropRate": 0.10382076415283056
+			"timesDropped": 521,
+			"dropRate": 0.10388833499501496
 		},
 		{
 			"itemName": "Great Health Potion",
-			"timesDropped": 515,
-			"dropRate": 0.10302060412082416
+			"timesDropped": 516,
+			"dropRate": 0.1028913260219342
 		},
 		{
 			"itemName": "Sword Ring",
-			"timesDropped": 434,
-			"dropRate": 0.08681736347269454
+			"timesDropped": 436,
+			"dropRate": 0.08693918245264208
 		},
 		{
 			"itemName": "Plate Armor",
 			"timesDropped": 270,
-			"dropRate": 0.05401080216043209
+			"dropRate": 0.053838484546360914
 		},
 		{
 			"itemName": "Plate Legs",
 			"timesDropped": 217,
-			"dropRate": 0.04340868173634727
+			"dropRate": 0.04327018943170489
 		},
 		{
 			"itemName": "Brass Legs",
 			"timesDropped": 129,
-			"dropRate": 0.025805161032206442
+			"dropRate": 0.02572283150548355
 		},
 		{
 			"itemName": "Orc Tooth",
 			"timesDropped": 47,
-			"dropRate": 0.009401880376075216
+			"dropRate": 0.009371884346959123
 		}
 	]
 }

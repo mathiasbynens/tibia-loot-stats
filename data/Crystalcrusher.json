@@ -1,36 +1,36 @@
 {
 	"monsterName": "Crystalcrusher",
-	"timesKilled": 25741,
+	"timesKilled": 25808,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 21766,
-			"dropRate": 0.8455770949069578
-		},
-		{
-			"itemName": "Green Crystal Splinter",
-			"timesDropped": 1310,
-			"dropRate": 0.05089157375393341
+			"timesDropped": 21821,
+			"dropRate": 0.8455130192188469
 		},
 		{
 			"itemName": "Brown Crystal Splinter",
-			"timesDropped": 1306,
-			"dropRate": 0.050736179635600794
+			"timesDropped": 1316,
+			"dropRate": 0.05099194048357099
+		},
+		{
+			"itemName": "Green Crystal Splinter",
+			"timesDropped": 1315,
+			"dropRate": 0.0509531928084315
 		},
 		{
 			"itemName": "Blue Crystal Splinter",
-			"timesDropped": 1277,
-			"dropRate": 0.04960957227768929
+			"timesDropped": 1283,
+			"dropRate": 0.049713267203967765
 		},
 		{
 			"itemName": "Crystalline Arrow",
-			"timesDropped": 1271,
-			"dropRate": 0.049376481100190356
+			"timesDropped": 1275,
+			"dropRate": 0.04940328580285183
 		},
 		{
 			"itemName": "Crystalline Spikes",
-			"timesDropped": 940,
-			"dropRate": 0.03651761780816596
+			"timesDropped": 942,
+			"dropRate": 0.036500309981401115
 		}
 	]
 }

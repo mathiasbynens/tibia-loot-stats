@@ -1,56 +1,56 @@
 {
 	"monsterName": "Orc Cultist",
-	"timesKilled": 4922,
+	"timesKilled": 4950,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 4922,
+			"timesDropped": 4950,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 843,
-			"dropRate": 0.17127184071515644
+			"timesDropped": 847,
+			"dropRate": 0.1711111111111111
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 426,
-			"dropRate": 0.08655018285249898
+			"timesDropped": 428,
+			"dropRate": 0.08646464646464647
 		},
 		{
 			"itemName": "Orcish Axe",
-			"timesDropped": 397,
-			"dropRate": 0.08065826899634294
+			"timesDropped": 398,
+			"dropRate": 0.08040404040404041
 		},
 		{
 			"itemName": "Green Piece of Cloth",
-			"timesDropped": 282,
-			"dropRate": 0.05729378301503454
+			"timesDropped": 283,
+			"dropRate": 0.05717171717171717
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 201,
-			"dropRate": 0.04083705810646079
+			"timesDropped": 203,
+			"dropRate": 0.04101010101010101
 		},
 		{
 			"itemName": "Cultish Robe",
-			"timesDropped": 162,
-			"dropRate": 0.0329134498171475
+			"timesDropped": 165,
+			"dropRate": 0.03333333333333333
 		},
 		{
 			"itemName": "Brown Crystal Splinter",
 			"timesDropped": 107,
-			"dropRate": 0.021739130434782608
+			"dropRate": 0.021616161616161617
 		},
 		{
 			"itemName": "Berserk Potion",
 			"timesDropped": 42,
-			"dropRate": 0.008533116619260463
+			"dropRate": 0.008484848484848486
 		},
 		{
 			"itemName": "Orc Tusk",
 			"timesDropped": 20,
-			"dropRate": 0.0040633888663145065
+			"dropRate": 0.00404040404040404
 		}
 	]
 }

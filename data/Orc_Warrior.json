@@ -1,61 +1,61 @@
 {
 	"monsterName": "Orc Warrior",
-	"timesKilled": 16380,
+	"timesKilled": 16421,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 10767,
-			"dropRate": 0.6573260073260073
+			"timesDropped": 10792,
+			"dropRate": 0.6572072346385726
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 2453,
-			"dropRate": 0.14975579975579975
+			"timesDropped": 2462,
+			"dropRate": 0.14992996772425551
 		},
 		{
 			"itemName": "Broken Helmet",
-			"timesDropped": 1664,
-			"dropRate": 0.10158730158730159
+			"timesDropped": 1669,
+			"dropRate": 0.10163814627610986
 		},
 		{
 			"itemName": "Chain Armor",
-			"timesDropped": 1188,
-			"dropRate": 0.07252747252747253
+			"timesDropped": 1191,
+			"dropRate": 0.07252907861884172
 		},
 		{
 			"itemName": "Orc Leather",
-			"timesDropped": 685,
-			"dropRate": 0.041819291819291816
+			"timesDropped": 686,
+			"dropRate": 0.04177577492235552
 		},
 		{
 			"itemName": "Heavy Old Tome",
 			"timesDropped": 293,
-			"dropRate": 0.017887667887667887
+			"dropRate": 0.017843005907070216
 		},
 		{
 			"itemName": "Skull Belt",
-			"timesDropped": 144,
-			"dropRate": 0.008791208791208791
+			"timesDropped": 146,
+			"dropRate": 0.008891054137994032
 		},
 		{
 			"itemName": "Orc Tooth",
 			"timesDropped": 138,
-			"dropRate": 0.008424908424908424
+			"dropRate": 0.008403873089336825
 		},
 		{
 			"itemName": "Copper Shield",
 			"timesDropped": 81,
-			"dropRate": 0.004945054945054945
+			"dropRate": 0.004932708117654223
 		},
 		{
 			"itemName": "Light Bandana",
 			"timesDropped": 79,
-			"dropRate": 0.004822954822954823
+			"dropRate": 0.004810912855489922
 		},
 		{
 			"itemName": "Poison Dagger",
 			"timesDropped": 17,
-			"dropRate": 0.0010378510378510379
+			"dropRate": 0.0010352597283965655
 		}
 	]
 }
