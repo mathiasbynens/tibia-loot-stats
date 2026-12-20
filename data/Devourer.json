@@ -1,106 +1,106 @@
 {
 	"monsterName": "Devourer",
-	"timesKilled": 20997,
+	"timesKilled": 21069,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 20873,
-			"dropRate": 0.9940943944373005
+			"timesDropped": 20945,
+			"dropRate": 0.9941145759172244
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 11662,
-			"dropRate": 0.5554126780016193
+			"timesDropped": 11694,
+			"dropRate": 0.5550334614836965
 		},
 		{
 			"itemName": "Glob of Glooth",
-			"timesDropped": 2898,
-			"dropRate": 0.1380197171024432
+			"timesDropped": 2907,
+			"dropRate": 0.1379752242631354
 		},
 		{
 			"itemName": "Small Ruby",
-			"timesDropped": 1206,
-			"dropRate": 0.0574367766823832
+			"timesDropped": 1212,
+			"dropRate": 0.05752527409938773
 		},
 		{
 			"itemName": "Small Sapphire",
-			"timesDropped": 1184,
-			"dropRate": 0.056389007953517166
+			"timesDropped": 1187,
+			"dropRate": 0.05633869666334425
 		},
 		{
 			"itemName": "Small Emerald",
-			"timesDropped": 1182,
-			"dropRate": 0.05629375625089299
+			"timesDropped": 1183,
+			"dropRate": 0.056148844273577296
 		},
 		{
 			"itemName": "Small Amethyst",
-			"timesDropped": 1156,
-			"dropRate": 0.05505548411677859
-		},
-		{
-			"itemName": "Small Topaz",
-			"timesDropped": 1150,
-			"dropRate": 0.05476972900890603
+			"timesDropped": 1162,
+			"dropRate": 0.055152119227300775
 		},
 		{
 			"itemName": "Small Diamond",
-			"timesDropped": 1149,
-			"dropRate": 0.05472210315759394
+			"timesDropped": 1153,
+			"dropRate": 0.054724951350325124
+		},
+		{
+			"itemName": "Small Topaz",
+			"timesDropped": 1152,
+			"dropRate": 0.054677488252883384
 		},
 		{
 			"itemName": "Glooth Axe",
-			"timesDropped": 575,
-			"dropRate": 0.027384864504453016
+			"timesDropped": 576,
+			"dropRate": 0.027338744126441692
 		},
 		{
 			"itemName": "Glooth Club",
-			"timesDropped": 566,
-			"dropRate": 0.026956231842644188
+			"timesDropped": 567,
+			"dropRate": 0.02691157624946604
 		},
 		{
 			"itemName": "Glooth Blade",
 			"timesDropped": 553,
-			"dropRate": 0.02633709577558699
+			"dropRate": 0.026247092885281695
 		},
 		{
 			"itemName": "Talon",
-			"timesDropped": 491,
-			"dropRate": 0.023384292994237273
+			"timesDropped": 495,
+			"dropRate": 0.02349423323366083
 		},
 		{
 			"itemName": "Glooth Spear",
-			"timesDropped": 337,
-			"dropRate": 0.016049911892175073
+			"timesDropped": 340,
+			"dropRate": 0.016137453130191277
 		},
 		{
 			"itemName": "Yellow Gem",
-			"timesDropped": 324,
-			"dropRate": 0.015430775825117874
+			"timesDropped": 326,
+			"dropRate": 0.01547296976600693
 		},
 		{
 			"itemName": "Springsprout Rod",
 			"timesDropped": 201,
-			"dropRate": 0.009572796113730533
+			"dropRate": 0.009540082585789549
 		},
 		{
 			"itemName": "Glooth Amulet",
-			"timesDropped": 199,
-			"dropRate": 0.009477544411106348
+			"timesDropped": 200,
+			"dropRate": 0.009492619488347809
 		},
 		{
 			"itemName": "Terra Rod",
 			"timesDropped": 145,
-			"dropRate": 0.006905748440253369
+			"dropRate": 0.006882149129052162
 		},
 		{
 			"itemName": "Glooth Cape",
 			"timesDropped": 56,
-			"dropRate": 0.0026670476734771634
+			"dropRate": 0.0026579334567373865
 		},
 		{
 			"itemName": "Green Gem",
 			"timesDropped": 26,
-			"dropRate": 0.0012382721341143972
+			"dropRate": 0.0012340405334852153
 		}
 	]
 }

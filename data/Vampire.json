@@ -1,81 +1,81 @@
 {
 	"monsterName": "Vampire",
-	"timesKilled": 12270,
+	"timesKilled": 12274,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 11019,
-			"dropRate": 0.8980440097799511
+			"timesDropped": 11023,
+			"dropRate": 0.8980772364347401
 		},
 		{
 			"itemName": "Vampire Teeth",
 			"timesDropped": 997,
-			"dropRate": 0.08125509372453138
+			"dropRate": 0.0812286133289881
 		},
 		{
 			"itemName": "Blood Preservation",
 			"timesDropped": 576,
-			"dropRate": 0.0469437652811736
+			"dropRate": 0.046928466677529736
 		},
 		{
 			"itemName": "Black Pearl",
 			"timesDropped": 230,
-			"dropRate": 0.018744906275468622
+			"dropRate": 0.018738797458041388
 		},
 		{
 			"itemName": "Grave Flower",
 			"timesDropped": 227,
-			"dropRate": 0.01850040749796251
+			"dropRate": 0.01849437836076259
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 175,
-			"dropRate": 0.01426242868785656
+			"dropRate": 0.014257780674596708
 		},
 		{
 			"itemName": "Katana",
 			"timesDropped": 167,
-			"dropRate": 0.01361043194784026
+			"dropRate": 0.013605996415186573
 		},
 		{
 			"itemName": "Skull",
 			"timesDropped": 126,
-			"dropRate": 0.010268948655256724
+			"dropRate": 0.01026560208570963
 		},
 		{
 			"itemName": "Spike Sword",
 			"timesDropped": 117,
-			"dropRate": 0.009535452322738386
+			"dropRate": 0.009532344793873227
 		},
 		{
 			"itemName": "Ice Rapier",
 			"timesDropped": 66,
-			"dropRate": 0.0053789731051344745
+			"dropRate": 0.005377220140133616
 		},
 		{
 			"itemName": "Strange Helmet",
 			"timesDropped": 50,
-			"dropRate": 0.004074979625101874
+			"dropRate": 0.004073651621313346
 		},
 		{
 			"itemName": "Emerald Bangle",
 			"timesDropped": 27,
-			"dropRate": 0.002200488997555012
+			"dropRate": 0.0021997718755092065
 		},
 		{
 			"itemName": "Bronze Amulet",
 			"timesDropped": 24,
-			"dropRate": 0.0019559902200488996
+			"dropRate": 0.001955352778230406
 		},
 		{
 			"itemName": "Vampire Shield",
 			"timesDropped": 15,
-			"dropRate": 0.0012224938875305623
+			"dropRate": 0.0012220954863940035
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 7,
-			"dropRate": 0.0005704971475142624
+			"dropRate": 0.0005703112269838683
 		}
 	]
 }

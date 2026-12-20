@@ -1,26 +1,26 @@
 {
 	"monsterName": "Cave Rat",
-	"timesKilled": 78132,
+	"timesKilled": 78136,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 66532,
-			"dropRate": 0.8515333026160856
+			"timesDropped": 66535,
+			"dropRate": 0.8515281048428381
 		},
 		{
 			"itemName": "Cheese",
-			"timesDropped": 23506,
-			"dropRate": 0.30084984385399066
+			"timesDropped": 23508,
+			"dropRate": 0.30086003890652196
 		},
 		{
 			"itemName": "Worm",
 			"timesDropped": 7854,
-			"dropRate": 0.10052219321148825
+			"dropRate": 0.10051704719975428
 		},
 		{
 			"itemName": "Cookie",
 			"timesDropped": 736,
-			"dropRate": 0.009419955971944914
+			"dropRate": 0.009419473738097676
 		}
 	]
 }

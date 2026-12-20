@@ -1,71 +1,71 @@
 {
 	"monsterName": "Blood Beast",
-	"timesKilled": 9418,
+	"timesKilled": 9429,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 9418,
+			"timesDropped": 9429,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Slime Heart",
-			"timesDropped": 1893,
-			"dropRate": 0.2009980887661924
+			"timesDropped": 1894,
+			"dropRate": 0.20086965743981333
 		},
 		{
 			"itemName": "Poisoned Fang",
-			"timesDropped": 1480,
-			"dropRate": 0.15714589084731365
+			"timesDropped": 1483,
+			"dropRate": 0.15728072966380316
 		},
 		{
 			"itemName": "Viper Star",
 			"timesDropped": 743,
-			"dropRate": 0.07889148439159058
+			"dropRate": 0.07879944850991621
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 680,
-			"dropRate": 0.07220216606498195
+			"dropRate": 0.07211793403330152
 		},
 		{
 			"itemName": "Poisonous Slime",
-			"timesDropped": 439,
-			"dropRate": 0.04661286897430452
+			"timesDropped": 440,
+			"dropRate": 0.04666454555095981
 		},
 		{
 			"itemName": "Glooth Steak",
-			"timesDropped": 330,
-			"dropRate": 0.03503928647271183
+			"timesDropped": 331,
+			"dropRate": 0.035104464948562945
 		},
 		{
 			"itemName": "Glooth Spear",
 			"timesDropped": 97,
-			"dropRate": 0.010299426629857718
+			"dropRate": 0.010287411178279774
 		},
 		{
 			"itemName": "Glooth Club",
 			"timesDropped": 68,
-			"dropRate": 0.007220216606498195
+			"dropRate": 0.007211793403330152
 		},
 		{
 			"itemName": "Glooth Blade",
 			"timesDropped": 66,
-			"dropRate": 0.0070078572945423655
+			"dropRate": 0.006999681832643971
 		},
 		{
 			"itemName": "Glooth Amulet",
-			"timesDropped": 63,
-			"dropRate": 0.006689318326608622
+			"timesDropped": 64,
+			"dropRate": 0.006787570261957789
 		},
 		{
 			"itemName": "Glooth Axe",
 			"timesDropped": 62,
-			"dropRate": 0.006583138670630707
+			"dropRate": 0.006575458691271609
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 9,
-			"dropRate": 0.0009556169038012317
+			"dropRate": 0.0009545020680878142
 		}
 	]
 }

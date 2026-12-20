@@ -1,76 +1,76 @@
 {
 	"monsterName": "Rot Elemental",
-	"timesKilled": 7314,
+	"timesKilled": 7319,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 7314,
+			"timesDropped": 7319,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Glob of Glooth",
-			"timesDropped": 1033,
-			"dropRate": 0.14123598578069455
+			"timesDropped": 1034,
+			"dropRate": 0.141276130618937
 		},
 		{
 			"itemName": "Platinum Coin",
 			"timesDropped": 737,
-			"dropRate": 0.10076565490839486
+			"dropRate": 0.10069681650498702
 		},
 		{
 			"itemName": "Strong Mana Potion",
 			"timesDropped": 735,
-			"dropRate": 0.10049220672682527
+			"dropRate": 0.1004235551304823
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 709,
-			"dropRate": 0.09693738036642056
+			"timesDropped": 710,
+			"dropRate": 0.09700778794917339
 		},
 		{
 			"itemName": "Small Topaz",
 			"timesDropped": 398,
-			"dropRate": 0.05441618813234892
+			"dropRate": 0.054379013526438036
 		},
 		{
 			"itemName": "Small Sapphire",
 			"timesDropped": 386,
-			"dropRate": 0.05277549904293136
+			"dropRate": 0.052739445279409755
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 363,
-			"dropRate": 0.04963084495488105
+			"dropRate": 0.049596939472605545
 		},
 		{
 			"itemName": "Glooth Spear",
 			"timesDropped": 340,
-			"dropRate": 0.046486190866830736
+			"dropRate": 0.04645443366580134
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 100,
-			"dropRate": 0.013672409078479627
+			"dropRate": 0.013663068725235688
 		},
 		{
 			"itemName": "Glooth Axe",
 			"timesDropped": 10,
-			"dropRate": 0.0013672409078479629
+			"dropRate": 0.0013663068725235689
 		},
 		{
 			"itemName": "Green Gem",
 			"timesDropped": 6,
-			"dropRate": 0.0008203445447087777
+			"dropRate": 0.0008197841235141412
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 5,
-			"dropRate": 0.0006836204539239814
+			"dropRate": 0.0006831534362617844
 		},
 		{
 			"itemName": "Glooth Amulet",
 			"timesDropped": 4,
-			"dropRate": 0.0005468963631391851
+			"dropRate": 0.0005465227490094275
 		}
 	]
 }

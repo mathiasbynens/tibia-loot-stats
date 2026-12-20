@@ -1,66 +1,66 @@
 {
 	"monsterName": "Water Elemental",
-	"timesKilled": 1420,
+	"timesKilled": 1424,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1420,
+			"timesDropped": 1424,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
 			"timesDropped": 345,
-			"dropRate": 0.24295774647887325
+			"dropRate": 0.2422752808988764
 		},
 		{
 			"itemName": "Fish",
-			"timesDropped": 258,
-			"dropRate": 0.18169014084507043
+			"timesDropped": 260,
+			"dropRate": 0.18258426966292135
 		},
 		{
 			"itemName": "Strong Mana Potion",
 			"timesDropped": 158,
-			"dropRate": 0.11126760563380282
+			"dropRate": 0.11095505617977527
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 129,
-			"dropRate": 0.09084507042253522
+			"timesDropped": 130,
+			"dropRate": 0.09129213483146068
 		},
 		{
 			"itemName": "Small Diamond",
 			"timesDropped": 39,
-			"dropRate": 0.027464788732394368
+			"dropRate": 0.027387640449438203
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 23,
-			"dropRate": 0.01619718309859155
+			"dropRate": 0.016151685393258428
 		},
 		{
 			"itemName": "Rainbow Trout",
 			"timesDropped": 21,
-			"dropRate": 0.014788732394366197
+			"dropRate": 0.014747191011235955
 		},
 		{
 			"itemName": "Might Ring",
 			"timesDropped": 19,
-			"dropRate": 0.013380281690140845
+			"dropRate": 0.013342696629213483
 		},
 		{
 			"itemName": "Energy Ring",
 			"timesDropped": 15,
-			"dropRate": 0.01056338028169014
+			"dropRate": 0.010533707865168539
 		},
 		{
 			"itemName": "Green Perch",
 			"timesDropped": 14,
-			"dropRate": 0.009859154929577466
+			"dropRate": 0.009831460674157303
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 12,
-			"dropRate": 0.008450704225352112
+			"dropRate": 0.008426966292134831
 		}
 	]
 }
