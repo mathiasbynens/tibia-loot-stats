@@ -1,91 +1,91 @@
 {
 	"monsterName": "Hunter",
-	"timesKilled": 30500,
+	"timesKilled": 30501,
 	"items": [
 		{
 			"itemName": "Arrow",
-			"timesDropped": 25158,
-			"dropRate": 0.8248524590163935
+			"timesDropped": 25159,
+			"dropRate": 0.8248582013704469
 		},
 		{
 			"itemName": "Orange",
 			"timesDropped": 6130,
-			"dropRate": 0.20098360655737704
+			"dropRate": 0.2009770171469788
 		},
 		{
 			"itemName": "Roll",
 			"timesDropped": 3366,
-			"dropRate": 0.11036065573770491
+			"dropRate": 0.11035703747418117
 		},
 		{
 			"itemName": "Hunter's Quiver",
 			"timesDropped": 3093,
-			"dropRate": 0.10140983606557377
+			"dropRate": 0.10140651126192583
 		},
 		{
 			"itemName": "Bow",
 			"timesDropped": 1800,
-			"dropRate": 0.05901639344262295
+			"dropRate": 0.05901445854234287
 		},
 		{
 			"itemName": "Burst Arrow",
 			"timesDropped": 1590,
-			"dropRate": 0.05213114754098361
+			"dropRate": 0.05212943837906954
 		},
 		{
 			"itemName": "Brass Armor",
 			"timesDropped": 1560,
-			"dropRate": 0.051147540983606556
+			"dropRate": 0.05114586407003049
 		},
 		{
 			"itemName": "Brass Helmet",
 			"timesDropped": 1500,
-			"dropRate": 0.04918032786885246
+			"dropRate": 0.0491787154519524
 		},
 		{
 			"itemName": "Poison Arrow",
 			"timesDropped": 1320,
-			"dropRate": 0.043278688524590166
+			"dropRate": 0.043277269597718104
 		},
 		{
 			"itemName": "Dragon Necklace",
-			"timesDropped": 956,
-			"dropRate": 0.03134426229508197
+			"timesDropped": 957,
+			"dropRate": 0.03137602045834563
 		},
 		{
 			"itemName": "Torch",
 			"timesDropped": 945,
-			"dropRate": 0.030983606557377048
+			"dropRate": 0.03098259073473001
 		},
 		{
 			"itemName": "Sniper Gloves",
 			"timesDropped": 170,
-			"dropRate": 0.005573770491803279
+			"dropRate": 0.0055735877512212715
 		},
 		{
 			"itemName": "Deer Trophy",
 			"timesDropped": 131,
-			"dropRate": 0.004295081967213114
+			"dropRate": 0.004294941149470509
 		},
 		{
 			"itemName": "Small Ruby",
 			"timesDropped": 53,
-			"dropRate": 0.0017377049180327868
+			"dropRate": 0.0017376479459689847
 		},
 		{
 			"itemName": "Lion Trophy",
 			"timesDropped": 39,
-			"dropRate": 0.0012786885245901639
+			"dropRate": 0.0012786466017507623
 		},
 		{
 			"itemName": "Slingshot",
 			"timesDropped": 37,
-			"dropRate": 0.0012131147540983607
+			"dropRate": 0.001213074981148159
 		},
 		{
 			"itemName": "Wolf Trophy",
 			"timesDropped": 36,
-			"dropRate": 0.001180327868852459
+			"dropRate": 0.0011802891708468574
 		}
 	]
 }

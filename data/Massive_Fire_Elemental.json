@@ -1,56 +1,56 @@
 {
 	"monsterName": "Massive Fire Elemental",
-	"timesKilled": 1900,
+	"timesKilled": 1908,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1900,
+			"timesDropped": 1908,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 281,
-			"dropRate": 0.14789473684210527
+			"timesDropped": 283,
+			"dropRate": 0.14832285115303984
 		},
 		{
 			"itemName": "Small Ruby",
-			"timesDropped": 157,
-			"dropRate": 0.08263157894736842
+			"timesDropped": 158,
+			"dropRate": 0.08280922431865828
 		},
 		{
 			"itemName": "Rusted Armor",
 			"timesDropped": 153,
-			"dropRate": 0.08052631578947368
+			"dropRate": 0.08018867924528301
 		},
 		{
 			"itemName": "Might Ring",
-			"timesDropped": 65,
-			"dropRate": 0.034210526315789476
+			"timesDropped": 66,
+			"dropRate": 0.03459119496855346
 		},
 		{
 			"itemName": "Wand of Inferno",
-			"timesDropped": 56,
-			"dropRate": 0.029473684210526315
+			"timesDropped": 57,
+			"dropRate": 0.029874213836477988
 		},
 		{
 			"itemName": "Magma Amulet",
 			"timesDropped": 26,
-			"dropRate": 0.01368421052631579
+			"dropRate": 0.013626834381551363
 		},
 		{
 			"itemName": "Magma Boots",
-			"timesDropped": 16,
-			"dropRate": 0.008421052631578947
+			"timesDropped": 17,
+			"dropRate": 0.00890985324947589
 		},
 		{
 			"itemName": "Fire Sword",
 			"timesDropped": 8,
-			"dropRate": 0.004210526315789474
+			"dropRate": 0.0041928721174004195
 		},
 		{
 			"itemName": "Magma Legs",
 			"timesDropped": 4,
-			"dropRate": 0.002105263157894737
+			"dropRate": 0.0020964360587002098
 		}
 	]
 }

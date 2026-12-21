@@ -1,36 +1,36 @@
 {
 	"monsterName": "Blood Crab",
-	"timesKilled": 14088,
+	"timesKilled": 14115,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 12100,
-			"dropRate": 0.8588869960249857
+			"timesDropped": 12125,
+			"dropRate": 0.8590152320226709
 		},
 		{
 			"itemName": "Fish",
-			"timesDropped": 2298,
-			"dropRate": 0.1631175468483816
+			"timesDropped": 2306,
+			"dropRate": 0.16337229897272404
 		},
 		{
 			"itemName": "Bloody Pincers",
 			"timesDropped": 803,
-			"dropRate": 0.05699886428165815
+			"dropRate": 0.05688983351044988
 		},
 		{
 			"itemName": "Chain Armor",
 			"timesDropped": 720,
-			"dropRate": 0.05110732538330494
+			"dropRate": 0.05100956429330499
 		},
 		{
 			"itemName": "Brass Legs",
-			"timesDropped": 300,
-			"dropRate": 0.02129471890971039
+			"timesDropped": 301,
+			"dropRate": 0.02132483173928445
 		},
 		{
 			"itemName": "White Pearl",
 			"timesDropped": 81,
-			"dropRate": 0.005749574105621806
+			"dropRate": 0.005738575982996812
 		}
 	]
 }

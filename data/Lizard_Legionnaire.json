@@ -1,76 +1,76 @@
 {
 	"monsterName": "Lizard Legionnaire",
-	"timesKilled": 111817,
+	"timesKilled": 111827,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 105208,
-			"dropRate": 0.9408944972589142
+			"timesDropped": 105218,
+			"dropRate": 0.9408997827000635
 		},
 		{
 			"itemName": "Broken Halberd",
-			"timesDropped": 16719,
-			"dropRate": 0.1495210924993516
+			"timesDropped": 16721,
+			"dropRate": 0.1495256065172096
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 4374,
-			"dropRate": 0.03911748660758203
+			"timesDropped": 4375,
+			"dropRate": 0.03912293095585145
 		},
 		{
 			"itemName": "Legionnaire Flags",
-			"timesDropped": 2165,
-			"dropRate": 0.0193619932568393
+			"timesDropped": 2166,
+			"dropRate": 0.019369204217228396
 		},
 		{
 			"itemName": "Bunch of Ripe Rice",
 			"timesDropped": 2150,
-			"dropRate": 0.01922784549755404
+			"dropRate": 0.019226126069732712
 		},
 		{
 			"itemName": "Lizard Leather",
 			"timesDropped": 1103,
-			"dropRate": 0.00986433189944284
+			"dropRate": 0.009863449792983805
+		},
+		{
+			"itemName": "Lizard Scale",
+			"timesDropped": 1086,
+			"dropRate": 0.00971142926126964
 		},
 		{
 			"itemName": "Zaoan Halberd",
 			"timesDropped": 1086,
-			"dropRate": 0.009712297772252878
-		},
-		{
-			"itemName": "Lizard Scale",
-			"timesDropped": 1085,
-			"dropRate": 0.009703354588300527
+			"dropRate": 0.00971142926126964
 		},
 		{
 			"itemName": "Small Diamond",
 			"timesDropped": 1074,
-			"dropRate": 0.00960497956482467
+			"dropRate": 0.009604120650647877
 		},
 		{
 			"itemName": "Drakinata",
-			"timesDropped": 802,
-			"dropRate": 0.0071724335297852744
+			"timesDropped": 803,
+			"dropRate": 0.007180734527439706
 		},
 		{
 			"itemName": "Red Lantern",
 			"timesDropped": 576,
-			"dropRate": 0.005151273956554013
+			"dropRate": 0.0051508133098446705
 		},
 		{
 			"itemName": "Zaoan Shoes",
-			"timesDropped": 481,
-			"dropRate": 0.004301671481080694
+			"timesDropped": 482,
+			"dropRate": 0.00431022919330752
 		},
 		{
 			"itemName": "Zaoan Armor",
 			"timesDropped": 72,
-			"dropRate": 0.0006439092445692516
+			"dropRate": 0.0006438516637305838
 		},
 		{
 			"itemName": "Lizard Trophy",
 			"timesDropped": 16,
-			"dropRate": 0.00014309094323761146
+			"dropRate": 0.0001430781474956853
 		}
 	]
 }

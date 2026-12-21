@@ -1,31 +1,26 @@
 {
 	"monsterName": "Crocodile",
-	"timesKilled": 110725,
+	"timesKilled": 110729,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 55220,
-			"dropRate": 0.498713027771506
+			"timesDropped": 55223,
+			"dropRate": 0.4987221053201962
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 44146,
-			"dropRate": 0.39869948069541655
+			"timesDropped": 44150,
+			"dropRate": 0.39872120221441537
 		},
 		{
 			"itemName": "Piece of Crocodile Leather",
-			"timesDropped": 22239,
-			"dropRate": 0.20084895010160306
+			"timesDropped": 22241,
+			"dropRate": 0.20085975670330267
 		},
 		{
 			"itemName": "Crocodile Boots",
 			"timesDropped": 93,
-			"dropRate": 0.0008399187175434635
-		},
-		{
-			"itemName": "Ham (Anniversary Calendar Bonus)",
-			"timesDropped": 1,
-			"dropRate": 0.000009031384059607134
+			"dropRate": 0.0008398883761254956
 		}
 	]
 }

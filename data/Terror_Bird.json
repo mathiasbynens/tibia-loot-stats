@@ -1,46 +1,46 @@
 {
 	"monsterName": "Terror Bird",
-	"timesKilled": 10861,
+	"timesKilled": 10863,
 	"items": [
 		{
 			"itemName": "Gold Coin",
 			"timesDropped": 8929,
-			"dropRate": 0.8221158272718903
+			"dropRate": 0.8219644665377889
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 5340,
-			"dropRate": 0.4916674339379431
+			"timesDropped": 5342,
+			"dropRate": 0.4917610236582896
 		},
 		{
 			"itemName": "Terrorbird Beak",
 			"timesDropped": 1099,
-			"dropRate": 0.1011877359359175
+			"dropRate": 0.10116910614010863
 		},
 		{
 			"itemName": "Worm",
 			"timesDropped": 1059,
-			"dropRate": 0.09750483380904153
+			"dropRate": 0.09748688207677438
 		},
 		{
 			"itemName": "Colourful Feather",
 			"timesDropped": 320,
-			"dropRate": 0.029463217015007825
+			"dropRate": 0.029457792506674033
 		},
 		{
 			"itemName": "Health Potion",
 			"timesDropped": 85,
-			"dropRate": 0.007826167019611453
+			"dropRate": 0.00782472613458529
 		},
 		{
 			"itemName": "Seeds",
 			"timesDropped": 30,
-			"dropRate": 0.002762176595156984
+			"dropRate": 0.0027616680475006906
 		},
 		{
 			"itemName": "Feather Headdress",
 			"timesDropped": 13,
-			"dropRate": 0.001196943191234693
+			"dropRate": 0.0011967228205836326
 		}
 	]
 }

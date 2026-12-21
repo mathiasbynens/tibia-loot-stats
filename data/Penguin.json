@@ -1,21 +1,21 @@
 {
 	"monsterName": "Penguin",
-	"timesKilled": 34687,
+	"timesKilled": 34696,
 	"items": [
 		{
 			"itemName": "Fish",
 			"timesDropped": 2768,
-			"dropRate": 0.0797993484590769
+			"dropRate": 0.07977864883560065
 		},
 		{
 			"itemName": "Green Perch",
 			"timesDropped": 41,
-			"dropRate": 0.001181999019805691
+			"dropRate": 0.0011816924141111367
 		},
 		{
 			"itemName": "Rainbow Trout",
 			"timesDropped": 21,
-			"dropRate": 0.0006054141320955978
+			"dropRate": 0.0006052570901544847
 		}
 	]
 }

@@ -1,61 +1,61 @@
 {
 	"monsterName": "Thornback Tortoise",
-	"timesKilled": 14721,
+	"timesKilled": 14797,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 12931,
-			"dropRate": 0.8784049996603491
+			"timesDropped": 13001,
+			"dropRate": 0.878624045414611
 		},
 		{
 			"itemName": "Thorn",
-			"timesDropped": 2213,
-			"dropRate": 0.15032946131376945
+			"timesDropped": 2225,
+			"dropRate": 0.15036831790227748
 		},
 		{
 			"itemName": "Fish",
-			"timesDropped": 1501,
-			"dropRate": 0.10196318184905917
+			"timesDropped": 1508,
+			"dropRate": 0.10191254984118403
 		},
 		{
 			"itemName": "Health Potion",
 			"timesDropped": 225,
-			"dropRate": 0.015284287752190748
+			"dropRate": 0.015205784956410083
 		},
 		{
 			"itemName": "White Pearl",
-			"timesDropped": 192,
-			"dropRate": 0.013042592215202771
+			"timesDropped": 193,
+			"dropRate": 0.013043184429276204
 		},
 		{
 			"itemName": "White Mushroom",
-			"timesDropped": 170,
-			"dropRate": 0.011548128523877455
+			"timesDropped": 172,
+			"dropRate": 0.011623977833344597
 		},
 		{
 			"itemName": "Turtle Shell",
-			"timesDropped": 150,
-			"dropRate": 0.010189525168127165
+			"timesDropped": 152,
+			"dropRate": 0.010272352503885923
 		},
 		{
 			"itemName": "Tortoise Egg",
-			"timesDropped": 136,
-			"dropRate": 0.009238502819101962
+			"timesDropped": 137,
+			"dropRate": 0.009258633506791918
 		},
 		{
 			"itemName": "Brown Mushroom",
-			"timesDropped": 97,
-			"dropRate": 0.0065892262753889
+			"timesDropped": 98,
+			"dropRate": 0.006622964114347503
 		},
 		{
 			"itemName": "Black Pearl",
-			"timesDropped": 92,
-			"dropRate": 0.006249575436451328
+			"timesDropped": 93,
+			"dropRate": 0.0062850577819828345
 		},
 		{
 			"itemName": "War Hammer",
 			"timesDropped": 47,
-			"dropRate": 0.0031927178860131785
+			"dropRate": 0.003176319524227884
 		}
 	]
 }

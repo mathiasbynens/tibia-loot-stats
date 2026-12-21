@@ -1,66 +1,66 @@
 {
 	"monsterName": "Gladiator",
-	"timesKilled": 10538,
+	"timesKilled": 10584,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 5221,
-			"dropRate": 0.4954450559878535
+			"timesDropped": 5244,
+			"dropRate": 0.4954648526077097
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 2054,
-			"dropRate": 0.19491364585310306
+			"timesDropped": 2062,
+			"dropRate": 0.19482237339380196
 		},
 		{
 			"itemName": "Sword",
-			"timesDropped": 1298,
-			"dropRate": 0.12317327766179541
+			"timesDropped": 1304,
+			"dropRate": 0.12320483749055178
 		},
 		{
 			"itemName": "Mace",
-			"timesDropped": 1068,
-			"dropRate": 0.10134750427026001
+			"timesDropped": 1073,
+			"dropRate": 0.10137944066515495
 		},
 		{
 			"itemName": "Plate Shield",
-			"timesDropped": 1060,
-			"dropRate": 0.10058834693490226
+			"timesDropped": 1064,
+			"dropRate": 0.10052910052910052
 		},
 		{
 			"itemName": "Chain Helmet",
-			"timesDropped": 521,
-			"dropRate": 0.04944012146517366
+			"timesDropped": 526,
+			"dropRate": 0.049697656840513985
 		},
 		{
 			"itemName": "Brass Armor",
 			"timesDropped": 269,
-			"dropRate": 0.02552666540140444
+			"dropRate": 0.025415721844293273
 		},
 		{
 			"itemName": "Steel Shield",
 			"timesDropped": 104,
-			"dropRate": 0.009869045359650788
+			"dropRate": 0.009826152683295541
 		},
 		{
 			"itemName": "Iron Helmet",
 			"timesDropped": 60,
-			"dropRate": 0.005693680015183147
+			"dropRate": 0.005668934240362812
 		},
 		{
 			"itemName": "Belted Cape",
 			"timesDropped": 47,
-			"dropRate": 0.004460049345226798
+			"dropRate": 0.004440665154950869
 		},
 		{
 			"itemName": "Gold Coins (Bounty Talisman Effect: More Loot)",
 			"timesDropped": 2,
-			"dropRate": 0.0001897893338394382
+			"dropRate": 0.0001889644746787604
 		},
 		{
 			"itemName": "Sword (Bounty Talisman Effect: More Loot)",
 			"timesDropped": 1,
-			"dropRate": 0.0000948946669197191
+			"dropRate": 0.0000944822373393802
 		}
 	]
 }
