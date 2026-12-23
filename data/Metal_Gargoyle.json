@@ -1,81 +1,81 @@
 {
 	"monsterName": "Metal Gargoyle",
-	"timesKilled": 12686,
+	"timesKilled": 12711,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 12557,
-			"dropRate": 0.9898313101056283
+			"timesDropped": 12582,
+			"dropRate": 0.9898513098890724
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 5029,
-			"dropRate": 0.3964212517736087
+			"timesDropped": 5040,
+			"dropRate": 0.3965069624734482
 		},
 		{
 			"itemName": "Metal Jaw",
-			"timesDropped": 2018,
-			"dropRate": 0.15907299385148982
+			"timesDropped": 2023,
+			"dropRate": 0.15915348910392574
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 990,
-			"dropRate": 0.07803878291029481
+			"timesDropped": 995,
+			"dropRate": 0.07827865628196051
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 974,
-			"dropRate": 0.07677755005517893
+			"timesDropped": 976,
+			"dropRate": 0.0767838879710487
 		},
 		{
 			"itemName": "Metal Spats",
 			"timesDropped": 339,
-			"dropRate": 0.026722371117767617
+			"dropRate": 0.026669813547321217
 		},
 		{
 			"itemName": "Bronze Gear Wheel",
-			"timesDropped": 296,
-			"dropRate": 0.0233328078196437
+			"timesDropped": 299,
+			"dropRate": 0.023522932892770042
 		},
 		{
 			"itemName": "Slightly Rusted Armor",
-			"timesDropped": 288,
-			"dropRate": 0.022702191392085763
+			"timesDropped": 289,
+			"dropRate": 0.022736212729132246
 		},
 		{
 			"itemName": "Shiny Stone",
 			"timesDropped": 166,
-			"dropRate": 0.01308529087182721
+			"dropRate": 0.013059554716387381
 		},
 		{
 			"itemName": "Alloy Legs",
 			"timesDropped": 112,
-			"dropRate": 0.00882862998581113
+			"dropRate": 0.008811265832743293
 		},
 		{
 			"itemName": "Underworld Rod",
 			"timesDropped": 112,
-			"dropRate": 0.00882862998581113
+			"dropRate": 0.008811265832743293
 		},
 		{
 			"itemName": "Metal Bat",
 			"timesDropped": 107,
-			"dropRate": 0.00843449471858742
+			"dropRate": 0.008417905750924395
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 61,
-			"dropRate": 0.004808450260129276
+			"dropRate": 0.004798992998190543
 		},
 		{
 			"itemName": "Iron Ore",
 			"timesDropped": 52,
-			"dropRate": 0.004099006779126596
+			"dropRate": 0.004090944850916529
 		},
 		{
 			"itemName": "Energy Ring",
 			"timesDropped": 48,
-			"dropRate": 0.0037836985653476275
+			"dropRate": 0.003776256785461411
 		}
 	]
 }

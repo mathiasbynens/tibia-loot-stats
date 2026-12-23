@@ -1,76 +1,76 @@
 {
 	"monsterName": "Rot Elemental",
-	"timesKilled": 7319,
+	"timesKilled": 7331,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 7319,
+			"timesDropped": 7331,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Glob of Glooth",
-			"timesDropped": 1034,
-			"dropRate": 0.141276130618937
+			"timesDropped": 1035,
+			"dropRate": 0.14118128495430365
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 737,
-			"dropRate": 0.10069681650498702
+			"timesDropped": 738,
+			"dropRate": 0.10066839448915564
 		},
 		{
 			"itemName": "Strong Mana Potion",
 			"timesDropped": 735,
-			"dropRate": 0.1004235551304823
+			"dropRate": 0.10025917337334607
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 710,
-			"dropRate": 0.09700778794917339
+			"dropRate": 0.09684899740826626
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 398,
-			"dropRate": 0.054379013526438036
+			"timesDropped": 399,
+			"dropRate": 0.05442640840267358
 		},
 		{
 			"itemName": "Small Sapphire",
 			"timesDropped": 386,
-			"dropRate": 0.052739445279409755
+			"dropRate": 0.05265311690083208
 		},
 		{
 			"itemName": "Small Emerald",
-			"timesDropped": 363,
-			"dropRate": 0.049596939472605545
+			"timesDropped": 364,
+			"dropRate": 0.04965216205156186
 		},
 		{
 			"itemName": "Glooth Spear",
 			"timesDropped": 340,
-			"dropRate": 0.04645443366580134
+			"dropRate": 0.04637839312508525
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 100,
-			"dropRate": 0.013663068725235688
+			"dropRate": 0.013640703860319193
 		},
 		{
 			"itemName": "Glooth Axe",
 			"timesDropped": 10,
-			"dropRate": 0.0013663068725235689
+			"dropRate": 0.0013640703860319193
 		},
 		{
 			"itemName": "Green Gem",
 			"timesDropped": 6,
-			"dropRate": 0.0008197841235141412
+			"dropRate": 0.0008184422316191515
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 5,
-			"dropRate": 0.0006831534362617844
+			"dropRate": 0.0006820351930159597
 		},
 		{
 			"itemName": "Glooth Amulet",
 			"timesDropped": 4,
-			"dropRate": 0.0005465227490094275
+			"dropRate": 0.0005456281544127677
 		}
 	]
 }

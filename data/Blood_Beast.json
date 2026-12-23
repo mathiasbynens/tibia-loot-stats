@@ -1,71 +1,71 @@
 {
 	"monsterName": "Blood Beast",
-	"timesKilled": 9429,
+	"timesKilled": 9553,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 9429,
+			"timesDropped": 9553,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Slime Heart",
-			"timesDropped": 1894,
-			"dropRate": 0.20086965743981333
+			"timesDropped": 1919,
+			"dropRate": 0.20087930493038836
 		},
 		{
 			"itemName": "Poisoned Fang",
-			"timesDropped": 1483,
-			"dropRate": 0.15728072966380316
+			"timesDropped": 1500,
+			"dropRate": 0.15701873756934995
 		},
 		{
 			"itemName": "Viper Star",
-			"timesDropped": 743,
-			"dropRate": 0.07879944850991621
+			"timesDropped": 754,
+			"dropRate": 0.07892808541819324
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 680,
-			"dropRate": 0.07211793403330152
+			"timesDropped": 692,
+			"dropRate": 0.07243797759866011
 		},
 		{
 			"itemName": "Poisonous Slime",
-			"timesDropped": 440,
-			"dropRate": 0.04666454555095981
+			"timesDropped": 446,
+			"dropRate": 0.04668690463728672
 		},
 		{
 			"itemName": "Glooth Steak",
-			"timesDropped": 331,
-			"dropRate": 0.035104464948562945
+			"timesDropped": 333,
+			"dropRate": 0.03485815974039569
 		},
 		{
 			"itemName": "Glooth Spear",
-			"timesDropped": 97,
-			"dropRate": 0.010287411178279774
+			"timesDropped": 98,
+			"dropRate": 0.01025855752119753
 		},
 		{
 			"itemName": "Glooth Club",
-			"timesDropped": 68,
-			"dropRate": 0.007211793403330152
+			"timesDropped": 69,
+			"dropRate": 0.007222861928190097
 		},
 		{
 			"itemName": "Glooth Blade",
 			"timesDropped": 66,
-			"dropRate": 0.006999681832643971
+			"dropRate": 0.006908824453051398
 		},
 		{
 			"itemName": "Glooth Amulet",
-			"timesDropped": 64,
-			"dropRate": 0.006787570261957789
+			"timesDropped": 65,
+			"dropRate": 0.0068041452946718305
 		},
 		{
 			"itemName": "Glooth Axe",
-			"timesDropped": 62,
-			"dropRate": 0.006575458691271609
+			"timesDropped": 63,
+			"dropRate": 0.006594786977912698
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 9,
-			"dropRate": 0.0009545020680878142
+			"dropRate": 0.0009421124254160996
 		}
 	]
 }

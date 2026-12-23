@@ -1,31 +1,31 @@
 {
 	"monsterName": "Carrion Worm",
-	"timesKilled": 27954,
+	"timesKilled": 27970,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 16138,
-			"dropRate": 0.5773055734420834
+			"timesDropped": 16146,
+			"dropRate": 0.57726135144798
 		},
 		{
 			"itemName": "Carrion Worm Fang",
-			"timesDropped": 2783,
-			"dropRate": 0.09955641410889318
+			"timesDropped": 2785,
+			"dropRate": 0.0995709688952449
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 2699,
-			"dropRate": 0.09655147742720183
+			"timesDropped": 2702,
+			"dropRate": 0.09660350375402217
 		},
 		{
 			"itemName": "Worm",
 			"timesDropped": 575,
-			"dropRate": 0.02056950704729198
+			"dropRate": 0.020557740436181624
 		},
 		{
 			"itemName": "Coal",
 			"timesDropped": 60,
-			"dropRate": 0.0021463833440652502
+			"dropRate": 0.0021451555237754737
 		}
 	]
 }

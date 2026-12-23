@@ -1,41 +1,41 @@
 {
 	"monsterName": "Scarab",
-	"timesKilled": 102089,
+	"timesKilled": 102101,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 89118,
-			"dropRate": 0.8729441957507665
+			"timesDropped": 89129,
+			"dropRate": 0.8729493344825222
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 40766,
-			"dropRate": 0.39931824192616244
+			"timesDropped": 40771,
+			"dropRate": 0.39932028089832616
 		},
 		{
 			"itemName": "Piece of Scarab Shell",
 			"timesDropped": 5141,
-			"dropRate": 0.05035802094251095
+			"dropRate": 0.05035210233004574
 		},
 		{
 			"itemName": "Scarab Coin",
-			"timesDropped": 1125,
-			"dropRate": 0.01101979645211531
+			"timesDropped": 1126,
+			"dropRate": 0.011028295511307431
 		},
 		{
 			"itemName": "Small Amethyst",
 			"timesDropped": 518,
-			"dropRate": 0.005074004055285094
+			"dropRate": 0.0050734077041361
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 351,
-			"dropRate": 0.003438176493059977
+			"dropRate": 0.0034377724018373962
 		},
 		{
 			"itemName": "Daramian Mace",
-			"timesDropped": 307,
-			"dropRate": 0.003007180009599467
+			"timesDropped": 308,
+			"dropRate": 0.0030166207970538975
 		}
 	]
 }

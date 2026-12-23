@@ -1,81 +1,81 @@
 {
 	"monsterName": "Demon Skeleton",
-	"timesKilled": 8617,
+	"timesKilled": 8626,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 8401,
-			"dropRate": 0.9749332714401764
+			"timesDropped": 8409,
+			"dropRate": 0.9748434964062138
 		},
 		{
 			"itemName": "Demonic Skeletal Hand",
 			"timesDropped": 1046,
-			"dropRate": 0.12138795404433098
+			"dropRate": 0.121261303037329
 		},
 		{
 			"itemName": "Throwing Star",
-			"timesDropped": 833,
-			"dropRate": 0.0966693744922827
+			"timesDropped": 834,
+			"dropRate": 0.09668444238349178
 		},
 		{
 			"itemName": "Health Potion",
 			"timesDropped": 804,
-			"dropRate": 0.09330393408378786
+			"dropRate": 0.09320658474379782
 		},
 		{
 			"itemName": "Torch",
-			"timesDropped": 444,
-			"dropRate": 0.05152605315074852
+			"timesDropped": 445,
+			"dropRate": 0.05158822165546024
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 436,
-			"dropRate": 0.050597655796680976
+			"timesDropped": 438,
+			"dropRate": 0.050776721539531645
 		},
 		{
 			"itemName": "Battle Shield",
 			"timesDropped": 402,
-			"dropRate": 0.04665196704189393
+			"dropRate": 0.04660329237189891
 		},
 		{
 			"itemName": "Battle Hammer",
 			"timesDropped": 350,
-			"dropRate": 0.04061738424045491
+			"dropRate": 0.0405750057964294
 		},
 		{
 			"itemName": "Iron Helmet",
 			"timesDropped": 317,
-			"dropRate": 0.03678774515492631
+			"dropRate": 0.036749362392766056
 		},
 		{
 			"itemName": "Black Pearl",
 			"timesDropped": 252,
-			"dropRate": 0.02924451665312754
+			"dropRate": 0.02921400417342917
 		},
 		{
 			"itemName": "Small Ruby",
-			"timesDropped": 116,
-			"dropRate": 0.013461761633979344
+			"timesDropped": 117,
+			"dropRate": 0.0135636447948064
 		},
 		{
 			"itemName": "Mysterious Fetish",
 			"timesDropped": 48,
-			"dropRate": 0.005570384124405245
+			"dropRate": 0.005564572223510317
 		},
 		{
 			"itemName": "Mind Stone",
 			"timesDropped": 43,
-			"dropRate": 0.004990135778113032
+			"dropRate": 0.004984929283561326
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 5,
-			"dropRate": 0.0005802483462922131
+			"dropRate": 0.0005796429399489915
 		},
 		{
 			"itemName": "Guardian Shield",
 			"timesDropped": 4,
-			"dropRate": 0.00046419867703377044
+			"dropRate": 0.0004637143519591931
 		}
 	]
 }

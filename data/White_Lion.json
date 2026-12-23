@@ -1,71 +1,71 @@
 {
 	"monsterName": "White Lion",
-	"timesKilled": 10678,
+	"timesKilled": 10709,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 10678,
+			"timesDropped": 10709,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Great Spirit Potion",
-			"timesDropped": 2592,
-			"dropRate": 0.24274208653305862
+			"timesDropped": 2598,
+			"dropRate": 0.24259968251003827
 		},
 		{
 			"itemName": "Lion's Mane",
-			"timesDropped": 2031,
-			"dropRate": 0.19020415808203783
+			"timesDropped": 2037,
+			"dropRate": 0.19021383882715473
 		},
 		{
 			"itemName": "Axe",
-			"timesDropped": 1616,
-			"dropRate": 0.15133920209777113
+			"timesDropped": 1620,
+			"dropRate": 0.151274628816883
 		},
 		{
 			"itemName": "Terra Boots",
-			"timesDropped": 1582,
-			"dropRate": 0.14815508522195167
+			"timesDropped": 1587,
+			"dropRate": 0.1481931086002428
 		},
 		{
 			"itemName": "Leather Boots",
-			"timesDropped": 1553,
-			"dropRate": 0.1454392208278704
+			"timesDropped": 1557,
+			"dropRate": 0.14539172658511532
 		},
 		{
 			"itemName": "Twin Hooks",
-			"timesDropped": 1361,
-			"dropRate": 0.1274583255291253
+			"timesDropped": 1364,
+			"dropRate": 0.1273695022877953
 		},
 		{
 			"itemName": "Green Crystal Shard",
-			"timesDropped": 607,
-			"dropRate": 0.0568458512830118
+			"timesDropped": 611,
+			"dropRate": 0.057054813708095994
 		},
 		{
 			"itemName": "Cyan Crystal Fragment",
 			"timesDropped": 474,
-			"dropRate": 0.04439033526877693
+			"dropRate": 0.04426183583901391
 		},
 		{
 			"itemName": "War Hammer",
-			"timesDropped": 374,
-			"dropRate": 0.03502528563401386
+			"timesDropped": 375,
+			"dropRate": 0.03501727518909328
 		},
 		{
 			"itemName": "Yellow Gem",
 			"timesDropped": 292,
-			"dropRate": 0.027345944933508146
+			"dropRate": 0.02726678494724064
 		},
 		{
 			"itemName": "Green Crystal Fragment",
 			"timesDropped": 209,
-			"dropRate": 0.019572953736654804
+			"dropRate": 0.01951629470538799
 		},
 		{
 			"itemName": "Combat Knife",
 			"timesDropped": 208,
-			"dropRate": 0.019479303240307173
+			"dropRate": 0.019422915304883742
 		}
 	]
 }

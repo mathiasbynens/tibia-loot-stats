@@ -1,131 +1,131 @@
 {
 	"monsterName": "Minotaur Amazon",
-	"timesKilled": 10439,
+	"timesKilled": 10481,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 10439,
+			"timesDropped": 10481,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 6824,
-			"dropRate": 0.65370246192164
+			"timesDropped": 6851,
+			"dropRate": 0.6536590020036256
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 6227,
-			"dropRate": 0.5965130759651308
+			"timesDropped": 6252,
+			"dropRate": 0.5965079667970613
 		},
 		{
 			"itemName": "Cowbell",
-			"timesDropped": 2033,
-			"dropRate": 0.19475045502442762
+			"timesDropped": 2038,
+			"dropRate": 0.19444709474286806
 		},
 		{
 			"itemName": "Minotaur Leather",
-			"timesDropped": 1714,
-			"dropRate": 0.1641919724111505
+			"timesDropped": 1721,
+			"dropRate": 0.16420188913271636
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 757,
-			"dropRate": 0.07251652457131909
+			"timesDropped": 759,
+			"dropRate": 0.07241675412651465
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 734,
-			"dropRate": 0.07031324839544018
+			"timesDropped": 736,
+			"dropRate": 0.07022230703177178
 		},
 		{
 			"itemName": "Great Health Potion",
-			"timesDropped": 716,
-			"dropRate": 0.06858894530127407
+			"timesDropped": 718,
+			"dropRate": 0.06850491365327736
 		},
 		{
 			"itemName": "Small Topaz",
-			"timesDropped": 549,
-			"dropRate": 0.05259124437206629
+			"timesDropped": 553,
+			"dropRate": 0.052762141017078525
 		},
 		{
 			"itemName": "Small Ruby",
-			"timesDropped": 530,
-			"dropRate": 0.05077114666155762
+			"timesDropped": 535,
+			"dropRate": 0.051044747638584104
 		},
 		{
 			"itemName": "Minotaur Horn",
-			"timesDropped": 528,
-			"dropRate": 0.0505795574288725
+			"timesDropped": 533,
+			"dropRate": 0.05085392615208473
 		},
 		{
 			"itemName": "Small Amethyst",
-			"timesDropped": 508,
-			"dropRate": 0.04866366510202127
+			"timesDropped": 513,
+			"dropRate": 0.04894571128709092
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 475,
-			"dropRate": 0.045502442762716734
+			"dropRate": 0.04532010304360271
 		},
 		{
 			"itemName": "Mino Shield",
-			"timesDropped": 401,
-			"dropRate": 0.03841364115336718
+			"timesDropped": 403,
+			"dropRate": 0.038450529529625035
 		},
 		{
 			"itemName": "Assassin Star",
-			"timesDropped": 318,
-			"dropRate": 0.030462687996934572
+			"timesDropped": 320,
+			"dropRate": 0.030531437839900772
 		},
 		{
 			"itemName": "Ring of Healing",
-			"timesDropped": 272,
-			"dropRate": 0.02605613564517674
+			"timesDropped": 273,
+			"dropRate": 0.026047132907165347
 		},
 		{
 			"itemName": "Mino Lance",
-			"timesDropped": 178,
-			"dropRate": 0.017051441708975955
+			"timesDropped": 179,
+			"dropRate": 0.017078523041694493
 		},
 		{
 			"itemName": "Bullseye Potion",
-			"timesDropped": 90,
-			"dropRate": 0.00862151547083054
+			"timesDropped": 91,
+			"dropRate": 0.008682377635721782
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 89,
-			"dropRate": 0.008525720854487977
+			"dropRate": 0.008491556149222403
 		},
 		{
 			"itemName": "Warrior Helmet",
 			"timesDropped": 71,
-			"dropRate": 0.00680141776032187
+			"dropRate": 0.006774162770727984
 		},
 		{
 			"itemName": "Gold Ingot",
 			"timesDropped": 69,
-			"dropRate": 0.006609828527636747
+			"dropRate": 0.0065833412842286046
+		},
+		{
+			"itemName": "Red Piece of Cloth",
+			"timesDropped": 59,
+			"dropRate": 0.005629233851731705
 		},
 		{
 			"itemName": "Yellow Gem",
 			"timesDropped": 59,
-			"dropRate": 0.005651882364211131
-		},
-		{
-			"itemName": "Red Piece of Cloth",
-			"timesDropped": 58,
-			"dropRate": 0.0055560877478685695
+			"dropRate": 0.005629233851731705
 		},
 		{
 			"itemName": "Red Gem",
 			"timesDropped": 51,
-			"dropRate": 0.004885525433470639
+			"dropRate": 0.004865947905734185
 		},
 		{
 			"itemName": "Minotaur Trophy",
 			"timesDropped": 30,
-			"dropRate": 0.0028738384902768466
+			"dropRate": 0.0028623222974906975
 		}
 	]
 }
