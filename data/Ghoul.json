@@ -1,71 +1,71 @@
 {
 	"monsterName": "Ghoul",
-	"timesKilled": 11984,
+	"timesKilled": 12004,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 8333,
-			"dropRate": 0.6953437917222964
+			"timesDropped": 8349,
+			"dropRate": 0.695518160613129
 		},
 		{
 			"itemName": "Rotten Piece of Cloth",
-			"timesDropped": 1769,
-			"dropRate": 0.14761348464619492
+			"timesDropped": 1774,
+			"dropRate": 0.14778407197600799
 		},
 		{
 			"itemName": "Worm",
-			"timesDropped": 1203,
-			"dropRate": 0.10038384512683578
+			"timesDropped": 1205,
+			"dropRate": 0.10038320559813396
 		},
 		{
 			"itemName": "Ghoul Snack",
-			"timesDropped": 595,
-			"dropRate": 0.04964953271028037
+			"timesDropped": 596,
+			"dropRate": 0.04965011662779074
 		},
 		{
 			"itemName": "Torch",
 			"timesDropped": 558,
-			"dropRate": 0.04656208277703605
+			"dropRate": 0.04648450516494502
 		},
 		{
 			"itemName": "Heavy Old Tome",
 			"timesDropped": 273,
-			"dropRate": 0.0227803738317757
+			"dropRate": 0.022742419193602134
 		},
 		{
 			"itemName": "Scale Armor",
 			"timesDropped": 127,
-			"dropRate": 0.010597463284379173
+			"dropRate": 0.010579806731089637
 		},
 		{
 			"itemName": "Pile of Grave Earth",
 			"timesDropped": 125,
-			"dropRate": 0.010430574098798398
+			"dropRate": 0.010413195601466177
 		},
 		{
 			"itemName": "Viking Helmet",
-			"timesDropped": 106,
-			"dropRate": 0.008845126835781042
+			"timesDropped": 107,
+			"dropRate": 0.008913695434855049
 		},
 		{
 			"itemName": "Brown Piece of Cloth",
 			"timesDropped": 105,
-			"dropRate": 0.008761682242990653
+			"dropRate": 0.008747084305231589
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 34,
-			"dropRate": 0.0028371161548731644
+			"dropRate": 0.0028323892035988004
 		},
 		{
 			"itemName": "Skull",
 			"timesDropped": 32,
-			"dropRate": 0.0026702269692923898
+			"dropRate": 0.0026657780739753416
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 3,
-			"dropRate": 0.00025033377837116157
+			"dropRate": 0.00024991669443518826
 		}
 	]
 }

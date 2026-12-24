@@ -1,26 +1,26 @@
 {
 	"monsterName": "Noble Lion",
-	"timesKilled": 4118,
+	"timesKilled": 4130,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 4118,
+			"timesDropped": 4130,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 1059,
-			"dropRate": 0.25716367168528415
+			"timesDropped": 1062,
+			"dropRate": 0.2571428571428571
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 989,
-			"dropRate": 0.24016512870325402
+			"timesDropped": 991,
+			"dropRate": 0.23995157384987895
 		},
 		{
 			"itemName": "Lion's Mane",
-			"timesDropped": 832,
-			"dropRate": 0.2020398251578436
+			"timesDropped": 834,
+			"dropRate": 0.2019370460048426
 		}
 	]
 }

@@ -1,71 +1,71 @@
 {
 	"monsterName": "White Lion",
-	"timesKilled": 10709,
+	"timesKilled": 10722,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 10709,
+			"timesDropped": 10722,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Great Spirit Potion",
-			"timesDropped": 2598,
-			"dropRate": 0.24259968251003827
+			"timesDropped": 2603,
+			"dropRate": 0.24277187091960456
 		},
 		{
 			"itemName": "Lion's Mane",
-			"timesDropped": 2037,
-			"dropRate": 0.19021383882715473
+			"timesDropped": 2038,
+			"dropRate": 0.19007647826897967
 		},
 		{
 			"itemName": "Axe",
-			"timesDropped": 1620,
-			"dropRate": 0.151274628816883
+			"timesDropped": 1621,
+			"dropRate": 0.15118448050736802
 		},
 		{
 			"itemName": "Terra Boots",
-			"timesDropped": 1587,
-			"dropRate": 0.1481931086002428
+			"timesDropped": 1589,
+			"dropRate": 0.14819996269352734
 		},
 		{
 			"itemName": "Leather Boots",
-			"timesDropped": 1557,
-			"dropRate": 0.14539172658511532
+			"timesDropped": 1560,
+			"dropRate": 0.1454952434247342
 		},
 		{
 			"itemName": "Twin Hooks",
 			"timesDropped": 1364,
-			"dropRate": 0.1273695022877953
+			"dropRate": 0.1272150718149599
 		},
 		{
 			"itemName": "Green Crystal Shard",
-			"timesDropped": 611,
-			"dropRate": 0.057054813708095994
+			"timesDropped": 613,
+			"dropRate": 0.05717216937138594
 		},
 		{
 			"itemName": "Cyan Crystal Fragment",
 			"timesDropped": 474,
-			"dropRate": 0.04426183583901391
+			"dropRate": 0.04420817011751539
 		},
 		{
 			"itemName": "War Hammer",
-			"timesDropped": 375,
-			"dropRate": 0.03501727518909328
+			"timesDropped": 376,
+			"dropRate": 0.03506808431262824
 		},
 		{
 			"itemName": "Yellow Gem",
 			"timesDropped": 292,
-			"dropRate": 0.02726678494724064
+			"dropRate": 0.0272337250512964
+		},
+		{
+			"itemName": "Combat Knife",
+			"timesDropped": 209,
+			"dropRate": 0.019492631971647082
 		},
 		{
 			"itemName": "Green Crystal Fragment",
 			"timesDropped": 209,
-			"dropRate": 0.01951629470538799
-		},
-		{
-			"itemName": "Combat Knife",
-			"timesDropped": 208,
-			"dropRate": 0.019422915304883742
+			"dropRate": 0.019492631971647082
 		}
 	]
 }

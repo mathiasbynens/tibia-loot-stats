@@ -1,66 +1,66 @@
 {
 	"monsterName": "Crypt Shambler",
-	"timesKilled": 3327,
+	"timesKilled": 3507,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1922,
-			"dropRate": 0.5776976254884281
+			"timesDropped": 2016,
+			"dropRate": 0.5748502994011976
 		},
 		{
 			"itemName": "Worm",
-			"timesDropped": 330,
-			"dropRate": 0.09918845807033363
+			"timesDropped": 345,
+			"dropRate": 0.09837467921300257
 		},
 		{
 			"itemName": "Half-Digested Piece of Meat",
-			"timesDropped": 166,
-			"dropRate": 0.049894800120228434
+			"timesDropped": 174,
+			"dropRate": 0.04961505560307956
 		},
 		{
 			"itemName": "Bone",
-			"timesDropped": 150,
-			"dropRate": 0.04508566275924256
+			"timesDropped": 161,
+			"dropRate": 0.04590818363273453
 		},
 		{
 			"itemName": "Rotten Meat",
-			"timesDropped": 64,
-			"dropRate": 0.01923654944394349
+			"timesDropped": 68,
+			"dropRate": 0.019389791844881665
 		},
 		{
 			"itemName": "Iron Helmet",
-			"timesDropped": 62,
-			"dropRate": 0.018635407273820258
+			"timesDropped": 64,
+			"dropRate": 0.018249215854006275
 		},
 		{
 			"itemName": "Two Handed Sword",
-			"timesDropped": 57,
-			"dropRate": 0.017132551848512173
+			"timesDropped": 63,
+			"dropRate": 0.017964071856287425
 		},
 		{
 			"itemName": "Throwing Star",
 			"timesDropped": 38,
-			"dropRate": 0.01142170123234145
-		},
-		{
-			"itemName": "Bone Shield",
-			"timesDropped": 31,
-			"dropRate": 0.009317703636910129
+			"dropRate": 0.010835471913316224
 		},
 		{
 			"itemName": "Bone Sword",
-			"timesDropped": 31,
-			"dropRate": 0.009317703636910129
+			"timesDropped": 34,
+			"dropRate": 0.009694895922440832
+		},
+		{
+			"itemName": "Bone Shield",
+			"timesDropped": 33,
+			"dropRate": 0.009409751924721984
 		},
 		{
 			"itemName": "Small Diamond",
 			"timesDropped": 21,
-			"dropRate": 0.0063119927862939585
+			"dropRate": 0.005988023952095809
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 2,
-			"dropRate": 0.0006011421701232341
+			"dropRate": 0.0005702879954376961
 		}
 	]
 }

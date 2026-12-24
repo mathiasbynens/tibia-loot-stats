@@ -1,91 +1,91 @@
 {
 	"monsterName": "Werefox",
-	"timesKilled": 11879,
+	"timesKilled": 11934,
 	"items": [
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 10690,
-			"dropRate": 0.899907399612762
+			"timesDropped": 10741,
+			"dropRate": 0.9000335176805765
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 10133,
-			"dropRate": 0.8530179308022561
+			"timesDropped": 10184,
+			"dropRate": 0.8533601474777945
 		},
 		{
 			"itemName": "Fox Paw",
-			"timesDropped": 1808,
-			"dropRate": 0.1522013637511575
+			"timesDropped": 1811,
+			"dropRate": 0.15175129881012234
 		},
 		{
 			"itemName": "Werefox Tail",
-			"timesDropped": 1520,
-			"dropRate": 0.12795689872884922
+			"timesDropped": 1525,
+			"dropRate": 0.1277861571979219
 		},
 		{
 			"itemName": "Mana Potion",
-			"timesDropped": 621,
-			"dropRate": 0.052277127704352215
+			"timesDropped": 622,
+			"dropRate": 0.052119993296463885
 		},
 		{
 			"itemName": "Troll Green",
-			"timesDropped": 578,
-			"dropRate": 0.048657294385049246
+			"timesDropped": 580,
+			"dropRate": 0.04860063683593095
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 434,
-			"dropRate": 0.03653506187389511
+			"timesDropped": 438,
+			"dropRate": 0.036701860231272
+		},
+		{
+			"itemName": "Emerald Bangle",
+			"timesDropped": 370,
+			"dropRate": 0.031003854533266297
 		},
 		{
 			"itemName": "Assassin Star",
 			"timesDropped": 368,
-			"dropRate": 0.030979038639616128
-		},
-		{
-			"itemName": "Emerald Bangle",
-			"timesDropped": 365,
-			"dropRate": 0.030726492128967085
+			"dropRate": 0.030836266130383778
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 241,
-			"dropRate": 0.02028790302213991
+			"timesDropped": 244,
+			"dropRate": 0.020445785151667506
 		},
 		{
 			"itemName": "Moonlight Rod",
-			"timesDropped": 235,
-			"dropRate": 0.01978281000084182
+			"timesDropped": 238,
+			"dropRate": 0.019943019943019943
 		},
 		{
 			"itemName": "Small Enchanted Emerald",
-			"timesDropped": 185,
-			"dropRate": 0.015573701490024412
+			"timesDropped": 186,
+			"dropRate": 0.01558572146807441
 		},
 		{
 			"itemName": "Moonlight Crystals",
 			"timesDropped": 137,
-			"dropRate": 0.0115329573196397
+			"dropRate": 0.011479805597452656
 		},
 		{
 			"itemName": "Ring of Healing",
 			"timesDropped": 110,
-			"dropRate": 0.009260038723798299
+			"dropRate": 0.00921736215853863
 		},
 		{
 			"itemName": "Platinum Amulet",
 			"timesDropped": 75,
-			"dropRate": 0.006313662766226113
+			"dropRate": 0.00628456510809452
 		},
 		{
 			"itemName": "Werewolf Amulet",
 			"timesDropped": 72,
-			"dropRate": 0.006061116255577069
+			"dropRate": 0.006033182503770739
 		},
 		{
 			"itemName": "Werefox Trophy",
 			"timesDropped": 19,
-			"dropRate": 0.0015994612341106154
+			"dropRate": 0.001592089827383945
 		}
 	]
 }

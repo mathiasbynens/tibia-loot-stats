@@ -1,66 +1,66 @@
 {
 	"monsterName": "Goblin",
-	"timesKilled": 50361,
+	"timesKilled": 50501,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 25318,
-			"dropRate": 0.5027302873255098
+			"timesDropped": 25392,
+			"dropRate": 0.5028019247143621
 		},
 		{
 			"itemName": "Small Stone",
-			"timesDropped": 7629,
-			"dropRate": 0.15148626913683208
+			"timesDropped": 7646,
+			"dropRate": 0.1514029425159898
 		},
 		{
 			"itemName": "Fish",
-			"timesDropped": 6532,
-			"dropRate": 0.12970354043803736
+			"timesDropped": 6546,
+			"dropRate": 0.12962119561988872
 		},
 		{
 			"itemName": "Small Axe",
-			"timesDropped": 4954,
-			"dropRate": 0.09836977025873196
+			"timesDropped": 4972,
+			"dropRate": 0.09845349597037682
 		},
 		{
 			"itemName": "Short Sword",
-			"timesDropped": 4416,
-			"dropRate": 0.08768690057782808
+			"timesDropped": 4428,
+			"dropRate": 0.08768143205085048
 		},
 		{
 			"itemName": "Bone Club",
-			"timesDropped": 2490,
-			"dropRate": 0.049443021385595996
+			"timesDropped": 2495,
+			"dropRate": 0.049404962277974696
 		},
 		{
 			"itemName": "Leather Armor",
-			"timesDropped": 1299,
-			"dropRate": 0.02579376898790731
+			"timesDropped": 1305,
+			"dropRate": 0.02584107245401081
 		},
 		{
 			"itemName": "Leather Helmet",
-			"timesDropped": 988,
-			"dropRate": 0.019618355473481463
+			"timesDropped": 992,
+			"dropRate": 0.01964317538266569
 		},
 		{
 			"itemName": "Dagger",
-			"timesDropped": 886,
-			"dropRate": 0.017592978693830544
+			"timesDropped": 888,
+			"dropRate": 0.01758381022157977
 		},
 		{
 			"itemName": "Bone",
-			"timesDropped": 536,
-			"dropRate": 0.01064315641071464
+			"timesDropped": 539,
+			"dropRate": 0.010673055979089524
 		},
 		{
 			"itemName": "Mouldy Cheese",
-			"timesDropped": 493,
-			"dropRate": 0.009789321101646115
+			"timesDropped": 494,
+			"dropRate": 0.009781984515158116
 		},
 		{
 			"itemName": "Goblin Ear",
 			"timesDropped": 492,
-			"dropRate": 0.009769464466551497
+			"dropRate": 0.009742381338983386
 		}
 	]
 }
