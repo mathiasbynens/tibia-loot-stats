@@ -1,66 +1,66 @@
 {
 	"monsterName": "Zombie",
-	"timesKilled": 5719,
+	"timesKilled": 5834,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 4700,
-			"dropRate": 0.8218219968525966
+			"timesDropped": 4795,
+			"dropRate": 0.8219060678779568
 		},
 		{
 			"itemName": "Brass Helmet",
-			"timesDropped": 581,
-			"dropRate": 0.10159118727050184
+			"timesDropped": 590,
+			"dropRate": 0.10113129928008227
 		},
 		{
 			"itemName": "Half-Eaten Brain",
-			"timesDropped": 568,
-			"dropRate": 0.09931806259835635
+			"timesDropped": 578,
+			"dropRate": 0.0990743914981145
 		},
 		{
 			"itemName": "Mace",
-			"timesDropped": 437,
-			"dropRate": 0.07641196013289037
+			"timesDropped": 442,
+			"dropRate": 0.07576276996914638
 		},
 		{
 			"itemName": "Battle Hammer",
-			"timesDropped": 383,
-			"dropRate": 0.06696974995628606
+			"timesDropped": 392,
+			"dropRate": 0.06719232087761398
 		},
 		{
 			"itemName": "Heavily Rusted Armor",
-			"timesDropped": 342,
-			"dropRate": 0.059800664451827246
+			"timesDropped": 349,
+			"dropRate": 0.05982173465889613
 		},
 		{
 			"itemName": "Steel Helmet",
-			"timesDropped": 281,
-			"dropRate": 0.049134464067144605
+			"timesDropped": 284,
+			"dropRate": 0.04868015083990401
 		},
 		{
 			"itemName": "Halberd",
-			"timesDropped": 228,
-			"dropRate": 0.03986710963455149
+			"timesDropped": 231,
+			"dropRate": 0.03959547480287967
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 53,
-			"dropRate": 0.00926735443259311
+			"dropRate": 0.00908467603702434
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 44,
-			"dropRate": 0.007693652736492394
+			"dropRate": 0.0075419952005485085
 		},
 		{
 			"itemName": "Mana Potion",
 			"timesDropped": 41,
-			"dropRate": 0.0071690855044588215
+			"dropRate": 0.007027768255056565
 		},
 		{
 			"itemName": "Simple Dress",
-			"timesDropped": 28,
-			"dropRate": 0.004895960832313341
+			"timesDropped": 29,
+			"dropRate": 0.00497086047308879
 		}
 	]
 }

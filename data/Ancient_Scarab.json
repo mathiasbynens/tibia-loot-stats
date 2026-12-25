@@ -1,76 +1,76 @@
 {
 	"monsterName": "Ancient Scarab",
-	"timesKilled": 38011,
+	"timesKilled": 38041,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 38011,
+			"timesDropped": 38041,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Magic Light Wand",
-			"timesDropped": 3893,
-			"dropRate": 0.10241772118597248
+			"timesDropped": 3899,
+			"dropRate": 0.10249467679608842
 		},
 		{
 			"itemName": "Scarab Coin",
-			"timesDropped": 3061,
-			"dropRate": 0.08052932045986688
+			"timesDropped": 3063,
+			"dropRate": 0.0805183880549933
 		},
 		{
 			"itemName": "Scarab Pincers",
-			"timesDropped": 2713,
-			"dropRate": 0.07137407592539002
+			"timesDropped": 2714,
+			"dropRate": 0.07134407612838779
 		},
 		{
 			"itemName": "Small Emerald",
-			"timesDropped": 2289,
-			"dropRate": 0.06021941017074005
+			"timesDropped": 2293,
+			"dropRate": 0.06027706947766883
 		},
 		{
 			"itemName": "Small Amethyst",
-			"timesDropped": 2275,
-			"dropRate": 0.059851095735445003
+			"timesDropped": 2278,
+			"dropRate": 0.059882758076811864
 		},
 		{
 			"itemName": "Plate Armor",
 			"timesDropped": 1891,
-			"dropRate": 0.04974875693878088
+			"dropRate": 0.04970952393470203
 		},
 		{
 			"itemName": "Scarab Amulet",
-			"timesDropped": 1354,
-			"dropRate": 0.035621267527820896
+			"timesDropped": 1355,
+			"dropRate": 0.0356194632107463
 		},
 		{
 			"itemName": "Ancient Amulet",
-			"timesDropped": 954,
-			"dropRate": 0.02509799794796243
+			"timesDropped": 955,
+			"dropRate": 0.0251044925212271
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 603,
-			"dropRate": 0.015863828891636633
+			"dropRate": 0.015851318314450198
 		},
 		{
 			"itemName": "Springsprout Rod",
 			"timesDropped": 360,
-			"dropRate": 0.009470942621872615
+			"dropRate": 0.009463473620567283
 		},
 		{
 			"itemName": "Scarab Shield",
 			"timesDropped": 196,
-			"dropRate": 0.005156402094130646
+			"dropRate": 0.00515233563786441
 		},
 		{
 			"itemName": "Terra Hood",
 			"timesDropped": 165,
-			"dropRate": 0.004340848701691616
+			"dropRate": 0.004337425409426671
 		},
 		{
 			"itemName": "Daramian Waraxe",
 			"timesDropped": 104,
-			"dropRate": 0.0027360500907632
+			"dropRate": 0.002733892379274993
 		}
 	]
 }

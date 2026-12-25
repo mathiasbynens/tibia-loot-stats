@@ -1,21 +1,21 @@
 {
 	"monsterName": "Lion",
-	"timesKilled": 8297,
+	"timesKilled": 8312,
 	"items": [
 		{
 			"itemName": "Meat",
-			"timesDropped": 3750,
-			"dropRate": 0.4519705917801615
+			"timesDropped": 3755,
+			"dropRate": 0.45175649663137635
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 1648,
-			"dropRate": 0.19862600940098832
+			"timesDropped": 1650,
+			"dropRate": 0.19850818094321462
 		},
 		{
 			"itemName": "Lion's Mane",
 			"timesDropped": 90,
-			"dropRate": 0.010847294202723876
+			"dropRate": 0.01082771896053898
 		}
 	]
 }

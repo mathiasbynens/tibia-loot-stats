@@ -1,71 +1,71 @@
 {
 	"monsterName": "Ghoul",
-	"timesKilled": 12004,
+	"timesKilled": 12108,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 8349,
-			"dropRate": 0.695518160613129
+			"timesDropped": 8420,
+			"dropRate": 0.6954079947142385
 		},
 		{
 			"itemName": "Rotten Piece of Cloth",
-			"timesDropped": 1774,
-			"dropRate": 0.14778407197600799
+			"timesDropped": 1791,
+			"dropRate": 0.1479187314172448
 		},
 		{
 			"itemName": "Worm",
-			"timesDropped": 1205,
-			"dropRate": 0.10038320559813396
+			"timesDropped": 1219,
+			"dropRate": 0.10067723818962669
 		},
 		{
 			"itemName": "Ghoul Snack",
-			"timesDropped": 596,
-			"dropRate": 0.04965011662779074
+			"timesDropped": 597,
+			"dropRate": 0.049306243805748266
 		},
 		{
 			"itemName": "Torch",
-			"timesDropped": 558,
-			"dropRate": 0.04648450516494502
+			"timesDropped": 562,
+			"dropRate": 0.04641559299636604
 		},
 		{
 			"itemName": "Heavy Old Tome",
-			"timesDropped": 273,
-			"dropRate": 0.022742419193602134
+			"timesDropped": 274,
+			"dropRate": 0.022629666336306573
 		},
 		{
 			"itemName": "Scale Armor",
 			"timesDropped": 127,
-			"dropRate": 0.010579806731089637
+			"dropRate": 0.010488932936901223
 		},
 		{
 			"itemName": "Pile of Grave Earth",
-			"timesDropped": 125,
-			"dropRate": 0.010413195601466177
+			"timesDropped": 126,
+			"dropRate": 0.010406342913776016
 		},
 		{
 			"itemName": "Viking Helmet",
-			"timesDropped": 107,
-			"dropRate": 0.008913695434855049
+			"timesDropped": 108,
+			"dropRate": 0.008919722497522299
 		},
 		{
 			"itemName": "Brown Piece of Cloth",
-			"timesDropped": 105,
-			"dropRate": 0.008747084305231589
+			"timesDropped": 106,
+			"dropRate": 0.008754542451271887
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 34,
-			"dropRate": 0.0028323892035988004
+			"dropRate": 0.0028080607862570202
 		},
 		{
 			"itemName": "Skull",
 			"timesDropped": 32,
-			"dropRate": 0.0026657780739753416
+			"dropRate": 0.002642880740006607
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 3,
-			"dropRate": 0.00024991669443518826
+			"dropRate": 0.0002477700693756194
 		}
 	]
 }

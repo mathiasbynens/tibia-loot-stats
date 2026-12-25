@@ -1,41 +1,41 @@
 {
 	"monsterName": "Skeleton Warrior",
-	"timesKilled": 956,
+	"timesKilled": 971,
 	"items": [
 		{
 			"itemName": "Bone",
-			"timesDropped": 488,
-			"dropRate": 0.5104602510460251
+			"timesDropped": 494,
+			"dropRate": 0.5087538619979403
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 417,
-			"dropRate": 0.4361924686192469
+			"timesDropped": 423,
+			"dropRate": 0.4356333676622039
 		},
 		{
 			"itemName": "White Mushroom",
-			"timesDropped": 261,
-			"dropRate": 0.2730125523012552
+			"timesDropped": 263,
+			"dropRate": 0.2708547888774459
 		},
 		{
 			"itemName": "Pelvis Bone",
 			"timesDropped": 82,
-			"dropRate": 0.08577405857740586
+			"dropRate": 0.08444902162718847
 		},
 		{
 			"itemName": "Sword",
 			"timesDropped": 20,
-			"dropRate": 0.02092050209205021
+			"dropRate": 0.02059732234809475
 		},
 		{
 			"itemName": "Brown Mushroom",
 			"timesDropped": 18,
-			"dropRate": 0.01882845188284519
+			"dropRate": 0.018537590113285273
 		},
 		{
 			"itemName": "Mace",
 			"timesDropped": 16,
-			"dropRate": 0.016736401673640166
+			"dropRate": 0.016477857878475798
 		}
 	]
 }

@@ -1,61 +1,61 @@
 {
 	"monsterName": "Shadow Pupil",
-	"timesKilled": 6591,
+	"timesKilled": 6645,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 6591,
+			"timesDropped": 6645,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Horoscope",
-			"timesDropped": 994,
-			"dropRate": 0.15081171294189047
+			"timesDropped": 1000,
+			"dropRate": 0.1504890895410083
 		},
 		{
 			"itemName": "Incantation Notes",
-			"timesDropped": 624,
-			"dropRate": 0.09467455621301775
+			"timesDropped": 632,
+			"dropRate": 0.09510910458991723
 		},
 		{
 			"itemName": "Book of Necromantic Rituals",
-			"timesDropped": 514,
-			"dropRate": 0.07798513123956911
+			"timesDropped": 520,
+			"dropRate": 0.0782543265613243
 		},
 		{
 			"itemName": "Pieces of Magic Chalk",
-			"timesDropped": 317,
-			"dropRate": 0.04809588833257472
+			"timesDropped": 320,
+			"dropRate": 0.04815650865312265
 		},
 		{
 			"itemName": "Brown Mushroom",
-			"timesDropped": 313,
-			"dropRate": 0.04748900015172205
+			"timesDropped": 318,
+			"dropRate": 0.04785553047404063
 		},
 		{
 			"itemName": "Mystic Turban",
-			"timesDropped": 36,
-			"dropRate": 0.005461993627674101
+			"timesDropped": 37,
+			"dropRate": 0.005568096313017306
 		},
 		{
 			"itemName": "Strong Mana Potion",
 			"timesDropped": 31,
-			"dropRate": 0.004703383401608254
+			"dropRate": 0.004665161775771256
 		},
 		{
 			"itemName": "Clerical Mace",
 			"timesDropped": 23,
-			"dropRate": 0.003489607039902898
+			"dropRate": 0.0034612490594431904
 		},
 		{
 			"itemName": "Spellbook of Enlightenment",
 			"timesDropped": 14,
-			"dropRate": 0.002124108632984373
+			"dropRate": 0.002106847253574116
 		},
 		{
 			"itemName": "Boots of Haste",
 			"timesDropped": 1,
-			"dropRate": 0.00015172204521316947
+			"dropRate": 0.00015048908954100828
 		}
 	]
 }

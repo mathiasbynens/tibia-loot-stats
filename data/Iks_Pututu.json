@@ -1,81 +1,81 @@
 {
 	"monsterName": "Iks Pututu",
-	"timesKilled": 5261,
+	"timesKilled": 5302,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 4121,
-			"dropRate": 0.7833111575746056
+			"timesDropped": 4153,
+			"dropRate": 0.7832893247831008
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 2076,
-			"dropRate": 0.39460178673256036
+			"timesDropped": 2088,
+			"dropRate": 0.3938136552244436
 		},
 		{
 			"itemName": "Giant Shimmering Pearl (Green)",
-			"timesDropped": 439,
-			"dropRate": 0.08344421212697206
+			"timesDropped": 443,
+			"dropRate": 0.08355337608449642
 		},
 		{
 			"itemName": "Tiger Eye",
-			"timesDropped": 358,
-			"dropRate": 0.06804789963885192
+			"timesDropped": 361,
+			"dropRate": 0.06808751414560543
 		},
 		{
 			"itemName": "Small Sapphire",
-			"timesDropped": 321,
-			"dropRate": 0.06101501615662422
+			"timesDropped": 323,
+			"dropRate": 0.06092040739343644
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 270,
-			"dropRate": 0.0513210416270671
+			"timesDropped": 273,
+			"dropRate": 0.051490003772161445
 		},
 		{
 			"itemName": "Opal",
-			"timesDropped": 108,
-			"dropRate": 0.020528416650826838
+			"timesDropped": 109,
+			"dropRate": 0.02055827989437948
 		},
 		{
 			"itemName": "Spellbook of Enlightenment",
-			"timesDropped": 100,
-			"dropRate": 0.019007793195210038
+			"timesDropped": 101,
+			"dropRate": 0.01904941531497548
+		},
+		{
+			"itemName": "Gold Ingot",
+			"timesDropped": 73,
+			"dropRate": 0.013768389287061486
 		},
 		{
 			"itemName": "Gold-Brocaded Cloth",
 			"timesDropped": 73,
-			"dropRate": 0.013875689032503326
-		},
-		{
-			"itemName": "Gold Ingot",
-			"timesDropped": 71,
-			"dropRate": 0.013495533168599127
+			"dropRate": 0.013768389287061486
 		},
 		{
 			"itemName": "Rotten Feather",
 			"timesDropped": 65,
-			"dropRate": 0.012355065576886523
+			"dropRate": 0.012259524707657487
 		},
 		{
 			"itemName": "Ritual Tooth",
-			"timesDropped": 59,
-			"dropRate": 0.011214597985173921
+			"timesDropped": 60,
+			"dropRate": 0.011316484345529988
 		},
 		{
 			"itemName": "Ring of Orange Plasma",
 			"timesDropped": 52,
-			"dropRate": 0.009884052461509219
+			"dropRate": 0.00980761976612599
 		},
 		{
 			"itemName": "Stone Skin Amulet",
-			"timesDropped": 38,
-			"dropRate": 0.007222961414179814
+			"timesDropped": 39,
+			"dropRate": 0.007355714824594493
 		},
 		{
 			"itemName": "Broken Iks Sandals",
 			"timesDropped": 1,
-			"dropRate": 0.00019007793195210037
+			"dropRate": 0.0001886080724254998
 		}
 	]
 }

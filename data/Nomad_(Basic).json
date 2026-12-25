@@ -1,56 +1,56 @@
 {
 	"monsterName": "Nomad (Basic)",
-	"timesKilled": 40530,
+	"timesKilled": 40551,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 22733,
-			"dropRate": 0.560893165556378
+			"timesDropped": 22740,
+			"dropRate": 0.5607753199674484
 		},
 		{
 			"itemName": "Rope Belt",
 			"timesDropped": 2576,
-			"dropRate": 0.06355785837651122
+			"dropRate": 0.0635249438978077
 		},
 		{
 			"itemName": "Potato",
 			"timesDropped": 1925,
-			"dropRate": 0.047495682210708115
+			"dropRate": 0.04747108579319869
 		},
 		{
 			"itemName": "Axe",
-			"timesDropped": 1152,
-			"dropRate": 0.028423390081421168
+			"timesDropped": 1153,
+			"dropRate": 0.028433330867302903
 		},
 		{
 			"itemName": "Brass Armor",
 			"timesDropped": 1019,
-			"dropRate": 0.025141870219590426
+			"dropRate": 0.02512885009001011
 		},
 		{
 			"itemName": "Dirty Turban",
 			"timesDropped": 834,
-			"dropRate": 0.020577350111028868
+			"dropRate": 0.020566693793001405
 		},
 		{
 			"itemName": "Mace",
 			"timesDropped": 813,
-			"dropRate": 0.02005921539600296
+			"dropRate": 0.020048827402530146
 		},
 		{
 			"itemName": "Steel Shield",
 			"timesDropped": 405,
-			"dropRate": 0.00999259807549963
+			"dropRate": 0.009987423244802842
 		},
 		{
 			"itemName": "Iron Helmet",
-			"timesDropped": 233,
-			"dropRate": 0.005748828028620775
+			"timesDropped": 234,
+			"dropRate": 0.005770511208108308
 		},
 		{
 			"itemName": "Nomad Parchment",
 			"timesDropped": 82,
-			"dropRate": 0.002023192696767826
+			"dropRate": 0.0020221449532687235
 		}
 	]
 }
