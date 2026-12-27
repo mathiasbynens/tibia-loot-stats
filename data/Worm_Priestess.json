@@ -1,116 +1,116 @@
 {
 	"monsterName": "Worm Priestess",
-	"timesKilled": 82101,
+	"timesKilled": 82103,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 82101,
+			"timesDropped": 82103,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
 			"timesDropped": 32711,
-			"dropRate": 0.39842389252262456
+			"dropRate": 0.3984141870577202
 		},
 		{
 			"itemName": "Purple Robe",
-			"timesDropped": 13192,
-			"dropRate": 0.16068013787895397
+			"timesDropped": 13193,
+			"dropRate": 0.1606884035906118
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 10030,
-			"dropRate": 0.12216659967600882
+			"timesDropped": 10032,
+			"dropRate": 0.12218798338672156
 		},
 		{
 			"itemName": "Snakebite Rod",
 			"timesDropped": 9799,
-			"dropRate": 0.11935299204638189
+			"dropRate": 0.11935008464976919
 		},
 		{
 			"itemName": "Taurus Mace",
 			"timesDropped": 4138,
-			"dropRate": 0.05040133494110912
+			"dropRate": 0.05040010718244157
 		},
 		{
 			"itemName": "Torch",
 			"timesDropped": 4091,
-			"dropRate": 0.04982886931949672
+			"dropRate": 0.04982765550588895
 		},
 		{
 			"itemName": "Minotaur Leather",
 			"timesDropped": 4076,
-			"dropRate": 0.0496461675253651
+			"dropRate": 0.04964495816230832
 		},
 		{
 			"itemName": "Minotaur Horn",
 			"timesDropped": 2402,
-			"dropRate": 0.029256647300276488
+			"dropRate": 0.029255934618710643
 		},
 		{
 			"itemName": "Small Amethyst",
 			"timesDropped": 2139,
-			"dropRate": 0.02605327584316878
+			"dropRate": 0.02605264119459703
 		},
 		{
 			"itemName": "Small Topaz",
 			"timesDropped": 2060,
-			"dropRate": 0.02509104639407559
+			"dropRate": 0.02509043518507241
 		},
 		{
 			"itemName": "Small Ruby",
 			"timesDropped": 2020,
-			"dropRate": 0.02460384160972461
+			"dropRate": 0.02460324226885741
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 2008,
-			"dropRate": 0.02445768017441931
+			"dropRate": 0.02445708439399291
 		},
 		{
 			"itemName": "Small Sapphire",
 			"timesDropped": 2002,
-			"dropRate": 0.024384599456766666
+			"dropRate": 0.02438400545656066
 		},
 		{
 			"itemName": "Small Diamond",
 			"timesDropped": 1985,
-			"dropRate": 0.024177537423417498
+			"dropRate": 0.024176948467169286
 		},
 		{
 			"itemName": "Blue Piece of Cloth",
 			"timesDropped": 1281,
-			"dropRate": 0.015602733218840209
+			"dropRate": 0.015602353141785319
 		},
 		{
 			"itemName": "Underworld Rod",
 			"timesDropped": 1247,
-			"dropRate": 0.015188609152141874
+			"dropRate": 0.01518823916300257
+		},
+		{
+			"itemName": "Green Piece of Cloth",
+			"timesDropped": 1217,
+			"dropRate": 0.014822844475841321
 		},
 		{
 			"itemName": "Red Piece of Cloth",
 			"timesDropped": 1217,
-			"dropRate": 0.014823205563878637
-		},
-		{
-			"itemName": "Green Piece of Cloth",
-			"timesDropped": 1216,
-			"dropRate": 0.014811025444269862
+			"dropRate": 0.014822844475841321
 		},
 		{
 			"itemName": "Yellow Gem",
 			"timesDropped": 413,
-			"dropRate": 0.0050303893984238925
+			"dropRate": 0.005030266859919857
 		},
 		{
 			"itemName": "Red Gem",
 			"timesDropped": 390,
-			"dropRate": 0.004750246647422077
+			"dropRate": 0.004750130933096233
 		},
 		{
 			"itemName": "Minotaur Trophy",
 			"timesDropped": 124,
-			"dropRate": 0.0015103348314880452
+			"dropRate": 0.0015102980402664945
 		}
 	]
 }

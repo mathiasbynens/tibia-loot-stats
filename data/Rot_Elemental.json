@@ -1,76 +1,76 @@
 {
 	"monsterName": "Rot Elemental",
-	"timesKilled": 7331,
+	"timesKilled": 7335,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 7331,
+			"timesDropped": 7335,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Glob of Glooth",
 			"timesDropped": 1035,
-			"dropRate": 0.14118128495430365
+			"dropRate": 0.1411042944785276
 		},
 		{
 			"itemName": "Platinum Coin",
 			"timesDropped": 738,
-			"dropRate": 0.10066839448915564
+			"dropRate": 0.10061349693251534
 		},
 		{
 			"itemName": "Strong Mana Potion",
 			"timesDropped": 735,
-			"dropRate": 0.10025917337334607
+			"dropRate": 0.10020449897750511
 		},
 		{
 			"itemName": "Strong Health Potion",
 			"timesDropped": 710,
-			"dropRate": 0.09684899740826626
+			"dropRate": 0.09679618268575324
 		},
 		{
 			"itemName": "Small Topaz",
 			"timesDropped": 399,
-			"dropRate": 0.05442640840267358
+			"dropRate": 0.05439672801635992
 		},
 		{
 			"itemName": "Small Sapphire",
 			"timesDropped": 386,
-			"dropRate": 0.05265311690083208
+			"dropRate": 0.052624403544648944
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 364,
-			"dropRate": 0.04965216205156186
+			"dropRate": 0.049625085207907295
 		},
 		{
 			"itemName": "Glooth Spear",
 			"timesDropped": 340,
-			"dropRate": 0.04637839312508525
+			"dropRate": 0.046353101567825496
 		},
 		{
 			"itemName": "Life Ring",
 			"timesDropped": 100,
-			"dropRate": 0.013640703860319193
+			"dropRate": 0.013633265167007498
 		},
 		{
 			"itemName": "Glooth Axe",
 			"timesDropped": 10,
-			"dropRate": 0.0013640703860319193
+			"dropRate": 0.0013633265167007499
 		},
 		{
 			"itemName": "Green Gem",
 			"timesDropped": 6,
-			"dropRate": 0.0008184422316191515
+			"dropRate": 0.0008179959100204499
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 5,
-			"dropRate": 0.0006820351930159597
+			"dropRate": 0.0006816632583503749
 		},
 		{
 			"itemName": "Glooth Amulet",
 			"timesDropped": 4,
-			"dropRate": 0.0005456281544127677
+			"dropRate": 0.0005453306066803
 		}
 	]
 }

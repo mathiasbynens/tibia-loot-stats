@@ -1,71 +1,71 @@
 {
 	"monsterName": "Braindeath",
-	"timesKilled": 1350,
+	"timesKilled": 1354,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1339,
-			"dropRate": 0.9918518518518519
+			"timesDropped": 1343,
+			"dropRate": 0.9918759231905465
 		},
 		{
 			"itemName": "Bone Sword",
-			"timesDropped": 197,
-			"dropRate": 0.14592592592592593
+			"timesDropped": 198,
+			"dropRate": 0.14623338257016247
 		},
 		{
 			"itemName": "Sniper Arrow",
 			"timesDropped": 131,
-			"dropRate": 0.09703703703703703
+			"dropRate": 0.0967503692762186
 		},
 		{
 			"itemName": "Steel Shield",
-			"timesDropped": 91,
-			"dropRate": 0.0674074074074074
+			"timesDropped": 92,
+			"dropRate": 0.06794682422451995
 		},
 		{
 			"itemName": "Piece of Dead Brain",
 			"timesDropped": 66,
-			"dropRate": 0.04888888888888889
+			"dropRate": 0.04874446085672083
 		},
 		{
 			"itemName": "Bonelord Eye",
 			"timesDropped": 48,
-			"dropRate": 0.035555555555555556
+			"dropRate": 0.03545051698670606
 		},
 		{
 			"itemName": "Clerical Mace",
-			"timesDropped": 38,
-			"dropRate": 0.028148148148148148
+			"timesDropped": 39,
+			"dropRate": 0.02880354505169867
 		},
 		{
 			"itemName": "Haunted Blade",
 			"timesDropped": 19,
-			"dropRate": 0.014074074074074074
+			"dropRate": 0.014032496307237814
 		},
 		{
 			"itemName": "Spellbook",
 			"timesDropped": 13,
-			"dropRate": 0.00962962962962963
+			"dropRate": 0.009601181683899557
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 9,
-			"dropRate": 0.006666666666666667
+			"dropRate": 0.0066469719350073855
 		},
 		{
 			"itemName": "Bonelord Helmet",
 			"timesDropped": 2,
-			"dropRate": 0.0014814814814814814
+			"dropRate": 0.0014771048744460858
 		},
 		{
 			"itemName": "Bonelord Shield",
 			"timesDropped": 1,
-			"dropRate": 0.0007407407407407407
+			"dropRate": 0.0007385524372230429
 		},
 		{
 			"itemName": "Spiked Squelcher",
 			"timesDropped": 1,
-			"dropRate": 0.0007407407407407407
+			"dropRate": 0.0007385524372230429
 		}
 	]
 }

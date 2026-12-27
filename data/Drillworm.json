@@ -1,86 +1,86 @@
 {
 	"monsterName": "Drillworm",
-	"timesKilled": 76677,
+	"timesKilled": 76679,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 76677,
+			"timesDropped": 76679,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Lump of Earth",
 			"timesDropped": 11502,
-			"dropRate": 0.15000586877420868
+			"dropRate": 0.15000195620704496
 		},
 		{
 			"itemName": "Coal",
 			"timesDropped": 9357,
-			"dropRate": 0.12203137837943581
+			"dropRate": 0.12202819546420793
 		},
 		{
 			"itemName": "Brown Crystal Splinter",
 			"timesDropped": 7731,
-			"dropRate": 0.10082554090535624
+			"dropRate": 0.1008229110969105
 		},
 		{
 			"itemName": "Green Crystal Splinter",
 			"timesDropped": 7712,
-			"dropRate": 0.10057774821654472
+			"dropRate": 0.10057512487121636
 		},
 		{
 			"itemName": "Blue Crystal Splinter",
 			"timesDropped": 7620,
-			"dropRate": 0.09937790993387847
+			"dropRate": 0.0993753178836448
 		},
 		{
 			"itemName": "Vein of Ore",
 			"timesDropped": 5650,
-			"dropRate": 0.07368572062026423
+			"dropRate": 0.0736837986932537
 		},
 		{
 			"itemName": "Pulverized Ore",
 			"timesDropped": 3949,
-			"dropRate": 0.05150175411140238
+			"dropRate": 0.05150041080347944
 		},
 		{
 			"itemName": "Pick",
 			"timesDropped": 3867,
-			"dropRate": 0.050432333033373765
+			"dropRate": 0.05043101761890478
 		},
 		{
 			"itemName": "Drill Bolt",
 			"timesDropped": 3849,
-			"dropRate": 0.05019758206502602
+			"dropRate": 0.050196272773510346
 		},
 		{
 			"itemName": "Worm",
 			"timesDropped": 3841,
-			"dropRate": 0.05009324830131591
+			"dropRate": 0.050091941731112824
 		},
 		{
 			"itemName": "Terra Amulet",
 			"timesDropped": 1956,
-			"dropRate": 0.025509605227121562
+			"dropRate": 0.02550893986619544
 		},
 		{
 			"itemName": "Dwarven Ring",
 			"timesDropped": 1860,
-			"dropRate": 0.02425760006260026
+			"dropRate": 0.02425696735742511
 		},
 		{
 			"itemName": "Iron Ore",
 			"timesDropped": 1158,
-			"dropRate": 0.015102312297038225
+			"dropRate": 0.015101918387042085
 		},
 		{
 			"itemName": "Clay Lump",
 			"timesDropped": 577,
-			"dropRate": 0.007525072707591586
+			"dropRate": 0.00752487643292166
 		},
 		{
 			"itemName": "Spiked Squelcher",
 			"timesDropped": 395,
-			"dropRate": 0.005151479583186614
+			"dropRate": 0.005151345218377913
 		}
 	]
 }

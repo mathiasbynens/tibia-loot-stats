@@ -1,66 +1,66 @@
 {
 	"monsterName": "Cursed Ape",
-	"timesKilled": 3937,
+	"timesKilled": 3964,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 2388,
-			"dropRate": 0.6065532131064262
+			"timesDropped": 2401,
+			"dropRate": 0.6057013118062563
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1867,
-			"dropRate": 0.47421894843789686
+			"timesDropped": 1880,
+			"dropRate": 0.47426841574167505
 		},
 		{
 			"itemName": "Banana",
-			"timesDropped": 1617,
-			"dropRate": 0.4107188214376429
+			"timesDropped": 1629,
+			"dropRate": 0.41094853683148336
 		},
 		{
 			"itemName": "Kongra's Shoulderpad",
-			"timesDropped": 529,
-			"dropRate": 0.13436626873253746
+			"timesDropped": 536,
+			"dropRate": 0.13521695257315844
 		},
 		{
 			"itemName": "Small Amethyst",
-			"timesDropped": 316,
-			"dropRate": 0.08026416052832105
+			"timesDropped": 318,
+			"dropRate": 0.08022199798183653
 		},
 		{
 			"itemName": "Protection Amulet",
-			"timesDropped": 72,
-			"dropRate": 0.01828803657607315
+			"timesDropped": 74,
+			"dropRate": 0.01866801210898083
 		},
 		{
 			"itemName": "Plate Armor",
 			"timesDropped": 50,
-			"dropRate": 0.0127000254000508
+			"dropRate": 0.012613521695257316
 		},
 		{
 			"itemName": "Ape Fur",
-			"timesDropped": 40,
-			"dropRate": 0.01016002032004064
+			"timesDropped": 41,
+			"dropRate": 0.010343087790110998
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 29,
-			"dropRate": 0.007366014732029464
+			"dropRate": 0.0073158425832492435
 		},
 		{
 			"itemName": "Health Potion",
 			"timesDropped": 25,
-			"dropRate": 0.0063500127000254
+			"dropRate": 0.006306760847628658
 		},
 		{
 			"itemName": "Power Ring",
 			"timesDropped": 20,
-			"dropRate": 0.00508001016002032
+			"dropRate": 0.005045408678102927
 		},
 		{
 			"itemName": "Club Ring",
-			"timesDropped": 10,
-			"dropRate": 0.00254000508001016
+			"timesDropped": 11,
+			"dropRate": 0.0027749747729566097
 		}
 	]
 }

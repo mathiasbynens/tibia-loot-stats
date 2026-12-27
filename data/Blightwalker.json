@@ -1,126 +1,126 @@
 {
 	"monsterName": "Blightwalker",
-	"timesKilled": 52374,
+	"timesKilled": 52890,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 52374,
+			"timesDropped": 52890,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 52374,
+			"timesDropped": 52890,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Bunch of Wheat",
-			"timesDropped": 26327,
-			"dropRate": 0.5026730820636194
+			"timesDropped": 26597,
+			"dropRate": 0.5028738892040083
 		},
 		{
 			"itemName": "Great Mana Potion",
-			"timesDropped": 15760,
-			"dropRate": 0.3009126665902929
+			"timesDropped": 15919,
+			"dropRate": 0.3009831726224239
 		},
 		{
 			"itemName": "Demonic Essence",
-			"timesDropped": 15571,
-			"dropRate": 0.29730400580440675
+			"timesDropped": 15719,
+			"dropRate": 0.29720173945925504
 		},
 		{
 			"itemName": "Soul Orb",
-			"timesDropped": 13539,
-			"dropRate": 0.258506128995303
+			"timesDropped": 13663,
+			"dropRate": 0.2583286065418794
 		},
 		{
 			"itemName": "Blank Rune",
-			"timesDropped": 13130,
-			"dropRate": 0.2506969106808722
+			"timesDropped": 13260,
+			"dropRate": 0.25070901871809415
 		},
 		{
 			"itemName": "Bundle of Cursed Straw",
-			"timesDropped": 7946,
-			"dropRate": 0.15171650055370986
+			"timesDropped": 8029,
+			"dropRate": 0.1518056343354131
 		},
 		{
 			"itemName": "Ultimate Health Potion",
-			"timesDropped": 7832,
-			"dropRate": 0.14953984801619125
+			"timesDropped": 7904,
+			"dropRate": 0.1494422386084326
 		},
 		{
 			"itemName": "Hailstorm Rod",
-			"timesDropped": 5217,
-			"dropRate": 0.09961049375644404
+			"timesDropped": 5271,
+			"dropRate": 0.09965967101531481
 		},
 		{
 			"itemName": "Assassin Star",
-			"timesDropped": 3925,
-			"dropRate": 0.07494176499789972
+			"timesDropped": 3968,
+			"dropRate": 0.07502363395726981
 		},
 		{
 			"itemName": "Gold Ingot",
-			"timesDropped": 2592,
-			"dropRate": 0.049490205063581164
+			"timesDropped": 2621,
+			"dropRate": 0.04955568160332766
 		},
 		{
 			"itemName": "Giant Shimmering Pearl (Green)",
-			"timesDropped": 2554,
-			"dropRate": 0.04876465421774163
+			"timesDropped": 2577,
+			"dropRate": 0.04872376630743051
 		},
 		{
 			"itemName": "Seeds",
-			"timesDropped": 2080,
-			"dropRate": 0.03971436208805896
+			"timesDropped": 2108,
+			"dropRate": 0.03985630553979958
 		},
 		{
 			"itemName": "Scythe",
-			"timesDropped": 1539,
-			"dropRate": 0.029384809256501318
+			"timesDropped": 1559,
+			"dropRate": 0.029476271506901117
 		},
 		{
 			"itemName": "Terra Legs",
-			"timesDropped": 1339,
-			"dropRate": 0.025566120594187957
+			"timesDropped": 1355,
+			"dropRate": 0.025619209680468897
 		},
 		{
 			"itemName": "Garlic Necklace",
-			"timesDropped": 1087,
-			"dropRate": 0.02075457287967312
+			"timesDropped": 1097,
+			"dropRate": 0.02074116089998109
 		},
 		{
 			"itemName": "Skull Staff",
-			"timesDropped": 1055,
-			"dropRate": 0.020143582693702984
+			"timesDropped": 1064,
+			"dropRate": 0.020117224428058234
 		},
 		{
 			"itemName": "Gold Ring",
-			"timesDropped": 803,
-			"dropRate": 0.015332034979188147
+			"timesDropped": 810,
+			"dropRate": 0.015314804310833806
 		},
 		{
 			"itemName": "Death Ring",
-			"timesDropped": 749,
-			"dropRate": 0.014300989040363539
+			"timesDropped": 757,
+			"dropRate": 0.014312724522594062
 		},
 		{
 			"itemName": "Terra Mantle",
-			"timesDropped": 526,
-			"dropRate": 0.010043151181884142
+			"timesDropped": 528,
+			"dropRate": 0.00998298355076574
 		},
 		{
 			"itemName": "Stone Skin Amulet",
-			"timesDropped": 160,
-			"dropRate": 0.0030549509298506894
+			"timesDropped": 162,
+			"dropRate": 0.003062960862166761
 		},
 		{
 			"itemName": "Amulet of Loss",
-			"timesDropped": 96,
-			"dropRate": 0.0018329705579104136
+			"timesDropped": 97,
+			"dropRate": 0.001833995084136888
 		},
 		{
 			"itemName": "Golden Sickle",
 			"timesDropped": 62,
-			"dropRate": 0.0011837934853171422
+			"dropRate": 0.0011722442805823408
 		}
 	]
 }

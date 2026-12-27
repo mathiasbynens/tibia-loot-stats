@@ -1,66 +1,66 @@
 {
 	"monsterName": "Bonebeast",
-	"timesKilled": 7400,
+	"timesKilled": 7479,
 	"items": [
 		{
 			"itemName": "Bone",
-			"timesDropped": 3653,
-			"dropRate": 0.49364864864864866
+			"timesDropped": 3695,
+			"dropRate": 0.49405000668538573
 		},
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 2143,
-			"dropRate": 0.2895945945945946
+			"timesDropped": 2170,
+			"dropRate": 0.2901457414092793
 		},
 		{
 			"itemName": "Skull",
-			"timesDropped": 1475,
-			"dropRate": 0.19932432432432431
+			"timesDropped": 1495,
+			"dropRate": 0.19989303382805187
 		},
 		{
 			"itemName": "Bony Tail",
-			"timesDropped": 760,
-			"dropRate": 0.10270270270270271
+			"timesDropped": 768,
+			"dropRate": 0.10268752507019654
 		},
 		{
 			"itemName": "Plate Armor",
-			"timesDropped": 596,
-			"dropRate": 0.08054054054054054
+			"timesDropped": 602,
+			"dropRate": 0.08049204439096136
 		},
 		{
 			"itemName": "Bone Club",
-			"timesDropped": 374,
-			"dropRate": 0.05054054054054054
+			"timesDropped": 375,
+			"dropRate": 0.05014039310068191
 		},
 		{
 			"itemName": "Bone Shield",
 			"timesDropped": 165,
-			"dropRate": 0.0222972972972973
+			"dropRate": 0.02206177296430004
 		},
 		{
 			"itemName": "Green Mushroom",
 			"timesDropped": 117,
-			"dropRate": 0.015810810810810812
+			"dropRate": 0.015643802647412757
 		},
 		{
 			"itemName": "Hardened Bone",
-			"timesDropped": 90,
-			"dropRate": 0.012162162162162163
+			"timesDropped": 91,
+			"dropRate": 0.01216740205909881
 		},
 		{
 			"itemName": "Health Potion",
 			"timesDropped": 28,
-			"dropRate": 0.0037837837837837837
+			"dropRate": 0.0037438160181842493
 		},
 		{
 			"itemName": "Bonebeast Trophy",
 			"timesDropped": 11,
-			"dropRate": 0.0014864864864864865
+			"dropRate": 0.0014707848642866693
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 7,
-			"dropRate": 0.0009459459459459459
+			"dropRate": 0.0009359540045460623
 		}
 	]
 }

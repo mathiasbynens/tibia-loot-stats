@@ -1,66 +1,66 @@
 {
 	"monsterName": "Walker",
-	"timesKilled": 3431,
+	"timesKilled": 3433,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 3431,
+			"timesDropped": 3433,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 1753,
-			"dropRate": 0.510929758088021
+			"timesDropped": 1754,
+			"dropRate": 0.5109233906204486
 		},
 		{
 			"itemName": "Metal Toe",
 			"timesDropped": 711,
-			"dropRate": 0.20722821334887787
+			"dropRate": 0.20710748616370522
 		},
 		{
 			"itemName": "Small Topaz",
 			"timesDropped": 353,
-			"dropRate": 0.10288545613523754
+			"dropRate": 0.10282551704048937
 		},
 		{
 			"itemName": "Great Health Potion",
 			"timesDropped": 265,
-			"dropRate": 0.0772369571553483
+			"dropRate": 0.07719196038450335
 		},
 		{
 			"itemName": "Great Spirit Potion",
 			"timesDropped": 246,
-			"dropRate": 0.07169921305741767
+			"dropRate": 0.07165744247014273
 		},
 		{
 			"itemName": "Small Amethyst",
 			"timesDropped": 176,
-			"dropRate": 0.05129699795977849
+			"dropRate": 0.051267113311972035
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 149,
-			"dropRate": 0.04342757213640338
+			"dropRate": 0.043402272065249055
 		},
 		{
 			"itemName": "Metal Spats",
 			"timesDropped": 117,
-			"dropRate": 0.034100845234625476
+			"dropRate": 0.03408097873579959
 		},
 		{
 			"itemName": "Gearwheel Chain",
 			"timesDropped": 72,
-			"dropRate": 0.02098513552900029
+			"dropRate": 0.020972909991261286
 		},
 		{
 			"itemName": "Crystal Mace",
 			"timesDropped": 21,
-			"dropRate": 0.0061206645292917515
+			"dropRate": 0.006117098747451209
 		},
 		{
 			"itemName": "Steel Boots",
 			"timesDropped": 17,
-			"dropRate": 0.004954823666569514
+			"dropRate": 0.004951937081270026
 		}
 	]
 }
