@@ -1,56 +1,56 @@
 {
 	"monsterName": "Wild Warrior",
-	"timesKilled": 19001,
+	"timesKilled": 19021,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 12485,
-			"dropRate": 0.6570706804905005
+			"timesDropped": 12494,
+			"dropRate": 0.6568529520004206
 		},
 		{
 			"itemName": "Axe",
-			"timesDropped": 3978,
-			"dropRate": 0.20935740224198726
+			"timesDropped": 3980,
+			"dropRate": 0.20924241627674675
 		},
 		{
 			"itemName": "Brass Shield",
-			"timesDropped": 3296,
-			"dropRate": 0.17346455449713172
+			"timesDropped": 3302,
+			"dropRate": 0.17359760264970295
 		},
 		{
 			"itemName": "Mace",
-			"timesDropped": 2529,
-			"dropRate": 0.13309825798642178
+			"timesDropped": 2531,
+			"dropRate": 0.13306345618001156
 		},
 		{
 			"itemName": "Egg",
-			"timesDropped": 2392,
-			"dropRate": 0.12588811115204462
+			"timesDropped": 2397,
+			"dropRate": 0.12601861100888492
 		},
 		{
 			"itemName": "Chain Helmet",
-			"timesDropped": 1013,
-			"dropRate": 0.05331298352718278
+			"timesDropped": 1016,
+			"dropRate": 0.05341464696913937
 		},
 		{
 			"itemName": "Brass Armor",
-			"timesDropped": 502,
-			"dropRate": 0.026419662123046157
+			"timesDropped": 503,
+			"dropRate": 0.026444456127438096
 		},
 		{
 			"itemName": "Steel Shield",
 			"timesDropped": 229,
-			"dropRate": 0.01205199726330193
+			"dropRate": 0.012039324956626886
 		},
 		{
 			"itemName": "Iron Helmet",
 			"timesDropped": 184,
-			"dropRate": 0.009683700857849586
+			"dropRate": 0.009673518742442563
 		},
 		{
 			"itemName": "Doll",
 			"timesDropped": 97,
-			"dropRate": 0.005104994473975054
+			"dropRate": 0.005099626728352873
 		}
 	]
 }

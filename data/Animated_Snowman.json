@@ -1,56 +1,56 @@
 {
 	"monsterName": "Animated Snowman",
-	"timesKilled": 1092,
+	"timesKilled": 1094,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1092,
+			"timesDropped": 1094,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Twig Arms",
-			"timesDropped": 977,
-			"dropRate": 0.8946886446886447
+			"timesDropped": 979,
+			"dropRate": 0.8948811700182815
 		},
 		{
 			"itemName": "Shiver Arrow",
 			"timesDropped": 83,
-			"dropRate": 0.076007326007326
+			"dropRate": 0.07586837294332724
 		},
 		{
 			"itemName": "Snowball",
 			"timesDropped": 61,
-			"dropRate": 0.055860805860805864
+			"dropRate": 0.055758683729433274
 		},
 		{
 			"itemName": "Ice Rapier",
 			"timesDropped": 55,
-			"dropRate": 0.05036630036630037
+			"dropRate": 0.050274223034734916
 		},
 		{
 			"itemName": "Hailstorm Rod",
 			"timesDropped": 36,
-			"dropRate": 0.03296703296703297
+			"dropRate": 0.03290676416819013
 		},
 		{
 			"itemName": "Glacier Mask",
 			"timesDropped": 34,
-			"dropRate": 0.031135531135531136
+			"dropRate": 0.031078610603290677
 		},
 		{
 			"itemName": "Glacier Amulet",
 			"timesDropped": 31,
-			"dropRate": 0.028388278388278388
+			"dropRate": 0.0283363802559415
 		},
 		{
 			"itemName": "Moonlight Rod",
 			"timesDropped": 19,
-			"dropRate": 0.0173992673992674
+			"dropRate": 0.01736745886654479
 		},
 		{
 			"itemName": "Glacier Kilt",
 			"timesDropped": 15,
-			"dropRate": 0.013736263736263736
+			"dropRate": 0.013711151736745886
 		}
 	]
 }

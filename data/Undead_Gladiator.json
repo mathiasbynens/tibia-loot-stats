@@ -1,101 +1,101 @@
 {
 	"monsterName": "Undead Gladiator",
-	"timesKilled": 3752,
+	"timesKilled": 3870,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 3567,
-			"dropRate": 0.9506929637526652
+			"timesDropped": 3682,
+			"dropRate": 0.951421188630491
 		},
 		{
 			"itemName": "Throwing Star",
-			"timesDropped": 620,
-			"dropRate": 0.1652452025586354
+			"timesDropped": 631,
+			"dropRate": 0.16304909560723513
 		},
 		{
 			"itemName": "Scimitar",
-			"timesDropped": 431,
-			"dropRate": 0.11487206823027718
+			"timesDropped": 446,
+			"dropRate": 0.11524547803617571
 		},
 		{
 			"itemName": "Hunting Spear",
-			"timesDropped": 199,
-			"dropRate": 0.05303837953091684
-		},
-		{
-			"itemName": "Brass Armor",
-			"timesDropped": 187,
-			"dropRate": 0.04984008528784648
-		},
-		{
-			"itemName": "Brass Legs",
-			"timesDropped": 186,
-			"dropRate": 0.04957356076759062
+			"timesDropped": 203,
+			"dropRate": 0.0524547803617571
 		},
 		{
 			"itemName": "Belted Cape",
-			"timesDropped": 184,
-			"dropRate": 0.04904051172707889
+			"timesDropped": 193,
+			"dropRate": 0.04987080103359173
+		},
+		{
+			"itemName": "Brass Armor",
+			"timesDropped": 193,
+			"dropRate": 0.04987080103359173
+		},
+		{
+			"itemName": "Brass Legs",
+			"timesDropped": 191,
+			"dropRate": 0.04935400516795865
 		},
 		{
 			"itemName": "Broken Gladiator Shield",
-			"timesDropped": 153,
-			"dropRate": 0.04077825159914712
+			"timesDropped": 159,
+			"dropRate": 0.04108527131782946
 		},
 		{
 			"itemName": "Two Handed Sword",
-			"timesDropped": 73,
-			"dropRate": 0.01945628997867804
-		},
-		{
-			"itemName": "Protection Amulet",
-			"timesDropped": 67,
-			"dropRate": 0.017857142857142856
+			"timesDropped": 78,
+			"dropRate": 0.020155038759689922
 		},
 		{
 			"itemName": "Plate Armor",
-			"timesDropped": 65,
-			"dropRate": 0.01732409381663113
+			"timesDropped": 70,
+			"dropRate": 0.01808785529715762
+		},
+		{
+			"itemName": "Protection Amulet",
+			"timesDropped": 68,
+			"dropRate": 0.01757105943152455
 		},
 		{
 			"itemName": "Plate Legs",
-			"timesDropped": 61,
-			"dropRate": 0.016257995735607676
+			"timesDropped": 62,
+			"dropRate": 0.016020671834625324
 		},
 		{
 			"itemName": "Dark Helmet",
-			"timesDropped": 56,
-			"dropRate": 0.014925373134328358
+			"timesDropped": 59,
+			"dropRate": 0.01524547803617571
 		},
 		{
 			"itemName": "Health Potion",
 			"timesDropped": 32,
-			"dropRate": 0.008528784648187633
+			"dropRate": 0.008268733850129198
 		},
 		{
 			"itemName": "Knight Axe",
-			"timesDropped": 20,
-			"dropRate": 0.005330490405117271
+			"timesDropped": 21,
+			"dropRate": 0.005426356589147287
 		},
 		{
 			"itemName": "Crusader Helmet",
 			"timesDropped": 9,
-			"dropRate": 0.002398720682302772
+			"dropRate": 0.002325581395348837
 		},
 		{
 			"itemName": "Flask of Warrior's Sweat",
 			"timesDropped": 7,
-			"dropRate": 0.0018656716417910447
+			"dropRate": 0.0018087855297157622
 		},
 		{
 			"itemName": "Stealth Ring",
 			"timesDropped": 4,
-			"dropRate": 0.0010660980810234541
+			"dropRate": 0.0010335917312661498
 		},
 		{
 			"itemName": "Stone Skin Amulet",
 			"timesDropped": 4,
-			"dropRate": 0.0010660980810234541
+			"dropRate": 0.0010335917312661498
 		}
 	]
 }
