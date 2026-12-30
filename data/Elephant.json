@@ -1,26 +1,26 @@
 {
 	"monsterName": "Elephant",
-	"timesKilled": 12517,
+	"timesKilled": 12532,
 	"items": [
 		{
 			"itemName": "Meat",
-			"timesDropped": 5039,
-			"dropRate": 0.4025725013980986
+			"timesDropped": 5045,
+			"dropRate": 0.40256942227896586
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 3709,
-			"dropRate": 0.2963170088679396
+			"timesDropped": 3713,
+			"dropRate": 0.29628151931056496
 		},
 		{
 			"itemName": "Tusk",
 			"timesDropped": 142,
-			"dropRate": 0.01134457138291923
+			"dropRate": 0.011330992658793488
 		},
 		{
 			"itemName": "Tusk Shield",
 			"timesDropped": 19,
-			"dropRate": 0.0015179356075736997
+			"dropRate": 0.0015161187360357485
 		}
 	]
 }

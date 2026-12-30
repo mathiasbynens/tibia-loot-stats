@@ -1,21 +1,21 @@
 {
 	"monsterName": "Starving Wolf",
-	"timesKilled": 3155,
+	"timesKilled": 3372,
 	"items": [
 		{
 			"itemName": "Dirty Fur",
-			"timesDropped": 2048,
-			"dropRate": 0.6491283676703645
+			"timesDropped": 2181,
+			"dropRate": 0.646797153024911
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 166,
-			"dropRate": 0.0526148969889065
+			"timesDropped": 173,
+			"dropRate": 0.051304863582443655
 		},
 		{
 			"itemName": "Wolf Paw",
-			"timesDropped": 46,
-			"dropRate": 0.014580031695721078
+			"timesDropped": 50,
+			"dropRate": 0.01482799525504152
 		}
 	]
 }

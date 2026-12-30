@@ -1,46 +1,46 @@
 {
 	"monsterName": "Tarantula",
-	"timesKilled": 15545,
+	"timesKilled": 15552,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 12344,
-			"dropRate": 0.7940816982952718
+			"timesDropped": 12351,
+			"dropRate": 0.7941743827160493
 		},
 		{
 			"itemName": "Tarantula Egg",
 			"timesDropped": 1531,
-			"dropRate": 0.09848825989064008
+			"dropRate": 0.09844393004115226
 		},
 		{
 			"itemName": "Spider Fangs",
-			"timesDropped": 769,
-			"dropRate": 0.049469282727565136
+			"timesDropped": 770,
+			"dropRate": 0.049511316872427984
 		},
 		{
 			"itemName": "Brass Legs",
 			"timesDropped": 464,
-			"dropRate": 0.029848825989064007
+			"dropRate": 0.029835390946502057
 		},
 		{
 			"itemName": "Plate Shield",
 			"timesDropped": 276,
-			"dropRate": 0.017754905114184625
+			"dropRate": 0.017746913580246913
 		},
 		{
 			"itemName": "Steel Helmet",
 			"timesDropped": 158,
-			"dropRate": 0.010164039884207141
+			"dropRate": 0.010159465020576132
 		},
 		{
 			"itemName": "Monk Robe",
 			"timesDropped": 51,
-			"dropRate": 0.003280797684142811
+			"dropRate": 0.003279320987654321
 		},
 		{
 			"itemName": "Time Ring",
 			"timesDropped": 23,
-			"dropRate": 0.001479575426182052
+			"dropRate": 0.0014789094650205761
 		}
 	]
 }

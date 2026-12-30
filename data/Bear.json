@@ -1,26 +1,26 @@
 {
 	"monsterName": "Bear",
-	"timesKilled": 61647,
+	"timesKilled": 61784,
 	"items": [
 		{
 			"itemName": "Meat",
-			"timesDropped": 24646,
-			"dropRate": 0.3997923662140899
+			"timesDropped": 24702,
+			"dropRate": 0.3998122491259873
 		},
 		{
 			"itemName": "Ham",
-			"timesDropped": 12270,
-			"dropRate": 0.19903644946226093
+			"timesDropped": 12293,
+			"dropRate": 0.1989673701929302
 		},
 		{
 			"itemName": "Bear Paw",
-			"timesDropped": 1232,
-			"dropRate": 0.019984751893847227
+			"timesDropped": 1234,
+			"dropRate": 0.019972808494108506
 		},
 		{
 			"itemName": "Honeycomb",
 			"timesDropped": 297,
-			"dropRate": 0.004817752688695313
+			"dropRate": 0.004807069791531788
 		}
 	]
 }

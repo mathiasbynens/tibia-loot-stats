@@ -1,66 +1,66 @@
 {
 	"monsterName": "Goblin",
-	"timesKilled": 50753,
+	"timesKilled": 50759,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 25509,
-			"dropRate": 0.5026106831123284
+			"timesDropped": 25512,
+			"dropRate": 0.5026103745148643
 		},
 		{
 			"itemName": "Small Stone",
-			"timesDropped": 7684,
-			"dropRate": 0.15139991724627117
+			"timesDropped": 7686,
+			"dropRate": 0.15142142280186766
 		},
 		{
 			"itemName": "Fish",
 			"timesDropped": 6575,
-			"dropRate": 0.1295489921778023
+			"dropRate": 0.12953367875647667
 		},
 		{
 			"itemName": "Small Axe",
-			"timesDropped": 4998,
-			"dropRate": 0.09847693732390203
+			"timesDropped": 4999,
+			"dropRate": 0.09848499773439193
 		},
 		{
 			"itemName": "Short Sword",
 			"timesDropped": 4445,
-			"dropRate": 0.08758102969282604
+			"dropRate": 0.08757067712129869
 		},
 		{
 			"itemName": "Bone Club",
 			"timesDropped": 2512,
-			"dropRate": 0.04949461115599078
+			"dropRate": 0.04948876061388128
 		},
 		{
 			"itemName": "Leather Armor",
 			"timesDropped": 1313,
-			"dropRate": 0.02587039189801588
+			"dropRate": 0.025867333871825687
 		},
 		{
 			"itemName": "Leather Helmet",
 			"timesDropped": 999,
-			"dropRate": 0.019683565503517034
+			"dropRate": 0.019681238795090525
 		},
 		{
 			"itemName": "Dagger",
 			"timesDropped": 892,
-			"dropRate": 0.017575315744882077
+			"dropRate": 0.017573238243464212
 		},
 		{
 			"itemName": "Bone",
 			"timesDropped": 542,
-			"dropRate": 0.010679171674580813
+			"dropRate": 0.01067790933627534
 		},
 		{
 			"itemName": "Mouldy Cheese",
 			"timesDropped": 498,
-			"dropRate": 0.009812227848600082
+			"dropRate": 0.009811067987943026
 		},
 		{
 			"itemName": "Goblin Ear",
 			"timesDropped": 495,
-			"dropRate": 0.009753118042283215
+			"dropRate": 0.009751965168738549
 		}
 	]
 }

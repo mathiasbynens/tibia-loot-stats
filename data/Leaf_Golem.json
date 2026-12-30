@@ -1,36 +1,36 @@
 {
 	"monsterName": "Leaf Golem",
-	"timesKilled": 69982,
+	"timesKilled": 69990,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 61233,
-			"dropRate": 0.8749821382641251
+			"timesDropped": 61241,
+			"dropRate": 0.8749964280611516
 		},
 		{
 			"itemName": "Fir Cone",
-			"timesDropped": 10394,
-			"dropRate": 0.14852390614729502
+			"timesDropped": 10396,
+			"dropRate": 0.14853550507215316
 		},
 		{
 			"itemName": "Dowser",
 			"timesDropped": 8503,
-			"dropRate": 0.1215026721156869
+			"dropRate": 0.121488784112016
 		},
 		{
 			"itemName": "Swampling Club",
-			"timesDropped": 3578,
-			"dropRate": 0.05112743276842616
+			"timesDropped": 3579,
+			"dropRate": 0.0511358765537934
 		},
 		{
 			"itemName": "White Mushroom",
 			"timesDropped": 3473,
-			"dropRate": 0.04962704695493127
+			"dropRate": 0.04962137448206887
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 681,
-			"dropRate": 0.009731073704666915
+			"dropRate": 0.009729961423060438
 		}
 	]
 }

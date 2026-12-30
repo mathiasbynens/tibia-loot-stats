@@ -1,36 +1,36 @@
 {
 	"monsterName": "Insectoid Worker",
-	"timesKilled": 59303,
+	"timesKilled": 59331,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 59303,
+			"timesDropped": 59331,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Compound Eye",
-			"timesDropped": 8879,
-			"dropRate": 0.14972261099775727
+			"timesDropped": 8885,
+			"dropRate": 0.14975308017731034
 		},
 		{
 			"itemName": "Dung Ball",
-			"timesDropped": 8637,
-			"dropRate": 0.14564187309242366
+			"timesDropped": 8643,
+			"dropRate": 0.1456742680891945
 		},
 		{
 			"itemName": "Health Potion",
-			"timesDropped": 2908,
-			"dropRate": 0.04903630507731481
+			"timesDropped": 2910,
+			"dropRate": 0.04904687262982252
 		},
 		{
 			"itemName": "Small Emerald",
 			"timesDropped": 1696,
-			"dropRate": 0.02859889044399103
+			"dropRate": 0.028585393807621647
 		},
 		{
 			"itemName": "Epee",
 			"timesDropped": 330,
-			"dropRate": 0.005564642598182217
+			"dropRate": 0.005562016483794306
 		}
 	]
 }
