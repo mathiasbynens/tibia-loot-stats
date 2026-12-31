@@ -1,16 +1,21 @@
 {
 	"monsterName": "Bug",
-	"timesKilled": 36062,
+	"timesKilled": 36063,
 	"items": [
 		{
 			"itemName": "Gold Coin",
 			"timesDropped": 17956,
-			"dropRate": 0.49792024846098387
+			"dropRate": 0.4979064415051438
 		},
 		{
 			"itemName": "Cherry",
 			"timesDropped": 1112,
-			"dropRate": 0.030835782818479287
+			"dropRate": 0.030834927765299613
+		},
+		{
+			"itemName": "Nothing.",
+			"timesDropped": 1,
+			"dropRate": 0.000027729251587499655
 		}
 	]
 }

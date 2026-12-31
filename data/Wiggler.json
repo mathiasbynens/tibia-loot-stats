@@ -1,81 +1,86 @@
 {
 	"monsterName": "Wiggler",
-	"timesKilled": 1244,
+	"timesKilled": 1297,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 1244,
-			"dropRate": 1
+			"timesDropped": 1296,
+			"dropRate": 0.9992289899768697
 		},
 		{
 			"itemName": "Drill Bolt",
-			"timesDropped": 202,
-			"dropRate": 0.16237942122186494
+			"timesDropped": 214,
+			"dropRate": 0.16499614494988435
 		},
 		{
 			"itemName": "Platinum Coin",
-			"timesDropped": 188,
-			"dropRate": 0.15112540192926044
+			"timesDropped": 195,
+			"dropRate": 0.15034695451040864
 		},
 		{
 			"itemName": "Crystalline Arrow",
-			"timesDropped": 181,
-			"dropRate": 0.1454983922829582
+			"timesDropped": 188,
+			"dropRate": 0.14494988434849654
 		},
 		{
 			"itemName": "White Mushroom",
-			"timesDropped": 82,
-			"dropRate": 0.06591639871382636
+			"timesDropped": 86,
+			"dropRate": 0.06630686198920586
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 71,
-			"dropRate": 0.05707395498392283
+			"timesDropped": 75,
+			"dropRate": 0.05782575173477255
 		},
 		{
 			"itemName": "Strong Health Potion",
-			"timesDropped": 59,
-			"dropRate": 0.04742765273311897
+			"timesDropped": 64,
+			"dropRate": 0.04934464148033924
 		},
 		{
 			"itemName": "Green Crystal Splinter",
-			"timesDropped": 53,
-			"dropRate": 0.04260450160771704
+			"timesDropped": 54,
+			"dropRate": 0.04163454124903624
 		},
 		{
 			"itemName": "Green Crystal Fragment",
 			"timesDropped": 23,
-			"dropRate": 0.018488745980707395
+			"dropRate": 0.017733230531996914
 		},
 		{
 			"itemName": "Serpent Sword",
+			"timesDropped": 23,
+			"dropRate": 0.017733230531996914
+		},
+		{
+			"itemName": "Blue Piece of Cloth",
 			"timesDropped": 22,
-			"dropRate": 0.017684887459807074
+			"dropRate": 0.016962220508866616
 		},
 		{
 			"itemName": "Yellow Piece of Cloth",
 			"timesDropped": 21,
-			"dropRate": 0.016881028938906754
-		},
-		{
-			"itemName": "Blue Piece of Cloth",
-			"timesDropped": 20,
-			"dropRate": 0.01607717041800643
+			"dropRate": 0.016191210485736313
 		},
 		{
 			"itemName": "Black Shield",
 			"timesDropped": 16,
-			"dropRate": 0.012861736334405145
+			"dropRate": 0.01233616037008481
 		},
 		{
 			"itemName": "Terra Rod",
 			"timesDropped": 15,
-			"dropRate": 0.012057877813504822
+			"dropRate": 0.01156515034695451
 		},
 		{
 			"itemName": "Green Piece of Cloth",
 			"timesDropped": 10,
-			"dropRate": 0.008038585209003215
+			"dropRate": 0.007710100231303007
+		},
+		{
+			"itemName": "Gold Coins.",
+			"timesDropped": 1,
+			"dropRate": 0.0007710100231303007
 		}
 	]
 }
