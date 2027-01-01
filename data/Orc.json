@@ -1,61 +1,61 @@
 {
 	"monsterName": "Orc",
-	"timesKilled": 36333,
+	"timesKilled": 36349,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 30763,
-			"dropRate": 0.84669584124625
+			"timesDropped": 30778,
+			"dropRate": 0.8467358111639935
 		},
 		{
 			"itemName": "Meat",
 			"timesDropped": 3610,
-			"dropRate": 0.09935870971293315
+			"dropRate": 0.09931497427714656
 		},
 		{
 			"itemName": "Studded Armor",
 			"timesDropped": 2901,
-			"dropRate": 0.07984476921806621
+			"dropRate": 0.0798096233734078
 		},
 		{
 			"itemName": "Studded Shield",
-			"timesDropped": 2517,
-			"dropRate": 0.06927586491619189
+			"timesDropped": 2519,
+			"dropRate": 0.06930039340834686
 		},
 		{
 			"itemName": "Sabre",
-			"timesDropped": 2238,
-			"dropRate": 0.061596895384361326
+			"timesDropped": 2239,
+			"dropRate": 0.06159729291039644
 		},
 		{
 			"itemName": "Axe",
 			"timesDropped": 1873,
-			"dropRate": 0.051550931659923485
+			"dropRate": 0.05152824011664695
 		},
 		{
 			"itemName": "Studded Helmet",
-			"timesDropped": 1089,
-			"dropRate": 0.02997275204359673
+			"timesDropped": 1092,
+			"dropRate": 0.030042091942006657
 		},
 		{
 			"itemName": "Heavy Old Tome",
 			"timesDropped": 688,
-			"dropRate": 0.018935953540858173
+			"dropRate": 0.018927618366392472
 		},
 		{
 			"itemName": "Orc Leather",
 			"timesDropped": 180,
-			"dropRate": 0.0049541738915035915
+			"dropRate": 0.0049519931772538444
 		},
 		{
 			"itemName": "Orc Tooth",
 			"timesDropped": 29,
-			"dropRate": 0.000798172460297801
+			"dropRate": 0.0007978211230020083
 		},
 		{
 			"itemName": "Soul Prism",
 			"timesDropped": 1,
-			"dropRate": 0.000027523188286131065
+			"dropRate": 0.000027511073206965803
 		}
 	]
 }

@@ -1,51 +1,51 @@
 {
 	"monsterName": "Bandit",
-	"timesKilled": 25893,
+	"timesKilled": 25910,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 12725,
-			"dropRate": 0.49144556443826515
+			"timesDropped": 12735,
+			"dropRate": 0.491509069857198
 		},
 		{
 			"itemName": "Axe",
-			"timesDropped": 7757,
-			"dropRate": 0.29957903680531417
+			"timesDropped": 7764,
+			"dropRate": 0.2996526437668854
 		},
 		{
 			"itemName": "Brass Shield",
-			"timesDropped": 4354,
-			"dropRate": 0.1681535550148689
+			"timesDropped": 4359,
+			"dropRate": 0.16823620223851796
 		},
 		{
 			"itemName": "Leather Legs",
-			"timesDropped": 3891,
-			"dropRate": 0.1502722743598656
+			"timesDropped": 3896,
+			"dropRate": 0.150366653801621
 		},
 		{
 			"itemName": "Mace",
 			"timesDropped": 2656,
-			"dropRate": 0.10257598578766462
+			"dropRate": 0.10250868390582786
 		},
 		{
 			"itemName": "Tomato",
-			"timesDropped": 1979,
-			"dropRate": 0.07642992314525161
+			"timesDropped": 1980,
+			"dropRate": 0.07641837128521806
 		},
 		{
 			"itemName": "Chain Helmet",
-			"timesDropped": 1303,
-			"dropRate": 0.05032248097941529
+			"timesDropped": 1306,
+			"dropRate": 0.05040524893863373
 		},
 		{
 			"itemName": "Brass Armor",
 			"timesDropped": 616,
-			"dropRate": 0.02379021357123547
+			"dropRate": 0.02377460439984562
 		},
 		{
 			"itemName": "Iron Helmet",
-			"timesDropped": 148,
-			"dropRate": 0.005715830533348782
+			"timesDropped": 149,
+			"dropRate": 0.005750675414897723
 		}
 	]
 }

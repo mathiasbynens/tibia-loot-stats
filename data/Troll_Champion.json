@@ -1,56 +1,56 @@
 {
 	"monsterName": "Troll Champion",
-	"timesKilled": 28841,
+	"timesKilled": 28908,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 18631,
-			"dropRate": 0.6459900835615964
+			"timesDropped": 18674,
+			"dropRate": 0.6459803514598035
 		},
 		{
 			"itemName": "Spear",
-			"timesDropped": 7234,
-			"dropRate": 0.2508234804618425
+			"timesDropped": 7248,
+			"dropRate": 0.25072644250726445
 		},
 		{
 			"itemName": "Leather Boots",
-			"timesDropped": 2862,
-			"dropRate": 0.09923372975971707
+			"timesDropped": 2867,
+			"dropRate": 0.09917669849176698
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 2853,
-			"dropRate": 0.09892167400575569
+			"timesDropped": 2862,
+			"dropRate": 0.09900373599003735
 		},
 		{
 			"itemName": "Wooden Shield",
-			"timesDropped": 1514,
-			"dropRate": 0.05249471238861343
-		},
-		{
-			"itemName": "Studded Club",
-			"timesDropped": 1461,
-			"dropRate": 0.05065705072639645
+			"timesDropped": 1518,
+			"dropRate": 0.05251141552511415
 		},
 		{
 			"itemName": "Arrow",
-			"timesDropped": 1460,
-			"dropRate": 0.050622377864845185
+			"timesDropped": 1463,
+			"dropRate": 0.05060882800608828
+		},
+		{
+			"itemName": "Studded Club",
+			"timesDropped": 1463,
+			"dropRate": 0.05060882800608828
 		},
 		{
 			"itemName": "Bunch of Troll Hair",
-			"timesDropped": 873,
-			"dropRate": 0.03026940813425332
+			"timesDropped": 877,
+			"dropRate": 0.030337622803376228
 		},
 		{
 			"itemName": "Trollroot",
-			"timesDropped": 258,
-			"dropRate": 0.008945598280226067
+			"timesDropped": 259,
+			"dropRate": 0.008959457589594575
 		},
 		{
 			"itemName": "Silver Amulet",
 			"timesDropped": 36,
-			"dropRate": 0.0012482230158454978
+			"dropRate": 0.0012453300124533001
 		}
 	]
 }

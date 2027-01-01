@@ -190,15 +190,15 @@
 	},
 	"animated snowman": {
 		"Gold Coin": 1,
-		"Twig Arms": 0.8950729927007299,
-		"Shiver Arrow": 0.07572992700729927,
-		"Snowball": 0.055656934306569344,
-		"Ice Rapier": 0.05018248175182482,
-		"Hailstorm Rod": 0.032846715328467155,
-		"Glacier Mask": 0.03102189781021898,
-		"Glacier Amulet": 0.028284671532846715,
-		"Moonlight Rod": 0.017335766423357664,
-		"Glacier Kilt": 0.013686131386861315
+		"Twig Arms": 0.8945454545454545,
+		"Shiver Arrow": 0.07545454545454545,
+		"Snowball": 0.05545454545454546,
+		"Ice Rapier": 0.05,
+		"Hailstorm Rod": 0.03272727272727273,
+		"Glacier Mask": 0.03090909090909091,
+		"Glacier Amulet": 0.028181818181818183,
+		"Moonlight Rod": 0.017272727272727273,
+		"Glacier Kilt": 0.013636363636363636
 	},
 	"arachnophobica": {
 		"Platinum Coin": 0.8138995521433141,
@@ -322,34 +322,34 @@
 		"Small Diamond": 0.0020941625219700086
 	},
 	"azure frog": {
-		"Gold Coin": 0.7452752670501233,
-		"Worm": 0.10106820049301561
+		"Gold Coin": 0.7455366304124769,
+		"Worm": 0.10096449825569465
 	},
 	"badger": {
-		"Beetroot": 0.4026896875734085,
-		"Badger Fur": 0.10039346957951609,
-		"Acorn": 0.04980032887009631
+		"Beetroot": 0.4027007192132688,
+		"Badger Fur": 0.10036694554528108,
+		"Acorn": 0.049787171583736974
 	},
 	"baleful bunny": {
 		"Platinum Coin": 1,
-		"Terra Amulet": 0.0851523665441971,
-		"Leaf Star": 0.07693970175059434,
-		"Snakebite Rod": 0.07521071968878323,
-		"Lightning Pendant": 0.06094661767884158,
-		"Strange Talisman": 0.0587853901015777,
-		"Sacred Tree Amulet": 0.020747784741733305,
-		"Yetislippers": 0.0012967365463583316
+		"Terra Amulet": 0.08520276100086281,
+		"Leaf Star": 0.0770060396893874,
+		"Snakebite Rod": 0.07549611734253667,
+		"Lightning Pendant": 0.06104400345125108,
+		"Strange Talisman": 0.058671268334771355,
+		"Sacred Tree Amulet": 0.02070750647109577,
+		"Yetislippers": 0.0012942191544434857
 	},
 	"bandit": {
-		"Gold Coin": 0.49144556443826515,
-		"Axe": 0.29957903680531417,
-		"Brass Shield": 0.1681535550148689,
-		"Leather Legs": 0.1502722743598656,
-		"Mace": 0.10257598578766462,
-		"Tomato": 0.07642992314525161,
-		"Chain Helmet": 0.05032248097941529,
-		"Brass Armor": 0.02379021357123547,
-		"Iron Helmet": 0.005715830533348782
+		"Gold Coin": 0.491509069857198,
+		"Axe": 0.2996526437668854,
+		"Brass Shield": 0.16823620223851796,
+		"Leather Legs": 0.150366653801621,
+		"Mace": 0.10250868390582786,
+		"Tomato": 0.07641837128521806,
+		"Chain Helmet": 0.05040524893863373,
+		"Brass Armor": 0.02377460439984562,
+		"Iron Helmet": 0.005750675414897723
 	},
 	"bane bringer": {
 		"Dry Piece of Wood": 1,
@@ -475,13 +475,13 @@
 		"Haunted Blade": 0.006923336710570753
 	},
 	"bat": {
-		"Bat Wing": 0.010724610650004664
+		"Bat Wing": 0.010735072788055567
 	},
 	"bear": {
-		"Meat": 0.3998122491259873,
-		"Ham": 0.1989673701929302,
-		"Bear Paw": 0.019972808494108506,
-		"Honeycomb": 0.004807069791531788
+		"Meat": 0.3997864008543966,
+		"Ham": 0.19893847697336484,
+		"Bear Paw": 0.019968283763228584,
+		"Honeycomb": 0.004805980776076896
 	},
 	"behemoth": {
 		"Gold Coin": 1,
@@ -649,12 +649,12 @@
 		"Stone Skin Amulet": 0.0009421124254160996
 	},
 	"blood crab": {
-		"Gold Coin": 0.859142978362325,
-		"Fish": 0.16369678970442653,
-		"Bloody Pincers": 0.056851930420025454,
-		"Chain Armor": 0.051124310564276625,
-		"Brass Legs": 0.02128411822938764,
-		"White Pearl": 0.0057276198557488335
+		"Gold Coin": 0.8593607305936073,
+		"Fish": 0.1641025641025641,
+		"Bloody Pincers": 0.05669125395152792,
+		"Chain Armor": 0.05100105374077977,
+		"Brass Legs": 0.021215314365999296,
+		"White Pearl": 0.005760449596066034
 	},
 	"blood hand": {
 		"Gold Coin": 1,
@@ -737,8 +737,8 @@
 		"Crystal Ring": 0.007401170005318206
 	},
 	"boar": {
-		"Gold Coin": 0.24834123222748816,
-		"Haunch of Boar": 0.2005416384563304
+		"Gold Coin": 0.24848075624577987,
+		"Haunch of Boar": 0.20040513166779203
 	},
 	"bog frog": {},
 	"bog raider": {
@@ -1021,9 +1021,9 @@
 		"Arbalest": 0.0004593371764543763
 	},
 	"bug": {
-		"Gold Coin": 0.4979064415051438,
-		"Cherry": 0.030834927765299613,
-		"Nothing.": 0.000027729251587499655
+		"Gold Coin": 0.49781029990575976,
+		"Cherry": 0.030822107655635013,
+		"Nothing.": 0.00002771772271190199
 	},
 	"bulltaur alchemist": {
 		"Platinum Coin": 1
@@ -1179,11 +1179,11 @@
 		"Boots of Haste": 0.0061209348336836895
 	},
 	"carrion worm": {
-		"Gold Coin": 0.577397944618898,
-		"Carrion Worm Fang": 0.09959320582357979,
-		"Meat": 0.0965600913502712,
-		"Worm": 0.020518127319440478,
-		"Coal": 0.0021410219811590064
+		"Gold Coin": 0.5774909064973968,
+		"Carrion Worm Fang": 0.09952927751230298,
+		"Meat": 0.0965337707724128,
+		"Worm": 0.02054061764496113,
+		"Coal": 0.0021396476713501176
 	},
 	"cat": {},
 	"cave chimera": {
@@ -1215,8 +1215,8 @@
 		"Cookie": 0.00944747002122165
 	},
 	"centipede": {
-		"Gold Coin": 0.8014323398170746,
-		"Centipede Leg": 0.10113896901116781
+		"Gold Coin": 0.801434787432051,
+		"Centipede Leg": 0.10113772233658339
 	},
 	"chakoya toolshaper": {
 		"Gold Coin": 0.7900252022814697,
@@ -1268,10 +1268,10 @@
 		"Mushroom Backpack": 0.0050777530942557915
 	},
 	"chicken": {
-		"Chicken Feather": 0.17837329992841805,
-		"Worm": 0.08853793843951324,
-		"Meat": 0.01762705798138869,
-		"Egg": 0.008500357909806728
+		"Chicken Feather": 0.1783573409680594,
+		"Worm": 0.08853001699919477,
+		"Meat": 0.01762548089827324,
+		"Egg": 0.008499597387492171
 	},
 	"chocolate blob": {},
 	"choking fear": {
@@ -1375,11 +1375,11 @@
 		"Brooch of Embracement": 0.007800045547711227
 	},
 	"clomp": {
-		"Raw Meat": 0.18097151205259313,
-		"Hardened Bone": 0.07788531775018262,
-		"Thick Fur": 0.07076333089846604,
-		"Tusk Shield": 0.00547845142439737,
-		"Furry Club": 0.004474068663257853
+		"Raw Meat": 0.1807667789818778,
+		"Hardened Bone": 0.07795282761132866,
+		"Thick Fur": 0.07075858300701211,
+		"Tusk Shield": 0.005463983243784719,
+		"Furry Club": 0.0045533193698206
 	},
 	"cobra assassin": {
 		"Platinum Coin": 0.7189262350552673,
@@ -1436,7 +1436,7 @@
 		"Onyx Chip": 0.009343702791920774
 	},
 	"cobra": {
-		"Cobra Tongue": 0.05218636127017179
+		"Cobra Tongue": 0.0521782126685057
 	},
 	"converter": {
 		"Crystal Coin": 0.6096139839766934,
@@ -1453,8 +1453,8 @@
 		"White Gem": 0.0021849963583394027
 	},
 	"coral frog": {
-		"Gold Coin": 0.7592692101020957,
-		"Worm": 0.1061257388500806
+		"Gold Coin": 0.7593984962406015,
+		"Worm": 0.1060687432867884
 	},
 	"corrupted ghost": {
 		"Gold Coin": 1,
@@ -1554,9 +1554,9 @@
 		"Cow Bell": 0.002925877763328999
 	},
 	"crab": {
-		"Gold Coin": 0.8024697431860671,
-		"Crab Pincers": 0.1988094066712585,
-		"Fish": 0.1965954934566565
+		"Gold Coin": 0.8024594195769799,
+		"Crab Pincers": 0.19877029021151008,
+		"Fish": 0.19660600098376782
 	},
 	"crape man": {
 		"Platinum Coin": 0.521594684385382,
@@ -1686,14 +1686,14 @@
 		"Amber with a Dragonfly": 0.006570841889117043
 	},
 	"crimson frog": {
-		"Gold Coin": 0.7549174768256839,
-		"Worm": 0.09654080940538096
+		"Gold Coin": 0.7546871470521798,
+		"Worm": 0.09645358030268805
 	},
 	"crocodile": {
-		"Gold Coin": 0.4986864793131776,
-		"Ham": 0.3987054373437091,
-		"Piece of Crocodile Leather": 0.2008738749311643,
-		"Crocodile Boots": 0.0008395699235359435
+		"Gold Coin": 0.4986820011916154,
+		"Ham": 0.39871269431455036,
+		"Piece of Crocodile Leather": 0.2008684348312781,
+		"Crocodile Boots": 0.000839547186162818
 	},
 	"crusader": {
 		"Gold Coin": 0.8446302816901409,
@@ -1902,18 +1902,18 @@
 		"Werepanther Trophy": 0.002554278416347382
 	},
 	"cursed ape": {
-		"Gold Coin": 0.6058927222362125,
-		"Platinum Coin": 0.47418786199949636,
-		"Banana": 0.41123142785192646,
-		"Kongra's Shoulderpad": 0.1352304205489801,
-		"Small Amethyst": 0.0800805842357089,
-		"Protection Amulet": 0.018635104507680685,
-		"Plate Armor": 0.012591286829513977,
-		"Ape Fur": 0.01032485520020146,
-		"Stone Skin Amulet": 0.007302946361118106,
-		"Health Potion": 0.006295643414756988,
-		"Power Ring": 0.005036514731805591,
-		"Club Ring": 0.002770083102493075
+		"Gold Coin": 0.6063643197193685,
+		"Platinum Coin": 0.4743172137308945,
+		"Banana": 0.4114257078426459,
+		"Kongra's Shoulderpad": 0.13555499874718116,
+		"Small Amethyst": 0.07992984214482586,
+		"Protection Amulet": 0.018541718867451765,
+		"Plate Armor": 0.012528188423953895,
+		"Ape Fur": 0.010273114507642195,
+		"Stone Skin Amulet": 0.00726634928589326,
+		"Health Potion": 0.006514657980456026,
+		"Power Ring": 0.005011275369581559,
+		"Club Ring": 0.002756201453269857
 	},
 	"cursed book": {
 		"Platinum Coin": 0.756551724137931,
@@ -2401,9 +2401,9 @@
 		"Giant Shimmering Pearl (Brown)": 0.007687120701281187
 	},
 	"deer": {
-		"Meat": 0.7998476770753998,
-		"Ham": 0.5023610053313023,
-		"Antlers": 0.011728865194211728
+		"Meat": 0.7997489253243047,
+		"Ham": 0.5025678091832465,
+		"Antlers": 0.011716818199109826
 	},
 	"defiler": {
 		"Gold Coin": 1,
@@ -2472,37 +2472,37 @@
 	"demon": {
 		"Gold Coin": 1,
 		"Platinum Coin": 1,
-		"Great Spirit Potion": 0.25351265649773114,
-		"Great Mana Potion": 0.2523098791755508,
-		"Ultimate Health Potion": 0.20212126182275436,
-		"Demonic Essence": 0.20083647695587994,
-		"Fire Mushroom": 0.20075446941118583,
-		"Demon Horn": 0.19782953365042918,
-		"Assassin Star": 0.14895303701273852,
-		"Small Amethyst": 0.10248209501940846,
-		"Small Topaz": 0.10204472144770652,
-		"Small Emerald": 0.09985785358919687,
-		"Small Ruby": 0.09942048001749494,
-		"Fire Axe": 0.04204253457984801,
-		"Talon": 0.03468919140560932,
-		"Red Gem": 0.028921327428790115,
-		"Orb": 0.028893991580558744,
-		"Ring of Healing": 0.025477010551637418,
-		"Stealth Ring": 0.02430156907768848,
-		"Giant Sword": 0.020283199387677,
-		"Ice Rapier": 0.01976381827128096,
-		"Golden Sickle": 0.014980044830791099,
-		"Purple Tome": 0.012601826034661855,
-		"Gold Ring": 0.011535727953638402,
-		"Devil Helmet": 0.011317041167787437,
-		"Demon Shield": 0.006997977147230878,
-		"Platinum Amulet": 0.006861297906074025,
-		"Might Ring": 0.005467169646274124,
-		"Mastermind Shield": 0.004783773440489858,
-		"Golden Legs": 0.003799682904160516,
-		"Demonrage Sword": 0.0013394565633371603,
-		"Magic Plate Armor": 0.0009567546880979717,
-		"Demon Trophy": 0.0006560603575528948
+		"Great Spirit Potion": 0.2536007391706071,
+		"Great Mana Potion": 0.25251372357193325,
+		"Ultimate Health Potion": 0.20245665525300288,
+		"Fire Mushroom": 0.20071743029512473,
+		"Demonic Essence": 0.2006359041252242,
+		"Demon Horn": 0.19789118973857275,
+		"Assassin Star": 0.14905701396815044,
+		"Small Amethyst": 0.10239686939507582,
+		"Small Topaz": 0.10209794010544052,
+		"Small Emerald": 0.10005978585792706,
+		"Small Ruby": 0.09932605032882222,
+		"Fire Axe": 0.04195880210881026,
+		"Talon": 0.03478449915756291,
+		"Orb": 0.028941790314691015,
+		"Red Gem": 0.028941790314691015,
+		"Ring of Healing": 0.02549051578890157,
+		"Stealth Ring": 0.0242676232403935,
+		"Giant Sword": 0.020327191695200825,
+		"Ice Rapier": 0.019729333115930215,
+		"Golden Sickle": 0.015027990651665851,
+		"Purple Tome": 0.012609380944616555,
+		"Gold Ring": 0.011495189955975869,
+		"Devil Helmet": 0.011386488396108485,
+		"Demon Shield": 0.006956899831512582,
+		"Platinum Amulet": 0.006875373661612044,
+		"Might Ring": 0.005489428773302897,
+		"Mastermind Shield": 0.0047828686341649,
+		"Golden Legs": 0.0038045545953584435,
+		"Demonrage Sword": 0.0013315941083754553,
+		"Magic Plate Armor": 0.0009511386488396109,
+		"Demon Trophy": 0.0006522093592043046
 	},
 	"destroyer": {
 		"Gold Coin": 0.9437485228078468,
@@ -2880,7 +2880,7 @@
 		"Spiked Squelcher": 0.005151345218377913
 	},
 	"dromedary": {
-		"Meat": 0.3504273504273504
+		"Meat": 0.3506339144215531
 	},
 	"dryad": {
 		"White Mushroom": 0.5517500817795224,
@@ -3509,15 +3509,15 @@
 		"Swamplair Armor": 0.0027835768963117608
 	},
 	"feverish citizen": {
-		"Gold Coin": 0.29840950271793837,
-		"Worm": 0.250332192470304,
-		"Bone": 0.048641030803301795,
-		"Ludicrous Piece of Cloth": 0.02210589893295752,
-		"Voluminous Piece of Cloth": 0.020897926313670222,
-		"Ominous Piece of Cloth": 0.02037447151197906,
-		"Obvious Piece of Cloth": 0.019569156432454198,
-		"Luminous Piece of Cloth": 0.019005435876786794,
-		"Dubious Piece of Cloth": 0.017153211193879605
+		"Gold Coin": 0.29858543642501206,
+		"Worm": 0.2504018646519852,
+		"Bone": 0.048665809355409095,
+		"Ludicrous Piece of Cloth": 0.022062369393988104,
+		"Voluminous Piece of Cloth": 0.020896961903230992,
+		"Ominous Piece of Cloth": 0.020334351390451696,
+		"Obvious Piece of Cloth": 0.019530622086481274,
+		"Luminous Piece of Cloth": 0.018968011573701978,
+		"Dubious Piece of Cloth": 0.017159620639768527
 	},
 	"feversleep": {
 		"Gold Coin": 1,
@@ -3635,8 +3635,8 @@
 		"Elvish Bow": 0.0008921965443704574
 	},
 	"fox": {
-		"Meat": 0.4927328189485017,
-		"Fox Paw": 0.016867037502242957
+		"Meat": 0.49256139093027423,
+		"Fox Paw": 0.016848897651908945
 	},
 	"frazzlemaw": {
 		"Platinum Coin": 0.9084239486440456,
@@ -3771,14 +3771,14 @@
 		"Club Ring": 0.0007086753676253469
 	},
 	"frost troll": {
-		"Gold Coin": 0.504598316383631,
-		"Spear": 0.2014987105250353,
-		"Fish": 0.181840299742105,
-		"Rapier": 0.1554668872560946,
-		"Wooden Shield": 0.15459101746873632,
-		"Twigs": 0.08194248455063013,
-		"Frosty Ear of a Troll": 0.020047686243978395,
-		"Coat": 0.011386307235657632
+		"Gold Coin": 0.5045733190619831,
+		"Spear": 0.20146930037948818,
+		"Fish": 0.18186241120949692,
+		"Rapier": 0.1554441957769777,
+		"Wooden Shield": 0.15461710615938504,
+		"Twigs": 0.08193052447212222,
+		"Frosty Ear of a Troll": 0.0200447601440109,
+		"Coat": 0.011384645324511044
 	},
 	"fruit drop": {},
 	"furious fire elemental": {},
@@ -4162,18 +4162,18 @@
 		"Bone Club": 0.051890115050481335
 	},
 	"goblin": {
-		"Gold Coin": 0.5026298682110987,
-		"Small Stone": 0.15142919055217383,
-		"Fish": 0.1295234718200264,
-		"Small Axe": 0.09849693674526722,
-		"Short Sword": 0.08758347615389162,
-		"Bone Club": 0.04948486102082225,
-		"Leather Armor": 0.025865295589307172,
-		"Leather Helmet": 0.01967968796170439,
-		"Dagger": 0.017571853515355673,
-		"Bone": 0.010677067943186966,
-		"Mouldy Cheese": 0.009810294899828615,
-		"Goblin Ear": 0.009751196737781454
+		"Gold Coin": 0.5026099631650481,
+		"Small Stone": 0.1514369570784171,
+		"Fish": 0.12951326649201253,
+		"Small Axe": 0.09848917603955325,
+		"Short Sword": 0.08757657533437076,
+		"Bone Club": 0.04948096204227156,
+		"Leather Armor": 0.025863257627986684,
+		"Leather Helmet": 0.01967813737270274,
+		"Dagger": 0.0175704690054563,
+		"Bone": 0.010676226682687572,
+		"Mouldy Cheese": 0.009809521933539504,
+		"Goblin Ear": 0.009750428427915772
 	},
 	"goggle cake": {
 		"Gold Coin": 1,
@@ -4368,37 +4368,37 @@
 		"Stone Skin Amulet": 0.0003843197540353574
 	},
 	"grimeleech": {
-		"Platinum Coin": 0.45390955669414124,
-		"Gold Coin": 0.4486077077300067,
-		"Great Mana Potion": 0.2543550902205391,
-		"Great Spirit Potion": 0.2520383158832702,
-		"Great Health Potion": 0.24513254622410335,
-		"Flask of Demonic Blood": 0.1848518601024727,
-		"Some Grimeleech Wings": 0.15375361995990197,
-		"Demonic Essence": 0.15148139897527288,
-		"Underworld Rod": 0.05635999108932947,
-		"Fire Mushroom": 0.0507908220093562,
-		"Green Mushroom": 0.04958788148808198,
-		"Wand of Voodoo": 0.038093116507017154,
-		"Small Diamond": 0.031142793495210513,
-		"Small Amethyst": 0.029850746268656716,
-		"Small Ruby": 0.028692359100022276,
-		"Small Topaz": 0.02806861216306527,
-		"Red Gem": 0.021563822677656493,
-		"Yellow Gem": 0.01906883492982847,
-		"Magma Legs": 0.010781911338828247,
-		"Demon Shield": 0.007351303185564714,
-		"Rift Lance": 0.007262196480285142,
-		"Devil Helmet": 0.006504789485408777,
-		"Nightmare Blade": 0.0045444419692581865,
-		"Blue Gem": 0.004321675206059256,
-		"Rift Shield": 0.004232568500779683,
-		"Rift Crossbow": 0.00311873468478503,
-		"Rift Bow": 0.0029850746268656717,
-		"Steel Boots": 0.0020049008687903764,
-		"Abyss Hammer": 0.0016484740476720872,
-		"Vile Axe": 0.001247493873914012,
-		"Magic Plate Armor": 0.0010692804633548674
+		"Platinum Coin": 0.45370165745856356,
+		"Gold Coin": 0.4483977900552486,
+		"Great Mana Potion": 0.25401104972375693,
+		"Great Spirit Potion": 0.25228729281767953,
+		"Great Health Potion": 0.2449060773480663,
+		"Flask of Demonic Blood": 0.18497237569060773,
+		"Some Grimeleech Wings": 0.1536353591160221,
+		"Demonic Essence": 0.15160220994475138,
+		"Underworld Rod": 0.05639779005524862,
+		"Fire Mushroom": 0.05087292817679558,
+		"Green Mushroom": 0.04950276243093923,
+		"Wand of Voodoo": 0.037878453038674036,
+		"Small Diamond": 0.03107182320441989,
+		"Small Amethyst": 0.029701657458563537,
+		"Small Ruby": 0.028729281767955802,
+		"Small Topaz": 0.028243093922651934,
+		"Red Gem": 0.02143646408839779,
+		"Yellow Gem": 0.019226519337016575,
+		"Magma Legs": 0.01087292817679558,
+		"Demon Shield": 0.00738121546961326,
+		"Rift Lance": 0.007248618784530387,
+		"Devil Helmet": 0.006541436464088398,
+		"Nightmare Blade": 0.004596685082872928,
+		"Blue Gem": 0.004331491712707182,
+		"Rift Shield": 0.004198895027624309,
+		"Rift Crossbow": 0.003138121546961326,
+		"Rift Bow": 0.002961325966850829,
+		"Steel Boots": 0.001988950276243094,
+		"Abyss Hammer": 0.0016795580110497237,
+		"Vile Axe": 0.001281767955801105,
+		"Magic Plate Armor": 0.0010607734806629835
 	},
 	"grynch clan goblin": {
 		"Gold Coin": 0.5532645112085637,
@@ -4634,38 +4634,38 @@
 		"Demonbone Amulet": 0.0017494646035049618
 	},
 	"hellflayer": {
-		"Gold Coin": 0.700138607926875,
-		"Platinum Coin": 0.5344834045103769,
-		"Flask of Demonic Blood": 0.21150820409080692,
-		"Demonic Essence": 0.17354087060762718,
-		"Great Mana Potion": 0.14087435378736796,
-		"Pair of Hellflayer Horns": 0.13997527534277365,
-		"Great Spirit Potion": 0.13990035213905747,
-		"Ultimate Health Potion": 0.1251217502060388,
-		"Small Emerald": 0.07082115831272945,
-		"Small Diamond": 0.07063385030343898,
-		"Small Ruby": 0.06973477185884469,
-		"Small Topaz": 0.06954746384955421,
-		"Small Amethyst": 0.06894807821982468,
-		"Gold Ingot": 0.055536824754626506,
-		"Giant Shimmering Pearl (Green)": 0.035363752154042104,
-		"Red Gem": 0.02084738143403012,
-		"Violet Gem": 0.010339402112834345,
-		"Magma Boots": 0.008859668839439575,
-		"Magma Legs": 0.00872855323293624,
-		"Green Gem": 0.007305012362328613,
-		"Rift Lance": 0.0070802427511800405,
-		"Titan Axe": 0.006274818311230989,
-		"Rift Shield": 0.0050573162508428865,
-		"Rift Bow": 0.004158237806248595,
-		"Rift Crossbow": 0.004045853000674309,
-		"Skull Helmet": 0.0037836217876676408,
-		"Mastermind Shield": 0.0034651981718738295,
-		"Golden Armor": 0.0031842361579381136,
-		"Demonbone Amulet": 0.0016483104817561999,
-		"Magic Plate Armor": 0.0012736944631752455,
-		"Spellbook of Mind Control": 0.001086386453884768,
-		"Heavy Mace": 0.000543193226942384
+		"Gold Coin": 0.7002581562406465,
+		"Platinum Coin": 0.534364711164322,
+		"Flask of Demonic Blood": 0.2115945824603412,
+		"Demonic Essence": 0.17369425321759951,
+		"Great Mana Potion": 0.14080739299610895,
+		"Great Spirit Potion": 0.13992816521999402,
+		"Pair of Hellflayer Horns": 0.13992816521999402,
+		"Ultimate Health Potion": 0.12514965579167914,
+		"Small Emerald": 0.07086201736007183,
+		"Small Diamond": 0.07056270577671356,
+		"Small Ruby": 0.0697583058964382,
+		"Small Topaz": 0.06966477102663873,
+		"Small Amethyst": 0.06899131996408261,
+		"Gold Ingot": 0.05554100568692008,
+		"Giant Shimmering Pearl (Green)": 0.03539359473211613,
+		"Red Gem": 0.020839568991319963,
+		"Violet Gem": 0.01032624962586052,
+		"Magma Boots": 0.008848398683029033,
+		"Magma Legs": 0.008717449865309788,
+		"Green Gem": 0.007295719844357977,
+		"Rift Lance": 0.00707123615683927,
+		"Titan Axe": 0.0062855432505237955,
+		"Rift Shield": 0.005050882969170907,
+		"Rift Bow": 0.004171655193055971,
+		"Rift Crossbow": 0.004059413349296618,
+		"Skull Helmet": 0.003778808739898234,
+		"Mastermind Shield": 0.0034607901825800657,
+		"Golden Armor": 0.003236306495061359,
+		"Demonbone Amulet": 0.0016462137084705178,
+		"Magic Plate Armor": 0.0012720742292726729,
+		"Spellbook of Mind Control": 0.0010850044896737504,
+		"Heavy Mace": 0.0005425022448368752
 	},
 	"hellhound": {
 		"Platinum Coin": 0.7942520265291083,
@@ -4912,23 +4912,23 @@
 		"Mushroom Backpack": 0.0001765848490199541
 	},
 	"hunter": {
-		"Arrow": 0.8249107523007894,
-		"Orange": 0.20089738970949464,
-		"Roll": 0.11030688107948777,
-		"Hunter's Quiver": 0.10139848688304458,
-		"Bow": 0.05901811155143615,
-		"Burst Arrow": 0.05210755575934235,
-		"Brass Armor": 0.0511577637310451,
-		"Brass Helmet": 0.04912717387744408,
-		"Poison Arrow": 0.04326466446140242,
-		"Dragon Necklace": 0.03134313693380932,
-		"Torch": 0.03095011954278977,
-		"Sniper Gloves": 0.005567746372776995,
-		"Deer Trophy": 0.0042904398519634495,
-		"Small Ruby": 0.0017358268103363575,
-		"Lion Trophy": 0.001277306520813546,
-		"Slingshot": 0.0012118036223102873,
-		"Wolf Trophy": 0.0011790521730586578
+		"Arrow": 0.8248894710987391,
+		"Orange": 0.20091698051416407,
+		"Roll": 0.11036515474046177,
+		"Hunter's Quiver": 0.10139184542328475,
+		"Bow": 0.05901424594727362,
+		"Burst Arrow": 0.052104142786965776,
+		"Brass Armor": 0.051154412968724416,
+		"Brass Helmet": 0.04912395611593254,
+		"Poison Arrow": 0.043294579990175205,
+		"Dragon Necklace": 0.03134108400196496,
+		"Torch": 0.0309480923530375,
+		"Sniper Gloves": 0.005567381693139021,
+		"Deer Trophy": 0.004290158834124775,
+		"Small Ruby": 0.001735713116096283,
+		"Lion Trophy": 0.001277222859014246,
+		"Slingshot": 0.0012117242508596692,
+		"Wolf Trophy": 0.001178974946782381
 	},
 	"husky": {},
 	"hyaena": {
@@ -5035,83 +5035,83 @@
 	},
 	"iks ahpututu": {
 		"Gold Coin": 1,
-		"Giant Shimmering Pearl (Green)": 0.07088607594936709,
-		"Stone Skin Amulet": 0.05569620253164557,
-		"Tiger Eye": 0.05569620253164557,
-		"Small Sapphire": 0.043037974683544304,
-		"Strong Mana Potion": 0.04050632911392405,
-		"Daedal Chisel": 0.020253164556962026,
-		"Gold-Brocaded Cloth": 0.020253164556962026,
-		"Opal": 0.012658227848101266,
-		"Rotten Feather": 0.010126582278481013,
-		"Gold Ingot": 0.007594936708860759,
-		"Spellbook of Enlightenment": 0.005063291139240506,
-		"Broken Iks Faulds": 0.002531645569620253,
-		"Ritual Tooth": 0.002531645569620253
+		"Giant Shimmering Pearl (Green)": 0.0707070707070707,
+		"Stone Skin Amulet": 0.05555555555555555,
+		"Tiger Eye": 0.05555555555555555,
+		"Small Sapphire": 0.04292929292929293,
+		"Strong Mana Potion": 0.04040404040404041,
+		"Daedal Chisel": 0.020202020202020204,
+		"Gold-Brocaded Cloth": 0.020202020202020204,
+		"Opal": 0.012626262626262626,
+		"Rotten Feather": 0.010101010101010102,
+		"Gold Ingot": 0.007575757575757576,
+		"Spellbook of Enlightenment": 0.005050505050505051,
+		"Broken Iks Faulds": 0.0025252525252525255,
+		"Ritual Tooth": 0.0025252525252525255
 	},
 	"iks aucar": {
 		"Gold Coin": 1,
-		"Platinum Coin": 0.42962962962962964,
-		"Green Crystal Splinter": 0.15040803515379786,
-		"Brown Crystal Splinter": 0.1455116133082235,
-		"Small Enchanted Sapphire": 0.1088512241054614,
-		"Plate Shield": 0.08838669177652228,
-		"Onyx Chip": 0.07871939736346516,
-		"Small Emerald": 0.07080979284369116,
-		"Opal": 0.06390458254865035,
-		"War Hammer": 0.051349654739485245,
-		"Strong Health Potion": 0.04632768361581921,
-		"Small Ruby": 0.04092906465787822,
-		"Rotten Feather": 0.01657250470809793,
-		"Ritual Tooth": 0.01406151914626491,
-		"Gold-Brocaded Cloth": 0.009416195856873822,
-		"Stone Skin Amulet": 0.004645323289391086,
-		"Broken Iks Faulds": 0.0003766478342749529,
-		"Broken Iks Cuirass": 0.00025109855618330194,
-		"Broken Iks Sandals": 0.00012554927809165097
+		"Platinum Coin": 0.4294799850355406,
+		"Green Crystal Splinter": 0.15014340940266865,
+		"Brown Crystal Splinter": 0.1452799600947749,
+		"Small Enchanted Sapphire": 0.10861703454296047,
+		"Plate Shield": 0.08841501434094026,
+		"Onyx Chip": 0.07868811572515276,
+		"Small Emerald": 0.07033295922184811,
+		"Opal": 0.06359895248784138,
+		"War Hammer": 0.051128569647088166,
+		"Strong Health Potion": 0.046265120339194415,
+		"Small Ruby": 0.04090285571767053,
+		"Rotten Feather": 0.01646090534979424,
+		"Ritual Tooth": 0.013966828781643596,
+		"Gold-Brocaded Cloth": 0.00935278713056491,
+		"Stone Skin Amulet": 0.0046140416510786885,
+		"Broken Iks Faulds": 0.0003741114852225963,
+		"Broken Iks Cuirass": 0.00024940765681506424,
+		"Broken Iks Sandals": 0.00012470382840753212
 	},
 	"iks chuka": {
-		"Gold Coin": 0.8631399801446603,
-		"Platinum Coin": 0.4037725145369451,
-		"Violet Crystal Shard": 0.14792228052758474,
-		"Green Crystal Splinter": 0.11998298113742732,
-		"Small Sapphire": 0.10409870940292157,
-		"Royal Spear": 0.03885973620763012,
-		"Crystal Ring": 0.018578924975180825,
-		"Rotten Feather": 0.01772798184654659,
-		"Gold Ingot": 0.01460785704155439,
-		"Gold-Brocaded Cloth": 0.0124804992199688,
-		"Ritual Tooth": 0.0093603744149766,
-		"Stone Skin Amulet": 0.005105658771805418,
-		"Broken Iks Spear": 0.00028364770954474543
+		"Gold Coin": 0.8624577226606539,
+		"Platinum Coin": 0.40304396843291995,
+		"Violet Crystal Shard": 0.1479706877113867,
+		"Green Crystal Splinter": 0.1197857948139797,
+		"Small Sapphire": 0.1040022547914318,
+		"Royal Spear": 0.03875422773393461,
+		"Crystal Ring": 0.018461104847801578,
+		"Rotten Feather": 0.017756482525366404,
+		"Gold Ingot": 0.0145152198421646,
+		"Gold-Brocaded Cloth": 0.012401352874859075,
+		"Ritual Tooth": 0.009441939120631342,
+		"Stone Skin Amulet": 0.005073280721533258,
+		"Broken Iks Spear": 0.0002818489289740699
 	},
 	"iks churrascan": {
 		"Gold Coin": 1,
-		"Small Enchanted Sapphire": 0.08635666836995401,
-		"Brown Crystal Splinter": 0.06642820643842616,
-		"Green Crystal Splinter": 0.06540623403168115,
-		"Onyx Chip": 0.04752171691364333,
-		"Small Emerald": 0.045477772100153295,
-		"Opal": 0.030659172202350538,
-		"Stone Skin Amulet": 0.026060296371997957,
-		"Small Ruby": 0.02350536535513541
+		"Small Enchanted Sapphire": 0.08664627930682976,
+		"Brown Crystal Splinter": 0.06625891946992865,
+		"Green Crystal Splinter": 0.0652395514780836,
+		"Onyx Chip": 0.047400611620795105,
+		"Small Emerald": 0.045361875637105,
+		"Opal": 0.03058103975535168,
+		"Stone Skin Amulet": 0.02599388379204893,
+		"Small Ruby": 0.023445463812436288
 	},
 	"iks pututu": {
-		"Gold Coin": 0.78268156424581,
-		"Platinum Coin": 0.3929236499068901,
-		"Giant Shimmering Pearl (Green)": 0.08417132216014897,
-		"Tiger Eye": 0.06834264432029795,
-		"Small Sapphire": 0.06089385474860335,
-		"Strong Mana Potion": 0.05176908752327747,
-		"Opal": 0.020670391061452513,
-		"Spellbook of Enlightenment": 0.018808193668528865,
-		"Gold Ingot": 0.013594040968342644,
-		"Gold-Brocaded Cloth": 0.013594040968342644,
-		"Rotten Feather": 0.012476722532588455,
-		"Ritual Tooth": 0.011359404096834265,
-		"Ring of Orange Plasma": 0.00968342644320298,
-		"Stone Skin Amulet": 0.0074487895716946,
-		"Broken Iks Sandals": 0.00018621973929236498
+		"Gold Coin": 0.782600664942741,
+		"Platinum Coin": 0.3923162172146287,
+		"Giant Shimmering Pearl (Green)": 0.08385666789804211,
+		"Tiger Eye": 0.0685260435906908,
+		"Small Sapphire": 0.060953084595493166,
+		"Strong Mana Potion": 0.05227188769855929,
+		"Opal": 0.020687107499076467,
+		"Spellbook of Enlightenment": 0.01920945696342815,
+		"Gold Ingot": 0.013852973771702993,
+		"Gold-Brocaded Cloth": 0.013483561137790912,
+		"Rotten Feather": 0.012375323236054673,
+		"Ritual Tooth": 0.011267085334318434,
+		"Ring of Orange Plasma": 0.009604728481714075,
+		"Stone Skin Amulet": 0.007388252678241596,
+		"Broken Iks Sandals": 0.0001847063169560399
 	},
 	"iks yapunac": {
 		"Platinum Coin": 0.5461855670103093,
@@ -5262,19 +5262,19 @@
 		"Swamplair Armor": 0.0011334655709832814
 	},
 	"ink splash": {
-		"Platinum Coin": 0.6441564914029404,
-		"Gold Coin": 0.5918265636680787,
-		"Star Ink": 0.06354348367804635,
-		"Poisonous Slime": 0.04286070271617244,
-		"Inkwell": 0.03364066782955395,
-		"Giant Shimmering Pearl": 0.02641415399950162,
-		"Black Pearl": 0.00946922501868926,
-		"Candlestick": 0.00722651383005233,
-		"Terra Legs": 0.00423623224520309,
-		"Terra Mantle": 0.00348866184899078,
-		"Terra Hood": 0.00323947171692001,
-		"Terra Boots": 0.00299028158484924,
-		"Terra Amulet": 0.00199352105656616
+		"Platinum Coin": 0.6439375154971485,
+		"Gold Coin": 0.5923630052070419,
+		"Star Ink": 0.06322836598065956,
+		"Poisonous Slime": 0.042896107116290605,
+		"Inkwell": 0.033473840813290356,
+		"Giant Shimmering Pearl": 0.026531118274237542,
+		"Black Pearl": 0.009918175055789735,
+		"Candlestick": 0.007438631291842301,
+		"Terra Legs": 0.0042152243987106375,
+		"Terra Mantle": 0.0034713612695264073,
+		"Terra Hood": 0.003223406893131664,
+		"Terra Boots": 0.0029754525167369206,
+		"Terra Amulet": 0.001983635011157947
 	},
 	"insane siren": {
 		"Platinum Coin": 0.7275094012149262,
@@ -5577,8 +5577,8 @@
 		"Small Amethyst": 0.0030223470509219683
 	},
 	"larva": {
-		"Gold Coin": 0.647240574565296,
-		"Meat": 0.1496565098773954
+		"Gold Coin": 0.6472199397425363,
+		"Meat": 0.1496466721446179
 	},
 	"lava golem": {
 		"Gold Coin": 1,
@@ -6505,17 +6505,17 @@
 		"Minotaur Trophy": 0.0028595939376608523
 	},
 	"minotaur archer": {
-		"Bolt": 0.9002013144650364,
-		"Gold Coin": 0.7498371721238676,
-		"Broken Crossbow": 0.15208123630765588,
-		"Piercing Bolt": 0.1213807803896027,
-		"Piece of Archer Armor": 0.08005210492036237,
-		"Meat": 0.048641127361004205,
-		"Minotaur Leather": 0.01974658061460122,
-		"Minotaur Horn": 0.01959855527266268,
-		"Crossbow": 0.008822310379536976,
-		"Brass Armor": 0.005388122446562851,
-		"Scale Armor": 0.005358517378175143
+		"Bolt": 0.9002425891959056,
+		"Gold Coin": 0.7498668717827347,
+		"Broken Crossbow": 0.15212117626175967,
+		"Piercing Bolt": 0.1213537660493462,
+		"Piece of Archer Armor": 0.08011360274539968,
+		"Meat": 0.048636175374238214,
+		"Minotaur Leather": 0.01976214425181942,
+		"Minotaur Horn": 0.019614224010413586,
+		"Crossbow": 0.008816046387787706,
+		"Brass Armor": 0.005384296787172357,
+		"Scale Armor": 0.00535471273889119
 	},
 	"minotaur cult follower": {
 		"Gold Coin": 1,
@@ -6588,18 +6588,18 @@
 		"Minotaur Trophy": 0.0007810974419058778
 	},
 	"minotaur guard": {
-		"Gold Coin": 0.5966256823068865,
-		"Minotaur Horn": 0.08176655455698296,
-		"Piece of Warrior Armor": 0.04965907628972083,
-		"Brass Armor": 0.04114976751024609,
-		"Chain Armor": 0.030287993236661703,
-		"Battle Shield": 0.02065758762015034,
-		"Minotaur Leather": 0.00920769697303854,
-		"Fishing Rod": 0.004815202808255684,
-		"Health Potion": 0.0042454650714010035,
-		"Double Axe": 0.004080057341346419,
-		"Minotaur Trophy": 0.0009373104703093124,
-		"Soul Prism": 0.000018378636672731618
+		"Gold Coin": 0.5965440622876765,
+		"Minotaur Horn": 0.08178930165084379,
+		"Piece of Warrior Armor": 0.04969058155976275,
+		"Brass Armor": 0.04113337128376517,
+		"Chain Armor": 0.030262408873055806,
+		"Battle Shield": 0.0206768643149641,
+		"Minotaur Leather": 0.009199919202306407,
+		"Fishing Rod": 0.004829498503406357,
+		"Health Potion": 0.004241878913638283,
+		"Double Axe": 0.004076610904016013,
+		"Minotaur Trophy": 0.0009365187211928678,
+		"Soul Prism": 0.000018363112180252308
 	},
 	"minotaur hunter": {
 		"Gold Coin": 0.9946631178915886,
@@ -6645,32 +6645,32 @@
 		"Blue Gem": 0.0016775507758672338
 	},
 	"minotaur mage": {
-		"Gold Coin": 0.8523393562283116,
-		"Carrot": 0.1471820031111643,
-		"Purple Robe": 0.060468270112879426,
-		"Torch": 0.049260101312273145,
-		"Leather Legs": 0.04826293326951458,
-		"Leather Helmet": 0.03198915081169479,
-		"Minotaur Horn": 0.03007458816959834,
-		"Minotaur Leather": 0.019903474133460972,
-		"Taurus Mace": 0.009852020262454629,
-		"Wand of Cosmic Energy": 0.006022894978261736,
-		"Mana Potion": 0.0046667464401100875
+		"Gold Coin": 0.8524172013869515,
+		"Carrot": 0.1471443944043681,
+		"Purple Robe": 0.06045992586983381,
+		"Torch": 0.04922083615639074,
+		"Leather Legs": 0.04830417281096808,
+		"Leather Helmet": 0.03196365230560759,
+		"Minotaur Horn": 0.030050615758638554,
+		"Minotaur Leather": 0.01988760910286557,
+		"Taurus Mace": 0.009884022159340002,
+		"Wand of Cosmic Energy": 0.006018094137340082,
+		"Mana Potion": 0.0046630265832370175
 	},
 	"minotaur": {
-		"Gold Coin": 0.66338982425048,
-		"Plate Shield": 0.20007661349874464,
-		"Mace": 0.13002141485748042,
-		"Chain Armor": 0.10044214296263476,
-		"Brass Helmet": 0.08002418402008565,
-		"Meat": 0.049877233791168214,
-		"Sword": 0.049729545118889384,
-		"Axe": 0.03971902230098951,
-		"Minotaur Horn": 0.02033026879338355,
-		"Minotaur Leather": 0.009996677004873725,
-		"Shovel": 0.0030783857628119923,
-		"Bronze Amulet": 0.0010845886870477035,
-		"Soul Prism": 0.0000046152710087136316
+		"Gold Coin": 0.6633603070762246,
+		"Plate Shield": 0.20008396615518054,
+		"Mace": 0.13004142945458907,
+		"Chain Armor": 0.10042721241591851,
+		"Brass Helmet": 0.08003543187207618,
+		"Meat": 0.04987220535722524,
+		"Sword": 0.04971534550688799,
+		"Axe": 0.03971783681039335,
+		"Minotaur Horn": 0.020322577668693543,
+		"Minotaur Leather": 0.010002122221504563,
+		"Shovel": 0.0030772211816160254,
+		"Bronze Amulet": 0.0010841783773309836,
+		"Soul Prism": 0.0000046135250099190785
 	},
 	"misguided bully": {
 		"Gold Coin": 0.8405797101449275,
@@ -6864,21 +6864,21 @@
 		"Plain Monk Robe": 0.0010554089709762533
 	},
 	"mummy": {
-		"Gold Coin": 0.39437576416247794,
-		"Worm": 0.20133134085042792,
-		"Flask of Embalming Fluid": 0.11791876103790246,
-		"Gauze Bandage": 0.09822035049585653,
-		"Magic Light Wand": 0.06058959380518951,
-		"Strange Talisman": 0.04877054747996196,
-		"Silver Brooch": 0.03966852329846488,
-		"Crystal Ring": 0.014671919576144546,
-		"Yellow Piece of Cloth": 0.01032468414617579,
-		"Black Pearl": 0.00910202418149708,
-		"Poison Dagger": 0.005298193180274419,
-		"Black Shield": 0.0014943621790517593,
-		"Silver Amulet": 0.0014943621790517593,
-		"Stone Skin Amulet": 0.000950957750305665,
-		"Mini Mummy": 0.00013585110718652356
+		"Gold Coin": 0.3943221950556914,
+		"Worm": 0.2013039934800326,
+		"Flask of Embalming Fluid": 0.11790274381961424,
+		"Gauze Bandage": 0.09820700896495517,
+		"Magic Light Wand": 0.060581363759847864,
+		"Strange Talisman": 0.04876392284705243,
+		"Silver Brooch": 0.039663135017658245,
+		"Crystal Ring": 0.014669926650366748,
+		"Yellow Piece of Cloth": 0.010323281716924749,
+		"Black Pearl": 0.009100787829394186,
+		"Poison Dagger": 0.005297473512632437,
+		"Black Shield": 0.0014941591958706874,
+		"Silver Amulet": 0.0014941591958706874,
+		"Stone Skin Amulet": 0.0009508285791904374,
+		"Mini Mummy": 0.00013583265417006248
 	},
 	"mushroom sniffer": {},
 	"mutated bat": {
@@ -7066,37 +7066,37 @@
 		"Stone Skin Amulet": 0.009358752166377816
 	},
 	"nightmare scion": {
-		"Gold Coin": 0.9697373350539067,
-		"Meat": 0.502518419847646,
-		"Essence of a Bad Dream": 0.08083919577071973,
-		"Scythe Leg": 0.04845356533322233,
-		"Platinum Coin": 0.010198559713607792,
-		"Crown Helmet": 0.006868417766307289,
-		"Diamond Sceptre": 0.0034133954959830164,
-		"Death Ring": 0.0032885151729592473,
-		"Focus Cape": 0.0031636348499354786,
-		"Shadow Sceptre": 0.002372726137451609,
-		"Bar of Chocolate": 0.0021645922657453276,
-		"Crystal of Focus": 0.00112392290721392
+		"Gold Coin": 0.9698024108363366,
+		"Meat": 0.5022575701089433,
+		"Essence of a Bad Dream": 0.08069259765544096,
+		"Scythe Leg": 0.048465266558966075,
+		"Platinum Coin": 0.010148709664057,
+		"Crown Helmet": 0.006834845283956754,
+		"Diamond Sceptre": 0.0033967109896027507,
+		"Death Ring": 0.0032724410753489914,
+		"Focus Cape": 0.003148171161095232,
+		"Shadow Sceptre": 0.002361128370821424,
+		"Bar of Chocolate": 0.002154011847065159,
+		"Crystal of Focus": 0.0011184292282838326
 	},
 	"nightmare": {
-		"Gold Coin": 0.9720412867020743,
-		"Ham": 0.2949193305942479,
-		"Soul Orb": 0.20693456258142098,
-		"Flask of Demonic Blood": 0.20252530313658684,
-		"Essence of a Bad Dream": 0.15682934161739653,
-		"Demonic Essence": 0.10241507165046598,
-		"Scythe Leg": 0.10231486120853793,
-		"Platinum Coin": 0.02575408357550857,
-		"Power Bolt": 0.01192504258943782,
-		"Death Ring": 0.01182483214750977,
-		"Ancient Shield": 0.010522096402445134,
-		"Knight Legs": 0.009820623308948792,
-		"Skeleton Decoration": 0.0038079967932658585,
-		"Boots of Haste": 0.0024050506062731737,
-		"Mysterious Voodoo Skull": 0.0014029461869926845,
-		"War Axe": 0.0013027357450646358,
-		"Soul Prism": 0.0002004208838560978
+		"Gold Coin": 0.9720496894409938,
+		"Ham": 0.29493087557603687,
+		"Soul Orb": 0.20687237026647967,
+		"Flask of Demonic Blood": 0.2024644359847726,
+		"Essence of a Bad Dream": 0.15678220797435383,
+		"Demonic Essence": 0.10238429172510519,
+		"Scythe Leg": 0.10228411140052093,
+		"Platinum Coin": 0.025746343418152674,
+		"Power Bolt": 0.011921458625525946,
+		"Death Ring": 0.011821278300941694,
+		"Ancient Shield": 0.010518934081346423,
+		"Knight Legs": 0.009817671809256662,
+		"Skeleton Decoration": 0.003806852334201563,
+		"Boots of Haste": 0.0024043277900220395,
+		"Mysterious Voodoo Skull": 0.001402524544179523,
+		"War Axe": 0.0013023442195952714,
+		"Soul Prism": 0.0002003606491685033
 	},
 	"nightslayer": {
 		"Midnight Shard": 0.01937984496124031
@@ -7121,16 +7121,16 @@
 		"Lion's Mane": 0.2019253910950662
 	},
 	"nomad (basic)": {
-		"Gold Coin": 0.5608103148777922,
-		"Rope Belt": 0.06339148092873045,
-		"Potato": 0.04753749418931813,
-		"Axe": 0.028502923690455803,
-		"Brass Armor": 0.02512661169965503,
-		"Dirty Turban": 0.020600396349668485,
-		"Mace": 0.02011107577129156,
-		"Steel Shield": 0.010006605827808088,
-		"Iron Helmet": 0.005798448853766545,
-		"Nomad Parchment": 0.002030680400264233
+		"Gold Coin": 0.5608180839612487,
+		"Rope Belt": 0.06338682845679616,
+		"Potato": 0.04753400528427439,
+		"Axe": 0.028500831783931892,
+		"Brass Armor": 0.025124767589783735,
+		"Dirty Turban": 0.020598884430961934,
+		"Mace": 0.02010959976514336,
+		"Steel Shield": 0.010005871415989824,
+		"Iron Helmet": 0.005798023289950093,
+		"Nomad Parchment": 0.002030531363147079
 	},
 	"norcferatu heartless": {
 		"Platinum Coin": 0.6300202839756592,
@@ -7203,28 +7203,28 @@
 		"Boots of Haste": 0.0036604403294396297
 	},
 	"ogre brute": {
-		"Gold Coin": 0.9978288100208769,
-		"Ogre Ear Stud": 0.18730688935281836,
-		"Meat": 0.15081419624217118,
-		"Ogre Nose Ring": 0.1465553235908142,
-		"Strong Health Potion": 0.12375782881002087,
-		"Small Stone": 0.04977035490605428,
-		"Battle Stone": 0.04626304801670146,
-		"Cookie": 0.03883089770354906,
-		"Skull Fetish": 0.032484342379958245,
-		"Club Ring": 0.0237160751565762,
-		"Small Ruby": 0.02338204592901879,
-		"White Pearl": 0.022129436325678497,
-		"Onyx Chip": 0.02012526096033403,
-		"Power Ring": 0.016116910229645093,
-		"Opal": 0.015782881002087683,
-		"Ogre Klubba": 0.009519832985386221,
-		"Pot": 0.003173277661795407,
-		"Rusted Helmet": 0.002171189979123173,
-		"Ancient Stone": 0.0019206680584551148,
-		"Shamanic Mask": 0.0011691022964509395,
-		"Bonebreaker": 0.0010020876826722339,
-		"Butcher's Axe": 0.00008350730688935282
+		"Gold Coin": 0.9978401727861771,
+		"Ogre Ear Stud": 0.1875726864927729,
+		"Meat": 0.1506064130254195,
+		"Ogre Nose Ring": 0.14653596943013789,
+		"Strong Health Potion": 0.12394085396245223,
+		"Small Stone": 0.049925236750290744,
+		"Battle Stone": 0.04651935537464695,
+		"Cookie": 0.038876889848812095,
+		"Skull Fetish": 0.032314337929888685,
+		"Club Ring": 0.023591958797142383,
+		"Small Ruby": 0.023342747964778202,
+		"White Pearl": 0.022096693802957302,
+		"Onyx Chip": 0.020186077421498586,
+		"Power Ring": 0.01611563382621698,
+		"Opal": 0.015700282438943346,
+		"Ogre Klubba": 0.009470011629838843,
+		"Pot": 0.0031566705432796147,
+		"Rusted Helmet": 0.0021598272138228943,
+		"Ancient Stone": 0.001910616381458714,
+		"Shamanic Mask": 0.0011629838843661739,
+		"Bonebreaker": 0.0009968433294567204,
+		"Butcher's Axe": 0.0000830702774547267
 	},
 	"ogre rowdy": {
 		"Platinum Coin": 0.7787709497206704,
@@ -7287,46 +7287,46 @@
 		"Ogre Scepta": 0.007397444519166106
 	},
 	"ogre savage": {
-		"Gold Coin": 0.9967627562817943,
-		"Ogre Ear Stud": 0.19515954986896872,
-		"Ogre Nose Ring": 0.18020656698011409,
-		"Strong Health Potion": 0.15045475566517652,
-		"Skull Fetish": 0.09619238476953908,
-		"Cookie": 0.08201017419454293,
-		"Mysterious Fetish": 0.06551564667797133,
-		"Jalapeno Pepper": 0.035609680900262064,
-		"Small Topaz": 0.03190997379374133,
-		"Onyx Chip": 0.03006012024048096,
-		"Small Ruby": 0.02975181131493757,
-		"Opal": 0.021119161399722523,
-		"War Hammer": 0.014644673963311238,
-		"Ogre Choppa": 0.01002004008016032,
-		"Berserk Potion": 0.004932942808694312,
-		"Shamanic Mask": 0.004162170494835826,
-		"Dreaded Cleaver": 0.00015415446277169725
+		"Gold Coin": 0.9967766692248657,
+		"Ogre Ear Stud": 0.1955487336914812,
+		"Ogre Nose Ring": 0.18035303146584805,
+		"Strong Health Potion": 0.150575594781274,
+		"Skull Fetish": 0.09608595548733692,
+		"Cookie": 0.08211818879508825,
+		"Mysterious Fetish": 0.06554105909439754,
+		"Jalapeno Pepper": 0.03545663852647736,
+		"Small Topaz": 0.03192632386799693,
+		"Onyx Chip": 0.03039140445126631,
+		"Small Ruby": 0.029623944742900997,
+		"Opal": 0.021028396009209516,
+		"War Hammer": 0.014581734458940905,
+		"Ogre Choppa": 0.009976976208749041,
+		"Berserk Potion": 0.004911742133537989,
+		"Shamanic Mask": 0.004144282425172678,
+		"Dreaded Cleaver": 0.00015349194167306216
 	},
 	"ogre shaman": {
 		"Gold Coin": 1,
-		"Strong Mana Potion": 0.1437827405569341,
-		"Ogre Ear Stud": 0.1401985111662531,
-		"Skull Fetish": 0.11083540115798181,
-		"Shamanic Talisman": 0.10504549214226634,
-		"Ogre Nose Ring": 0.09925558312655088,
-		"Skull": 0.09456851392335264,
-		"Prickly Pear": 0.08533223049352082,
-		"Broken Shamanic Staff": 0.07664736696994762,
-		"Bone Fetish": 0.04659498207885305,
-		"Small Ruby": 0.0329473393989523,
-		"Black Pearl": 0.025365315687896333,
-		"Necrotic Rod": 0.022883926109732562,
-		"Waterskin": 0.020540391508133443,
-		"Opal": 0.016818307140887785,
-		"Wand of Decay": 0.016818307140887785,
-		"Onyx Chip": 0.01419906258615936,
-		"Shamanic Mask": 0.007168458781362007,
-		"Ogre Scepta": 0.005376344086021506,
-		"Didgeridoo": 0.004549214226633582,
-		"Voodoo Doll": 0.0012406947890818859
+		"Strong Mana Potion": 0.14352168559310438,
+		"Ogre Ear Stud": 0.13982760979614176,
+		"Skull Fetish": 0.11082227390887947,
+		"Shamanic Talisman": 0.10452866329183198,
+		"Ogre Nose Ring": 0.09960322889588179,
+		"Skull": 0.09440415925571213,
+		"Prickly Pear": 0.08551101381857984,
+		"Broken Shamanic Staff": 0.0764810507593378,
+		"Bone Fetish": 0.04651799151730743,
+		"Small Ruby": 0.03324668217266384,
+		"Black Pearl": 0.025448077712409357,
+		"Necrotic Rod": 0.02284854289232453,
+		"Waterskin": 0.02052264331645916,
+		"Opal": 0.017102202763715966,
+		"Wand of Decay": 0.01682856751949651,
+		"Onyx Chip": 0.014092215077301956,
+		"Shamanic Mask": 0.007251333971815569,
+		"Ogre Scepta": 0.0053358872622793815,
+		"Didgeridoo": 0.004651799151730743,
+		"Voodoo Doll": 0.0012313585989875496
 	},
 	"omnivora": {
 		"Gold Coin": 1,
@@ -7517,15 +7517,15 @@
 		"Book (Grey)": 0.004322084073416222
 	},
 	"orc spearman": {
-		"Meat": 0.3034237512404896,
-		"Gold Coin": 0.24503804168044988,
-		"Spear": 0.17908534568309625,
-		"Studded Legs": 0.09493880251405888,
-		"Studded Helmet": 0.08745451538207079,
-		"Machete": 0.028862057558716507,
-		"Heavy Old Tome": 0.020674826331458816,
-		"Orc Leather": 0.019682434667548793,
-		"Orc Tooth": 0.0013231888852133643
+		"Meat": 0.30336474867724866,
+		"Gold Coin": 0.24499834656084657,
+		"Spear": 0.17906746031746032,
+		"Studded Legs": 0.09490740740740741,
+		"Studded Helmet": 0.08742559523809523,
+		"Machete": 0.028852513227513227,
+		"Heavy Old Tome": 0.02066798941798942,
+		"Orc Leather": 0.019717261904761904,
+		"Orc Tooth": 0.0013227513227513227
 	},
 	"orc warlord": {
 		"Broken Helmet": 0.2541052631578947,
@@ -7552,34 +7552,34 @@
 		"Stealth Ring": 0.0010526315789473684
 	},
 	"orc warrior": {
-		"Gold Coin": 0.6570561456752656,
-		"Meat": 0.14992412746585737,
-		"Broken Helmet": 0.10166919575113809,
-		"Chain Armor": 0.07247344461305008,
-		"Orc Leather": 0.041760242792109256,
-		"Heavy Old Tome": 0.017845220030349013,
-		"Skull Belt": 0.008922610015174507,
-		"Orc Tooth": 0.008376327769347497,
-		"Copper Shield": 0.004916540212443096,
-		"Light Bandana": 0.004795144157814871,
-		"Poison Dagger": 0.001031866464339909
+		"Gold Coin": 0.6571619244069647,
+		"Meat": 0.14985136200934296,
+		"Broken Helmet": 0.1017411878905539,
+		"Chain Armor": 0.07243826973245161,
+		"Orc Leather": 0.04180064308681672,
+		"Heavy Old Tome": 0.01783655887884487,
+		"Skull Belt": 0.008918279439422435,
+		"Orc Tooth": 0.008372262330886367,
+		"Copper Shield": 0.004914153976824607,
+		"Light Bandana": 0.00479281684159437,
+		"Poison Dagger": 0.0010313656494570164
 	},
 	"orc": {
-		"Gold Coin": 0.84669584124625,
-		"Meat": 0.09935870971293315,
-		"Studded Armor": 0.07984476921806621,
-		"Studded Shield": 0.06927586491619189,
-		"Sabre": 0.061596895384361326,
-		"Axe": 0.051550931659923485,
-		"Studded Helmet": 0.02997275204359673,
-		"Heavy Old Tome": 0.018935953540858173,
-		"Orc Leather": 0.0049541738915035915,
-		"Orc Tooth": 0.000798172460297801,
-		"Soul Prism": 0.000027523188286131065
+		"Gold Coin": 0.8467358111639935,
+		"Meat": 0.09931497427714656,
+		"Studded Armor": 0.0798096233734078,
+		"Studded Shield": 0.06930039340834686,
+		"Sabre": 0.06159729291039644,
+		"Axe": 0.05152824011664695,
+		"Studded Helmet": 0.030042091942006657,
+		"Heavy Old Tome": 0.018927618366392472,
+		"Orc Leather": 0.0049519931772538444,
+		"Orc Tooth": 0.0007978211230020083,
+		"Soul Prism": 0.000027511073206965803
 	},
 	"orchid frog": {
-		"Gold Coin": 0.7520259319286872,
-		"Worm": 0.09832522960561858
+		"Gold Coin": 0.7521598272138229,
+		"Worm": 0.09854211663066954
 	},
 	"orclops bloodbreaker": {
 		"Platinum Coin": 0.7760617760617761,
@@ -7705,23 +7705,23 @@
 	},
 	"percht": {
 		"Gold Coin": 1,
-		"Fireworks Capsule": 0.11776353007731473,
-		"Percht Horns": 0.09551197435413916,
-		"Grainy Fireworks Powder": 0.058551763152932305,
-		"Broken Bell": 0.05058457476899868,
-		"Versicolour Fireworks Powder": 0.04002451442579672,
-		"Blue Fireworks Powder": 0.03158589477654158,
-		"Dark Bell": 0.031067320384687912,
-		"Green Fireworks Powder": 0.029653026588723364,
-		"Purple Fireworks Powder": 0.02097869130680747,
-		"Turquoise Fireworks Powder": 0.020035828776164437,
-		"Orange Fireworks Powder": 0.01980011314350368,
-		"Red Fireworks Powder": 0.019187252498585706,
-		"Yellow Fireworks Powder": 0.018527248727135584,
-		"Magma Amulet": 0.015227229869884971,
-		"Magma Coat": 0.012068640392230812,
-		"Magma Monocle": 0.011361493494248538,
-		"Magma Legs": 0.0058457476899867996
+		"Fireworks Capsule": 0.11761121267519806,
+		"Percht Horns": 0.09529836403693807,
+		"Grainy Fireworks Powder": 0.05854778980921577,
+		"Broken Bell": 0.050485163830684854,
+		"Versicolour Fireworks Powder": 0.040125626962921296,
+		"Blue Fireworks Powder": 0.03145361646275723,
+		"Dark Bell": 0.03098485913842404,
+		"Green Fireworks Powder": 0.02953171143299114,
+		"Purple Fireworks Powder": 0.020953452397693716,
+		"Turquoise Fireworks Powder": 0.01992218628416069,
+		"Orange Fireworks Powder": 0.01982843481929405,
+		"Red Fireworks Powder": 0.019125298832794263,
+		"Yellow Fireworks Powder": 0.018515914311161112,
+		"Magma Amulet": 0.015234613040828763,
+		"Magma Coat": 0.012047063235363052,
+		"Magma Monocle": 0.011343927248863264,
+		"Magma Legs": 0.005812590821731589
 	},
 	"phantasm": {
 		"Gold Coin": 0.8791079812206573,
@@ -7742,8 +7742,8 @@
 		"Death Ring": 0.004024144869215292
 	},
 	"pig": {
-		"Meat": 0.6516277423920736,
-		"Pig Foot": 0.012384996461429583
+		"Meat": 0.651183327446132,
+		"Pig Foot": 0.012363122571529495
 	},
 	"pigeon": {},
 	"pirat bombardier": {
@@ -7799,23 +7799,23 @@
 		"Soul Prism": 0.00010934937124111536
 	},
 	"pirate buccaneer": {
-		"Gold Coin": 0.676680808775752,
-		"Torch": 0.10029430875664105,
-		"Sabre": 0.1001031991744066,
-		"Worn Leather Boots": 0.09922409509612812,
-		"Compass": 0.09838321293429653,
-		"Throwing Knife": 0.08920995298704278,
-		"Battle Shield": 0.04082100676527921,
-		"Pirate Shirt": 0.011313687268279632,
-		"Treasure Map (Pirate)": 0.010167029774872912,
-		"Plate Armor": 0.010128807858426021,
-		"Strong Health Potion": 0.0068799449604403165,
-		"Peg Leg": 0.004892405305202002,
-		"Pirate Backpack": 0.004854183388755112,
-		"Eye Patch": 0.004548408057179987,
-		"Hook": 0.004548408057179987,
-		"Rum Flask": 0.0012613232427473914,
-		"Die": 0.0004968849138095784
+		"Gold Coin": 0.6766897184121041,
+		"Torch": 0.10029419630917358,
+		"Sabre": 0.10017957437053453,
+		"Worn Leather Boots": 0.09918618423566271,
+		"Compass": 0.09838383066518931,
+		"Throwing Knife": 0.08921407557406488,
+		"Battle Shield": 0.04080541015550376,
+		"Pirate Shirt": 0.01130936461238681,
+		"Treasure Map (Pirate)": 0.010163145225996255,
+		"Plate Armor": 0.01012493791311657,
+		"Strong Health Potion": 0.0068773163183433305,
+		"Peg Leg": 0.004890536048599702,
+		"Pirate Backpack": 0.0048523287357200165,
+		"Eye Patch": 0.004546670232682536,
+		"Hook": 0.004546670232682536,
+		"Rum Flask": 0.0012608413250296106,
+		"Die": 0.0004966950674359072
 	},
 	"pirate cook": {
 		"Gold Coin": 0.6954132823698042,
@@ -7847,19 +7847,19 @@
 		"Piggy Bank": 0.0008350730688935282
 	},
 	"pirate cutthroat": {
-		"Gold Coin": 0.7760094080752646,
-		"Compass": 0.1002548020384163,
-		"Scale Armor": 0.030203841630733044,
-		"Steel Shield": 0.029086632693061543,
-		"Light Shovel": 0.019364954919639358,
-		"Treasure Map (Pirate)": 0.010956487651901214,
-		"Pirate Knee Breeches": 0.010348882791062329,
-		"Pirate Bag": 0.009780478243825951,
-		"Hook": 0.005252842022736182,
-		"Peg Leg": 0.0051940415523324185,
-		"Eye Patch": 0.004606036848294786,
-		"Die": 0.0009604076832614661,
-		"Rum Flask": 0.0009016072128577028
+		"Gold Coin": 0.7760076813042541,
+		"Compass": 0.10026845374561558,
+		"Scale Armor": 0.030196147590774595,
+		"Steel Shield": 0.029098818411616014,
+		"Light Shovel": 0.019360021946583584,
+		"Treasure Map (Pirate)": 0.01095369662767229,
+		"Pirate Knee Breeches": 0.01034624654635236,
+		"Pirate Bag": 0.009777986792859522,
+		"Hook": 0.005251503928830364,
+		"Peg Leg": 0.005192718437089726,
+		"Eye Patch": 0.004604863519683342,
+		"Die": 0.0009601630317637607,
+		"Rum Flask": 0.0009013775400231223
 	},
 	"pirate ghost": {
 		"Gold Coin": 0.4648876404494382,
@@ -7883,21 +7883,21 @@
 		"Hook": 0.0006295907660020986
 	},
 	"pirate marauder": {
-		"Gold Coin": 0.7758618570638481,
-		"Torch": 0.09803969765869845,
-		"Compass": 0.09749892459902906,
-		"Spear": 0.05072205493762674,
-		"Plate Shield": 0.04987402445769065,
-		"Chain Armor": 0.030430774903213914,
-		"Treasure Map (Pirate)": 0.00953727032507835,
-		"Bandana": 0.00941436735697167,
-		"Eye Patch": 0.0053094082222085665,
-		"Hook": 0.00522337614453389,
-		"Peg Leg": 0.004940699317888527,
-		"Pirate Bag": 0.004571990413568487,
-		"Rum Flask": 0.0009586431512321023,
-		"Die": 0.0009463528544214342,
-		"Empty Goldfish Bowl": 0.0008357401831254225
+		"Gold Coin": 0.775825418084858,
+		"Torch": 0.0980180135900618,
+		"Compass": 0.09747736013663787,
+		"Spear": 0.05073541157244142,
+		"Plate Shield": 0.04987528107835789,
+		"Chain Armor": 0.03042404433358318,
+		"Treasure Map (Pirate)": 0.009535160905840286,
+		"Bandana": 0.009424572699458117,
+		"Eye Patch": 0.005308233906344077,
+		"Hook": 0.005222220856935723,
+		"Peg Leg": 0.004939606551736849,
+		"Pirate Bag": 0.004570979197129622,
+		"Rum Flask": 0.0009584311219787917,
+		"Die": 0.0009461435434918841,
+		"Empty Goldfish Bowl": 0.0008355553371097158
 	},
 	"pirate navigator": {
 		"Gold Coin": 0.6997366110623354,
@@ -7994,8 +7994,8 @@
 		"Closed Trap": 0.010195254572417203
 	},
 	"poison spider": {
-		"Gold Coin": 0.7472028743420845,
-		"Poison Spider Shell": 0.01010116927731728
+		"Gold Coin": 0.7471847290252469,
+		"Poison Spider Shell": 0.010095601089883924
 	},
 	"poisonous carnisylvan": {
 		"Platinum Coin": 0.9515648286140089,
@@ -8019,9 +8019,9 @@
 		"Human Teeth": 0.0029806259314456036
 	},
 	"polar bear": {
-		"Meat": 0.5033266354096897,
-		"Ham": 0.4981022549676267,
-		"Polar Bear Paw": 0.010002232641214557
+		"Meat": 0.5033038664166444,
+		"Ham": 0.49803553888740065,
+		"Polar Bear Paw": 0.010000892936869364
 	},
 	"pooka": {
 		"Gold Coin": 0.9996482176360225,
@@ -8249,8 +8249,8 @@
 		"Preserved Violet Seed": 0.00043738154249890656
 	},
 	"rabbit": {
-		"Meat": 0.8006886657101865,
-		"Carrot": 0.09451936872309899
+		"Meat": 0.8007449856733524,
+		"Carrot": 0.09444126074498567
 	},
 	"rabid wolf": {
 		"Arrow": 0.5139888089528377,
@@ -8326,8 +8326,8 @@
 		"Wolf Paw": 0.08085106382978724
 	},
 	"rat": {
-		"Gold Coin": 0.9049824229313143,
-		"Cheese": 0.35820037858301784
+		"Gold Coin": 0.9050754736095634,
+		"Cheese": 0.35811974470671665
 	},
 	"raubritter chastener": {
 		"Platinum Coin": 1,
@@ -8689,13 +8689,13 @@
 		"Wood Cape": 0.03625377643504532
 	},
 	"rotworm": {
-		"Gold Coin": 0.7190477599573889,
-		"Ham": 0.20138929987571758,
-		"Meat": 0.1992365508670178,
-		"Lump of Dirt": 0.100113925548914,
-		"Mace": 0.044401373024797304,
-		"Sword": 0.03043439663845653,
-		"Worm": 0.03024945256554418
+		"Gold Coin": 0.7190928176468849,
+		"Ham": 0.2014030574529111,
+		"Meat": 0.19919276146544843,
+		"Lump of Dirt": 0.10007687986043348,
+		"Mace": 0.044383334811792186,
+		"Sword": 0.03044886010822319,
+		"Worm": 0.030227091280049675
 	},
 	"rustheap golem": {
 		"Gold Coin": 0.9990323472491015,
@@ -8751,33 +8751,33 @@
 		"Fist on a Stick": 0.0021272974812797823
 	},
 	"scarab": {
-		"Gold Coin": 0.8728410146131665,
-		"Meat": 0.3993744196275842,
-		"Piece of Scarab Shell": 0.05037876936611114,
-		"Scarab Coin": 0.011064952837104736,
-		"Small Amethyst": 0.005063291139240506,
-		"Small Emerald": 0.003430917354967988,
-		"Daramian Mace": 0.003010605542251112
+		"Gold Coin": 0.8728435004447399,
+		"Meat": 0.39937638675750436,
+		"Piece of Scarab Shell": 0.05037778451132376,
+		"Scarab Coin": 0.011064736528292297,
+		"Small Amethyst": 0.005063192156939408,
+		"Small Emerald": 0.00343085028394929,
+		"Daramian Mace": 0.003010546687909918
 	},
 	"schiach": {
 		"Gold Coin": 1,
-		"Fireworks Capsule": 0.13707470700604057,
-		"Broken Bell": 0.0986628117094326,
-		"Grainy Fireworks Powder": 0.08157364861376426,
-		"Percht Horns": 0.04884093138520316,
-		"Versicolour Fireworks Powder": 0.04827301357839847,
-		"Rainbow Quartz": 0.042542206618823894,
-		"Turquoise Fireworks Powder": 0.03531416180494605,
-		"Blue Fireworks Powder": 0.03505601734730755,
-		"Bright Bell": 0.02756982807579121,
-		"Green Fireworks Powder": 0.02540141463162786,
-		"Purple Fireworks Powder": 0.024317207909546182,
-		"Yellow Fireworks Powder": 0.024213950126490785,
-		"Orange Fireworks Powder": 0.022716712272187516,
-		"Red Fireworks Powder": 0.02018689658733027,
-		"Glacier Kilt": 0.012545820641230833,
-		"Glacier Robe": 0.006453611440962363,
-		"Glacial Rod": 0.005214518044297589
+		"Fireworks Capsule": 0.13716518430929,
+		"Broken Bell": 0.09876098915222868,
+		"Grainy Fireworks Powder": 0.08169245797131253,
+		"Percht Horns": 0.04873785409490514,
+		"Versicolour Fireworks Powder": 0.048326564186931265,
+		"Rainbow Quartz": 0.0425685054752969,
+		"Turquoise Fireworks Powder": 0.035165287131767003,
+		"Blue Fireworks Powder": 0.035062464654773536,
+		"Bright Bell": 0.027659246311243637,
+		"Green Fireworks Powder": 0.025448563055884017,
+		"Purple Fireworks Powder": 0.024317515808955838,
+		"Yellow Fireworks Powder": 0.024214693331962366,
+		"Orange Fireworks Powder": 0.022775178654053777,
+		"Red Fireworks Powder": 0.020256027967713742,
+		"Glacier Kilt": 0.012544342193203434,
+		"Glacier Robe": 0.006426404812091923,
+		"Glacial Rod": 0.0052953575651637445
 	},
 	"scorpion": {
 		"Scorpion Tail": 0.05102779724363467
@@ -9048,9 +9048,9 @@
 		"Boots of Haste": 0.00516096065406234
 	},
 	"silver rabbit": {
-		"Meat": 0.8434069567517524,
-		"Silky Fur": 0.29400872900409997,
-		"Carrot": 0.09549001454834016
+		"Meat": 0.8434196617336153,
+		"Silky Fur": 0.2938689217758985,
+		"Carrot": 0.0955338266384778
 	},
 	"silverfrost sentinel": {
 		"Platinum Coin": 0.8679389312977099,
@@ -9123,17 +9123,17 @@
 		"Worm": 0.04870557261956999
 	},
 	"smuggler": {
-		"Gold Coin": 0.798838466443046,
-		"Torch": 0.30173536994427963,
-		"Leather Legs": 0.14885094114711833,
-		"Ham": 0.10162725584231974,
-		"Knife": 0.10076788733956145,
-		"Leather Helmet": 0.10065700108114102,
-		"Short Sword": 0.10021345604745932,
-		"Sword": 0.05041166523438583,
-		"Raspberry": 0.049164194827156046,
-		"Combat Knife": 0.04040418041194245,
-		"Deer Trophy": 0.0010811410195991462
+		"Gold Coin": 0.7988278814580823,
+		"Torch": 0.3017304681546753,
+		"Leather Legs": 0.1488562838577386,
+		"Ham": 0.10162517145351012,
+		"Knife": 0.10076617204926777,
+		"Leather Helmet": 0.10064147858736162,
+		"Short Sword": 0.10018426922703909,
+		"Sword": 0.0504177230973856,
+		"Raspberry": 0.04915693364922344,
+		"Combat Knife": 0.04038682682849107,
+		"Deer Trophy": 0.0010806766698532773
 	},
 	"snake": {},
 	"sopping carcass": {
@@ -9270,8 +9270,8 @@
 		"Magma Legs": 0.011025514170612764
 	},
 	"spider": {
-		"Gold Coin": 0.6472042907152262,
-		"Spider Fangs": 0.010116581558917044
+		"Gold Coin": 0.6472496066279182,
+		"Spider Fangs": 0.010115282103978678
 	},
 	"spidris elite": {
 		"Gold Coin": 0.9645729933253465,
@@ -9611,14 +9611,14 @@
 		"Small Ruby": 0.01105888858169754
 	},
 	"tarantula": {
-		"Gold Coin": 0.7941743827160493,
-		"Tarantula Egg": 0.09844393004115226,
-		"Spider Fangs": 0.049511316872427984,
-		"Brass Legs": 0.029835390946502057,
-		"Plate Shield": 0.017746913580246913,
-		"Steel Helmet": 0.010159465020576132,
-		"Monk Robe": 0.003279320987654321,
-		"Time Ring": 0.0014789094650205761
+		"Gold Coin": 0.7942008486562943,
+		"Tarantula Egg": 0.09843127169859843,
+		"Spider Fangs": 0.04950495049504951,
+		"Brass Legs": 0.02983155458402983,
+		"Plate Shield": 0.017744631606017743,
+		"Steel Helmet": 0.010158158673010158,
+		"Monk Robe": 0.003278899318503279,
+		"Time Ring": 0.0014787193005014788
 	},
 	"tarnished spirit": {
 		"Shadow Herb": 0.12768817204301075,
@@ -9704,17 +9704,17 @@
 		"Titan Axe": 0.016168544830965213
 	},
 	"thornback tortoise": {
-		"Gold Coin": 0.8784445189406638,
-		"Thorn": 0.15065370432450553,
-		"Fish": 0.10211196781763325,
-		"Health Potion": 0.015085484411666107,
-		"White Pearl": 0.012939993295340261,
-		"White Mushroom": 0.01166610794502179,
-		"Turtle Shell": 0.010325175997318137,
-		"Tortoise Egg": 0.00918538384177003,
-		"Brown Mushroom": 0.0066376131411330875,
-		"Black Pearl": 0.006369426751592357,
-		"War Hammer": 0.003151190077103587
+		"Gold Coin": 0.8787638144398121,
+		"Thorn": 0.15022169280656475,
+		"Fish": 0.10237575276288796,
+		"Health Potion": 0.015088346237839985,
+		"White Pearl": 0.012838329693600688,
+		"White Mushroom": 0.01171332142148104,
+		"Turtle Shell": 0.010323605320627358,
+		"Tortoise Egg": 0.0091324200913242,
+		"Brown Mushroom": 0.006683872675534379,
+		"Black Pearl": 0.006419164846800344,
+		"War Hammer": 0.003110316987624909
 	},
 	"thornfire wolf": {
 		"Gold Coin": 0.7878787878787878,
@@ -9728,11 +9728,11 @@
 		"Striped Fur": 0.10559504700756707
 	},
 	"toad": {
-		"Gold Coin": 0.8193855302279485,
-		"Fish": 0.19635282457879089,
-		"Poisonous Slime": 0.049435084241823586,
-		"Mace": 0.029970267591674926,
-		"War Hammer": 0.0011892963330029733
+		"Gold Coin": 0.8194207836456558,
+		"Fish": 0.1964264490313379,
+		"Poisonous Slime": 0.049522602115605566,
+		"Mace": 0.029951269759518243,
+		"War Hammer": 0.0011885424507745335
 	},
 	"tomb servant": {
 		"Gold Coin": 0.8179384203480589,
@@ -9747,13 +9747,13 @@
 		"Fist on a Stick": 0.004016064257028112
 	},
 	"tortoise": {
-		"Gold Coin": 0.6027631646151489,
-		"Fish": 0.05064099290055672,
-		"Plate Shield": 0.02959803871494969,
-		"Tortoise Egg": 0.0107513151846366,
-		"Battle Hammer": 0.00865723479237959,
-		"Turtle Shell": 0.007686807293528781,
-		"Tortoise Shield": 0.00181316716890546
+		"Gold Coin": 0.6024329414159922,
+		"Fish": 0.05056751666921158,
+		"Plate Shield": 0.029648292360156765,
+		"Tortoise Egg": 0.01079045146841757,
+		"Battle Hammer": 0.008652720517127297,
+		"Turtle Shell": 0.0076856517534483635,
+		"Tortoise Shield": 0.001806891637400112
 	},
 	"tremendous tyrant": {
 		"Platinum Coin": 1,
@@ -9765,16 +9765,16 @@
 		"Wand of Cosmic Energy": 0.3333333333333333
 	},
 	"troll champion": {
-		"Gold Coin": 0.6459900835615964,
-		"Spear": 0.2508234804618425,
-		"Leather Boots": 0.09923372975971707,
-		"Meat": 0.09892167400575569,
-		"Wooden Shield": 0.05249471238861343,
-		"Studded Club": 0.05065705072639645,
-		"Arrow": 0.050622377864845185,
-		"Bunch of Troll Hair": 0.03026940813425332,
-		"Trollroot": 0.008945598280226067,
-		"Silver Amulet": 0.0012482230158454978
+		"Gold Coin": 0.6459803514598035,
+		"Spear": 0.25072644250726445,
+		"Leather Boots": 0.09917669849176698,
+		"Meat": 0.09900373599003735,
+		"Wooden Shield": 0.05251141552511415,
+		"Arrow": 0.05060882800608828,
+		"Studded Club": 0.05060882800608828,
+		"Bunch of Troll Hair": 0.030337622803376228,
+		"Trollroot": 0.008959457589594575,
+		"Silver Amulet": 0.0012453300124533001
 	},
 	"troll guard": {
 		"Gold Coin": 0.6558891454965358,
@@ -9790,18 +9790,18 @@
 		"Stealth Ring": 0.003337969401947149
 	},
 	"troll": {
-		"Gold Coin": 0.6476503263998703,
-		"Hand Axe": 0.1818919028504237,
-		"Meat": 0.15115760450877833,
-		"Spear": 0.1305599481003933,
-		"Leather Helmet": 0.12151806349592507,
-		"Leather Boots": 0.09966346348781575,
-		"Rope": 0.08093094919515063,
-		"Studded Club": 0.0511292219113652,
-		"Wooden Shield": 0.04983173174390788,
-		"Heavy Old Tome": 0.021854600008109314,
-		"Bunch of Troll Hair": 0.009933909094595142,
-		"Silver Amulet": 0.0008109313546608279
+		"Gold Coin": 0.6480240722166499,
+		"Hand Axe": 0.18194583751253762,
+		"Meat": 0.15113340020060181,
+		"Spear": 0.13047141424272818,
+		"Leather Helmet": 0.12172517552657974,
+		"Leather Boots": 0.09965897693079238,
+		"Rope": 0.080802407221665,
+		"Studded Club": 0.05107321965897693,
+		"Wooden Shield": 0.04990972918756269,
+		"Heavy Old Tome": 0.021785356068204614,
+		"Bunch of Troll Hair": 0.009869608826479439,
+		"Silver Amulet": 0.0008024072216649949
 	},
 	"true dawnfire asura": {
 		"Platinum Coin": 0.9437052200614124,
@@ -10061,25 +10061,25 @@
 		"Crusader Helmet": 0.002564102564102564
 	},
 	"undead gladiator": {
-		"Gold Coin": 0.951421188630491,
-		"Throwing Star": 0.16304909560723513,
-		"Scimitar": 0.11524547803617571,
-		"Hunting Spear": 0.0524547803617571,
-		"Belted Cape": 0.04987080103359173,
-		"Brass Armor": 0.04987080103359173,
-		"Brass Legs": 0.04935400516795865,
-		"Broken Gladiator Shield": 0.04108527131782946,
-		"Two Handed Sword": 0.020155038759689922,
-		"Plate Armor": 0.01808785529715762,
-		"Protection Amulet": 0.01757105943152455,
-		"Plate Legs": 0.016020671834625324,
-		"Dark Helmet": 0.01524547803617571,
-		"Health Potion": 0.008268733850129198,
-		"Knight Axe": 0.005426356589147287,
-		"Crusader Helmet": 0.002325581395348837,
-		"Flask of Warrior's Sweat": 0.0018087855297157622,
-		"Stealth Ring": 0.0010335917312661498,
-		"Stone Skin Amulet": 0.0010335917312661498
+		"Gold Coin": 0.9502650845746023,
+		"Throwing Star": 0.16157535975763695,
+		"Scimitar": 0.11587982832618025,
+		"Hunting Spear": 0.0522595304216107,
+		"Belted Cape": 0.05049229992426155,
+		"Brass Armor": 0.0489775309265337,
+		"Brass Legs": 0.0487250694269124,
+		"Broken Gladiator Shield": 0.04190860893713708,
+		"Two Handed Sword": 0.02019691996970462,
+		"Plate Armor": 0.018682150971976775,
+		"Protection Amulet": 0.017419843473870236,
+		"Plate Legs": 0.015905074476142388,
+		"Dark Helmet": 0.015400151476899772,
+		"Health Potion": 0.008331229487503155,
+		"Knight Axe": 0.0053016914920474625,
+		"Crusader Helmet": 0.0022721534965917697,
+		"Flask of Warrior's Sweat": 0.002019691996970462,
+		"Stealth Ring": 0.001009845998485231,
+		"Stone Skin Amulet": 0.001009845998485231
 	},
 	"undead jester": {
 		"Fish": 0.5608308605341247,
@@ -10309,36 +10309,36 @@
 		"Wand of Defiance": 0.006122448979591836
 	},
 	"vexclaw": {
-		"Platinum Coin": 0.35007689852296797,
-		"Great Spirit Potion": 0.16280723136299005,
-		"Great Mana Potion": 0.1623429383941267,
-		"Demonic Essence": 0.13078552566669568,
-		"Vexclaw Talon": 0.13039377847421724,
-		"Fire Mushroom": 0.1300455587475697,
-		"Ultimate Health Potion": 0.1294071559153826,
-		"Ice Rapier": 0.03142683032993819,
-		"Small Topaz": 0.031035083137459736,
-		"Small Ruby": 0.03025158875250283,
-		"Small Emerald": 0.029772786628362496,
-		"Small Amethyst": 0.0295551492992078,
-		"Fire Axe": 0.025158875250282927,
-		"Energy Ring": 0.01677258350018862,
-		"Giant Sword": 0.013609587649807029,
-		"Ring of Healing": 0.010519137575810336,
-		"Red Gem": 0.009924262209454165,
-		"Yellow Gem": 0.00961956994863759,
-		"Devil Helmet": 0.007776907228461159,
-		"Might Ring": 0.005629552247468152,
-		"Rift Lance": 0.0052378050549896985,
-		"Demon Shield": 0.004700966309741447,
-		"Platinum Amulet": 0.004309219117262993,
-		"Rift Shield": 0.003656307129798903,
-		"Mastermind Shield": 0.0031339775398276314,
-		"Rift Crossbow": 0.002684193726241258,
-		"Golden Legs": 0.0024810655523635414,
-		"Rift Bow": 0.0023649923101477033,
-		"Magic Plate Armor": 0.0005658570558022112,
-		"Demonrage Sword": 0.0005513479005252314
+		"Platinum Coin": 0.35013300948415454,
+		"Great Spirit Potion": 0.1628354152209114,
+		"Great Mana Potion": 0.16241614619477215,
+		"Demonic Essence": 0.13092759657645153,
+		"Vexclaw Talon": 0.13034929447143187,
+		"Fire Mushroom": 0.13003122831367106,
+		"Ultimate Health Potion": 0.1296119592875318,
+		"Ice Rapier": 0.03143071940781864,
+		"Small Topaz": 0.030968077723802914,
+		"Small Ruby": 0.03025965764515383,
+		"Small Emerald": 0.029854846171640064,
+		"Small Amethyst": 0.02953678001387925,
+		"Fire Axe": 0.025156141568355307,
+		"Energy Ring": 0.0167852185981957,
+		"Giant Sword": 0.013604557020587556,
+		"Ring of Healing": 0.01049618320610687,
+		"Red Gem": 0.00994679620633819,
+		"Yellow Gem": 0.009614272495951886,
+		"Devil Helmet": 0.007807078417765441,
+		"Might Ring": 0.005623987971316215,
+		"Rift Lance": 0.005248091603053435,
+		"Demon Shield": 0.004698704603284756,
+		"Platinum Amulet": 0.004337265787647467,
+		"Rift Shield": 0.0036433032616238724,
+		"Mastermind Shield": 0.003166204024982651,
+		"Rift Crossbow": 0.0026891047883414293,
+		"Golden Legs": 0.0024722414989590564,
+		"Rift Bow": 0.0023565810779551236,
+		"Magic Plate Armor": 0.0005638445523941707,
+		"Demonrage Sword": 0.0005493869997686792
 	},
 	"vibrant phantom": {
 		"Crystal Coin": 0.5589421783953384,
@@ -10566,7 +10566,7 @@
 		"Piggy Bank": 0.0007237199203908088
 	},
 	"wasp": {
-		"Honeycomb": 0.02962812593645178
+		"Honeycomb": 0.029633782125010874
 	},
 	"waspoid": {
 		"Gold Coin": 0.9981087896253602,
@@ -10645,66 +10645,66 @@
 	},
 	"werebadger": {
 		"Platinum Coin": 1,
-		"Gold Coin": 0.8006510508810417,
-		"Beetroot": 0.2570235652112377,
-		"Werebadger Claws": 0.15179392824287027,
-		"Werebadger Skull": 0.14740641143585026,
-		"Brown Mushroom": 0.0714740641143585,
-		"Mana Potion": 0.05349939848559904,
-		"Troll Green": 0.050951808081522894,
-		"Strong Mana Potion": 0.03920458566272734,
-		"Moonlight Crystals": 0.021229920033967873,
-		"Great Mana Potion": 0.01825773122921237,
-		"Small Enchanted Amethyst": 0.014648644823437832,
-		"Badger Boots": 0.00941193121505909,
-		"Ring of Healing": 0.008421201613473922,
-		"Werewolf Amulet": 0.006156676809850683,
-		"Platinum Amulet": 0.005873611209397778,
-		"Underworld Rod": 0.0041752176066803485,
-		"Wand of Voodoo": 0.0038921520062274433,
-		"Werebadger Trophy": 0.0025475904040761447
+		"Gold Coin": 0.8009729272419628,
+		"Beetroot": 0.25705019740552737,
+		"Werebadger Claws": 0.15179075014100396,
+		"Werebadger Skull": 0.14734912577552173,
+		"Brown Mushroom": 0.07155950366610266,
+		"Mana Potion": 0.05344049633389735,
+		"Troll Green": 0.05097292724196278,
+		"Strong Mana Potion": 0.039128595600676816,
+		"Moonlight Crystals": 0.021150592216582064,
+		"Great Mana Potion": 0.01826001128031585,
+		"Small Enchanted Amethyst": 0.014593908629441625,
+		"Badger Boots": 0.009376762549351382,
+		"Ring of Healing": 0.008530738860688098,
+		"Werewolf Amulet": 0.006204173716864072,
+		"Platinum Amulet": 0.0058516638465877045,
+		"Underworld Rod": 0.004159616469261139,
+		"Wand of Voodoo": 0.003877608573040045,
+		"Werebadger Trophy": 0.0025380710659898475
 	},
 	"werebear": {
 		"Platinum Coin": 1,
-		"Gold Coin": 0.7965852222549308,
-		"Werebear Skull": 0.1538121872240212,
-		"Werebear Fur": 0.15042684721813365,
-		"Ham": 0.12157786282013541,
-		"Great Health Potion": 0.05048572269649691,
-		"Bear Paw": 0.028407418310273772,
-		"Honeycomb": 0.025463644392110685,
-		"Ultimate Health Potion": 0.020606417427141595,
-		"Small Enchanted Sapphire": 0.016779511333529586,
-		"Moonlight Crystals": 0.012216661760376803,
-		"Werewolf Amulet": 0.011775095672652341,
-		"Stone Skin Amulet": 0.010156020017662644,
-		"Berserk Potion": 0.009567265234030026,
-		"Furry Club": 0.008978510450397409,
-		"Time Ring": 0.008389755666764793,
-		"Relic Sword": 0.007212246099499558,
-		"Spiked Squelcher": 0.005593170444509862,
-		"Fur Armor": 0.004121283485428319,
-		"Dreaded Cleaver": 0.0020606417427141595,
-		"Werebear Trophy": 0.0011775095672652341
+		"Gold Coin": 0.7963940193491644,
+		"Werebear Skull": 0.15376722368806803,
+		"Werebear Fur": 0.15054236294341836,
+		"Ham": 0.12151861624157138,
+		"Great Health Potion": 0.0505716798592788,
+		"Bear Paw": 0.028583992963940194,
+		"Honeycomb": 0.02535913221929053,
+		"Ultimate Health Potion": 0.020668425681618294,
+		"Small Enchanted Sapphire": 0.017003811199061858,
+		"Moonlight Crystals": 0.012166520082087365,
+		"Werewolf Amulet": 0.011726766344180592,
+		"Stone Skin Amulet": 0.010407505130460275,
+		"Berserk Potion": 0.00952799765464673,
+		"Furry Club": 0.008941659337437702,
+		"Time Ring": 0.008355321020228672,
+		"Relic Sword": 0.007182644385810613,
+		"Spiked Squelcher": 0.0055702140134857815,
+		"Fur Armor": 0.0042509527997654645,
+		"Dreaded Cleaver": 0.0020521841102316037,
+		"Werebear Trophy": 0.0011726766344180592
 	},
 	"wereboar": {
 		"Platinum Coin": 1,
-		"Gold Coin": 0.7951367781155015,
-		"Wereboar Tusks": 0.14913880445795338,
-		"Wereboar Hooves": 0.14731509625126646,
-		"Brown Mushroom": 0.0701114488348531,
-		"Strong Health Potion": 0.045997973657548125,
-		"Moonlight Crystals": 0.023809523809523808,
-		"Ultimate Health Potion": 0.018642350557244173,
-		"Wereboar Loincloth": 0.0160081053698075,
-		"Small Enchanted Ruby": 0.014690982776089158,
-		"Berserk Potion": 0.009726443768996961,
-		"Werewolf Amulet": 0.008206686930091186,
-		"Furry Club": 0.006788247213779129,
-		"Stone Skin Amulet": 0.006686930091185411,
-		"Fur Armor": 0.004052684903748734,
-		"Wereboar Trophy": 0.0023302938196555216,
-		"Dreaded Cleaver": 0.000911854103343465
+		"Gold Coin": 0.7952342487883683,
+		"Wereboar Tusks": 0.14903069466882068,
+		"Wereboar Hooves": 0.14721324717285944,
+		"Brown Mushroom": 0.06997172859450727,
+		"Strong Health Potion": 0.04594103392568659,
+		"Moonlight Crystals": 0.02372778675282714,
+		"Ultimate Health Potion": 0.018578352180936994,
+		"Wereboar Loincloth": 0.01605411954765751,
+		"Small Enchanted Ruby": 0.01474151857835218,
+		"Berserk Potion": 0.009693053311793215,
+		"Werewolf Amulet": 0.008178513731825526,
+		"Furry Club": 0.006764943457189015,
+		"Stone Skin Amulet": 0.006663974151857835,
+		"Fur Armor": 0.004038772213247173,
+		"Wereboar Trophy": 0.0023222940226171242,
+		"Dreaded Cleaver": 0.0009087237479806139
 	},
 	"werecrocodile": {
 		"Gold Coin": 1,
@@ -10722,23 +10722,23 @@
 		"Werecrocodile Trophy": 0.003938200545289306
 	},
 	"werefox": {
-		"Platinum Coin": 0.9001075002067311,
-		"Gold Coin": 0.8528901017117341,
-		"Fox Paw": 0.15132721409079633,
-		"Werefox Tail": 0.12734639874307452,
-		"Mana Potion": 0.052096254031257755,
-		"Troll Green": 0.048623170429173905,
-		"Strong Mana Potion": 0.03696353262217812,
-		"Emerald Bangle": 0.03117505995203837,
-		"Assassin Star": 0.03084429008517324,
-		"Great Mana Potion": 0.020838501612503103,
-		"Moonlight Rod": 0.01968080707847515,
-		"Small Enchanted Emerald": 0.015546183742661044,
-		"Moonlight Crystals": 0.011328867940130653,
-		"Ring of Healing": 0.009096171338791035,
-		"Platinum Amulet": 0.006201935003721161,
-		"Werewolf Amulet": 0.0061192425370048785,
-		"Werefox Trophy": 0.0015711568676093609
+		"Platinum Coin": 0.9001646090534979,
+		"Gold Coin": 0.8530864197530864,
+		"Fox Paw": 0.1511934156378601,
+		"Werefox Tail": 0.1274074074074074,
+		"Mana Potion": 0.052098765432098765,
+		"Troll Green": 0.04864197530864198,
+		"Strong Mana Potion": 0.037037037037037035,
+		"Emerald Bangle": 0.03111111111111111,
+		"Assassin Star": 0.030864197530864196,
+		"Great Mana Potion": 0.02074074074074074,
+		"Moonlight Rod": 0.019753086419753086,
+		"Small Enchanted Emerald": 0.015555555555555555,
+		"Moonlight Crystals": 0.011275720164609053,
+		"Ring of Healing": 0.009135802469135803,
+		"Platinum Amulet": 0.006172839506172839,
+		"Werewolf Amulet": 0.006090534979423868,
+		"Werefox Trophy": 0.0015637860082304527
 	},
 	"werehyaena shaman": {
 		"Platinum Coin": 1,
@@ -10780,54 +10780,54 @@
 		"Werehyaena Trophy": 0.001027221366204417
 	},
 	"werelion": {
-		"Platinum Coin": 0.8416758988820626,
-		"Great Spirit Potion": 0.5535300634504985,
-		"Dark Armor": 0.2267096384328734,
-		"Lion's Mane": 0.14049753248061234,
-		"Meat": 0.10051364689293987,
-		"Crystal Sword": 0.061033336690502565,
-		"Small Enchanted Ruby": 0.05418471145130426,
-		"Silver Brooch": 0.042098902205660184,
-		"Small Diamond": 0.038271729277872896,
-		"Ivory Carving": 0.035955282505791115,
-		"Dark Shield": 0.02276160741262967,
-		"War Hammer": 0.02245946218148857,
-		"Rainbow Quartz": 0.022358747104441534,
-		"Onyx Chip": 0.0222580320273945,
-		"Doublet": 0.02064659079464196,
-		"Spirit Cloak": 0.020143015409406786,
-		"Glorious Axe": 0.019639440024171617,
-		"Coral Brooch": 0.017020848020948737,
-		"Titan Axe": 0.014805116325913989,
-		"Moonlight Crystals": 0.013395105247255514,
-		"Spiked Squelcher": 0.012891529862020345,
-		"Noble Axe": 0.00846006647195085,
-		"White Silk Flower": 0.004431463390069493,
-		"Lion Figurine": 0.004129318158928391
+		"Platinum Coin": 0.8417721518987342,
+		"Great Spirit Potion": 0.5536467751657626,
+		"Dark Armor": 0.2265420936307012,
+		"Lion's Mane": 0.14064697609001406,
+		"Meat": 0.10046212577858148,
+		"Crystal Sword": 0.060880048221820374,
+		"Small Enchanted Ruby": 0.054249547920433995,
+		"Silver Brooch": 0.04209363070122564,
+		"Small Diamond": 0.03817560779586096,
+		"Ivory Carving": 0.035864978902953586,
+		"Dark Shield": 0.022704440425959413,
+		"Rainbow Quartz": 0.02250351617440225,
+		"War Hammer": 0.02250351617440225,
+		"Onyx Chip": 0.022202129797066508,
+		"Doublet": 0.020795660036166366,
+		"Spirit Cloak": 0.020092425155716295,
+		"Glorious Axe": 0.01969057665260197,
+		"Coral Brooch": 0.01697809925658027,
+		"Titan Axe": 0.014767932489451477,
+		"Moonlight Crystals": 0.013361462728551337,
+		"Spiked Squelcher": 0.01285915209965843,
+		"Noble Axe": 0.008438818565400843,
+		"White Silk Flower": 0.004420333534257585,
+		"Lion Figurine": 0.0041189471569218405
 	},
 	"werelioness": {
-		"Gold Coin": 0.8773660091651724,
-		"Platinum Coin": 0.7979677226539151,
-		"Ham": 0.7037258418011556,
-		"Soul Orb": 0.17782426778242677,
-		"Meat": 0.1650727236501295,
-		"Lion's Mane": 0.1301055987248456,
-		"Rapier": 0.11944610480175334,
-		"Leather Helmet": 0.09703128113169954,
-		"Ankh": 0.09224945208208807,
-		"Crystal Sword": 0.09035664474995019,
-		"Small Enchanted Sapphire": 0.07890017931858936,
-		"Black Pearl": 0.0650527993624228,
-		"Serpent Sword": 0.0559872484558677,
-		"Steel Helmet": 0.03546523211795179,
-		"White Pearl": 0.027694759912333135,
-		"Ivory Carving": 0.027296274158198845,
-		"Lightning Headband": 0.01852958756724447,
-		"Moonlight Crystals": 0.012153815501095835,
-		"Magma Legs": 0.009165172345088663,
-		"Crown Helmet": 0.008268579398286511,
-		"White Silk Flower": 0.0036859932257421795,
-		"Lion Figurine": 0.0031878860330743176
+		"Gold Coin": 0.8774456251862152,
+		"Platinum Coin": 0.7977952130300924,
+		"Ham": 0.7041414241732049,
+		"Soul Orb": 0.17757473433310159,
+		"Meat": 0.16496176382957592,
+		"Lion's Mane": 0.13030092362697387,
+		"Rapier": 0.11947561823418414,
+		"Leather Helmet": 0.0971298043499851,
+		"Ankh": 0.09206475320289999,
+		"Crystal Sword": 0.09037640282053828,
+		"Small Enchanted Sapphire": 0.07905452378587745,
+		"Black Pearl": 0.06505114708511273,
+		"Serpent Sword": 0.056013506803058895,
+		"Steel Helmet": 0.03555467275797001,
+		"White Pearl": 0.027609494488032574,
+		"Ivory Carving": 0.027311550302909923,
+		"Lightning Headband": 0.01847253947760453,
+		"Moonlight Crystals": 0.012116396861654583,
+		"Magma Legs": 0.009136955010428046,
+		"Crown Helmet": 0.008243122455060085,
+		"White Silk Flower": 0.00377395967822028,
+		"Lion Figurine": 0.0031780713079749725
 	},
 	"werepanther": {
 		"Gold Coin": 1,
@@ -10860,41 +10860,41 @@
 		"Silver Moon Coin": 0.004230565838180857
 	},
 	"werewolf": {
-		"Gold Coin": 0.9905550952775476,
-		"Werewolf Fangs": 0.1595691797845899,
-		"Werewolf Fur": 0.10107705053852527,
-		"Plate Shield": 0.09859154929577464,
-		"Rusted Armor": 0.08351284175642087,
-		"Brown Mushroom": 0.06594863297431648,
-		"Wolf Paw": 0.05236122618061309,
-		"Troll Green": 0.050538525269262634,
-		"Strong Health Potion": 0.04722452361226181,
-		"Halberd": 0.03380281690140845,
-		"Ultimate Health Potion": 0.019552609776304887,
-		"Moonlight Crystals": 0.014250207125103562,
-		"Berserk Potion": 0.009942004971002486,
-		"Stone Skin Amulet": 0.00927920463960232,
-		"Platinum Amulet": 0.0072908036454018225,
-		"Time Ring": 0.006628003314001657,
-		"Epee": 0.005302402651201326,
-		"Relic Sword": 0.004971002485501243,
-		"Bonebreaker": 0.002982601491300746,
-		"Dreaded Cleaver": 0.0018227009113504556
+		"Gold Coin": 0.9905847373637264,
+		"Werewolf Fangs": 0.15923356458539809,
+		"Werewolf Fur": 0.10109018830525272,
+		"Plate Shield": 0.09910802775024777,
+		"Rusted Armor": 0.08341592335645855,
+		"Brown Mushroom": 0.06623719854641559,
+		"Wolf Paw": 0.05219689461513049,
+		"Troll Green": 0.05054509415262636,
+		"Strong Health Potion": 0.04707631318136769,
+		"Halberd": 0.033861909481334655,
+		"Ultimate Health Potion": 0.01965642550379914,
+		"Moonlight Crystals": 0.014205483977535514,
+		"Berserk Potion": 0.009910802775024777,
+		"Stone Skin Amulet": 0.009250082590023126,
+		"Platinum Amulet": 0.00726792203501817,
+		"Time Ring": 0.006607201850016518,
+		"Epee": 0.005285761480013214,
+		"Relic Sword": 0.004955401387512388,
+		"Bonebreaker": 0.002973240832507433,
+		"Dreaded Cleaver": 0.0018169805087545426
 	},
 	"white lion": {
 		"Platinum Coin": 1,
-		"Great Spirit Potion": 0.24228873882095273,
-		"Lion's Mane": 0.19045446249315567,
-		"Axe": 0.15084869501733894,
-		"Terra Boots": 0.14838474174119365,
-		"Leather Boots": 0.1460120459937945,
-		"Twin Hooks": 0.12730425260083958,
-		"Green Crystal Shard": 0.05694469793757985,
-		"Cyan Crystal Fragment": 0.044077386384376714,
-		"War Hammer": 0.03486037598101843,
-		"Yellow Gem": 0.027559773681328708,
-		"Combat Knife": 0.019802883737908377,
-		"Green Crystal Fragment": 0.01925533856543165
+		"Great Spirit Potion": 0.2424104293919227,
+		"Lion's Mane": 0.19044580180508705,
+		"Axe": 0.15069742000182332,
+		"Terra Boots": 0.14832710365575713,
+		"Leather Boots": 0.14595678730969094,
+		"Twin Hooks": 0.12726775458109216,
+		"Green Crystal Shard": 0.05697875831889872,
+		"Cyan Crystal Fragment": 0.04403318442884493,
+		"War Hammer": 0.034825417084510896,
+		"Yellow Gem": 0.027532136019691858,
+		"Combat Knife": 0.019783024888321635,
+		"Green Crystal Fragment": 0.019236028808460207
 	},
 	"white shade": {
 		"Stone Skin Amulet": 0.03985507246376811,
@@ -10937,16 +10937,16 @@
 		"Gold Coins.": 0.0007710100231303007
 	},
 	"wild warrior": {
-		"Gold Coin": 0.6568529520004206,
-		"Axe": 0.20924241627674675,
-		"Brass Shield": 0.17359760264970295,
-		"Mace": 0.13306345618001156,
-		"Egg": 0.12601861100888492,
-		"Chain Helmet": 0.05341464696913937,
-		"Brass Armor": 0.026444456127438096,
-		"Steel Shield": 0.012039324956626886,
-		"Iron Helmet": 0.009673518742442563,
-		"Doll": 0.005099626728352873
+		"Gold Coin": 0.6569327731092437,
+		"Axe": 0.20908613445378152,
+		"Brass Shield": 0.17347689075630252,
+		"Mace": 0.13308823529411765,
+		"Egg": 0.12605042016806722,
+		"Chain Helmet": 0.053413865546218485,
+		"Brass Armor": 0.026418067226890756,
+		"Steel Shield": 0.012027310924369749,
+		"Iron Helmet": 0.009663865546218488,
+		"Doll": 0.0050945378151260505
 	},
 	"wilting leaf golem": {
 		"Gold Coin": 0.9752500188931154,
@@ -10971,11 +10971,11 @@
 		"Skullcracker Armor": 0.002544529262086514
 	},
 	"winter wolf": {
-		"Meat": 0.30021890291012104,
-		"Winter Wolf Fur": 0.0999549317537986
+		"Meat": 0.30020923869306293,
+		"Winter Wolf Fur": 0.09998390471591824
 	},
 	"wisp": {
-		"Moon Backpack": 0.001514673398548438
+		"Moon Backpack": 0.0015145778114350624
 	},
 	"witch": {
 		"Gold Coin": 0.6396375933777508,
@@ -10995,8 +10995,8 @@
 		"Stuffed Toad": 0.00005047445992327882
 	},
 	"wolf": {
-		"Meat": 0.7019141223834835,
-		"Wolf Paw": 0.010301302348238462
+		"Meat": 0.7019168779816908,
+		"Wolf Paw": 0.010300712024183034
 	},
 	"worker golem": {
 		"Gold Coin": 0.9380807642205818,
