@@ -1,51 +1,51 @@
 {
 	"monsterName": "Jungle Moa",
-	"timesKilled": 5493,
+	"timesKilled": 5656,
 	"items": [
 		{
 			"itemName": "Gold Coin",
-			"timesDropped": 5493,
+			"timesDropped": 5656,
 			"dropRate": 1
 		},
 		{
 			"itemName": "Meat",
-			"timesDropped": 1130,
-			"dropRate": 0.2057163662843619
+			"timesDropped": 1157,
+			"dropRate": 0.20456152758132956
 		},
 		{
 			"itemName": "Jungle Moa Claw",
-			"timesDropped": 1108,
-			"dropRate": 0.2017112688876752
+			"timesDropped": 1142,
+			"dropRate": 0.20190947666195191
 		},
 		{
 			"itemName": "Cyan Crystal Fragment",
-			"timesDropped": 637,
-			"dropRate": 0.1159657746222465
+			"timesDropped": 654,
+			"dropRate": 0.11562942008486563
 		},
 		{
 			"itemName": "Jungle Moa Feather",
-			"timesDropped": 603,
-			"dropRate": 0.10977607864554888
+			"timesDropped": 619,
+			"dropRate": 0.10944130127298445
 		},
 		{
 			"itemName": "Strong Mana Potion",
-			"timesDropped": 533,
-			"dropRate": 0.0970325869288185
+			"timesDropped": 545,
+			"dropRate": 0.09635785007072135
 		},
 		{
 			"itemName": "Jungle Moa Egg",
-			"timesDropped": 463,
-			"dropRate": 0.0842890952120881
+			"timesDropped": 477,
+			"dropRate": 0.08433521923620933
 		},
 		{
 			"itemName": "Doublet",
-			"timesDropped": 248,
-			"dropRate": 0.045148370653559075
+			"timesDropped": 255,
+			"dropRate": 0.04508486562942009
 		},
 		{
 			"itemName": "Spellbook of Enlightenment",
 			"timesDropped": 110,
-			"dropRate": 0.02002548698343346
+			"dropRate": 0.019448373408769447
 		}
 	]
 }
